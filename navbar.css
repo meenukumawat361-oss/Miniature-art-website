@@ -16,12 +16,12 @@
    DESIGN TOKENS & ROOT VARIABLES
    -------------------------------------------------------------------------- */
 :root {
-  --bg-dark: #151c17;
-  --bg-dark-alt: #1a231d;
-  --bg-light: #fcfaf7;
-  --bg-paper: #f7f4ee;
-  --bg-cream: #efebe2;
-  --bg-card: #ffffff;
+  --bg-dark: #121814;
+  --bg-dark-alt: #17201b;
+  --bg-light: #faf5ec;
+  --bg-paper: #f4ece0;
+  --bg-cream: #eee3d2;
+  --bg-card: rgba(255, 253, 248, 0.95);
   
   --ink: #1b2620;
   --ink-rich: #111a15;
@@ -29,30 +29,31 @@
   --ink-muted: #6e7e74;
   --ink-faint: #98a59d;
   
-  --gold: #c5a059;
-  --gold-dark: #967433;
-  --gold-light: #dfc38a;
-  --gold-faint: #f4ecdc;
-  --gold-border: rgba(197, 160, 89, 0.35);
-  --gold-glow: rgba(197, 160, 89, 0.22);
+  /* Aged Champagne Gold & Antique Brass Tones */
+  --gold: #bfa36a;
+  --gold-dark: #8c713b;
+  --gold-light: #dfcaa0;
+  --gold-faint: #f5eddb;
+  --gold-border: rgba(191, 163, 106, 0.32);
+  --gold-glow: rgba(191, 163, 106, 0.18);
   
-  --rust: #a85f45;
-  --rust-dark: #8c4a33;
-  --rust-light: #c2765c;
+  --rust: #a45a40;
+  --rust-dark: #88452e;
+  --rust-light: #be7258;
   
-  --line: rgba(27, 38, 32, 0.1);
+  --line: rgba(78, 64, 45, 0.12);
   --line-light: rgba(255, 255, 255, 0.12);
-  --line-gold: rgba(197, 160, 89, 0.3);
+  --line-gold: rgba(191, 163, 106, 0.32);
   
   --font-serif: "Cormorant Garamond", "Times New Roman", Georgia, serif;
   --font-display: "Cinzel", "Iowan Old Style", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   
-  --shadow-sm: 0 2px 8px rgba(27, 38, 32, 0.05);
-  --shadow-md: 0 8px 24px rgba(27, 38, 32, 0.08);
-  --shadow-lg: 0 18px 45px -10px rgba(27, 38, 32, 0.16);
-  --shadow-card: 0 10px 30px rgba(27, 38, 32, 0.07);
-  --shadow-dropdown: 0 24px 50px -10px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 2px 8px rgba(78, 64, 45, 0.05);
+  --shadow-md: 0 8px 24px rgba(78, 64, 45, 0.08);
+  --shadow-lg: 0 18px 45px -10px rgba(78, 64, 45, 0.16);
+  --shadow-card: 0 10px 30px rgba(78, 64, 45, 0.07);
+  --shadow-dropdown: 0 24px 50px -10px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(191, 163, 106, 0.2);
   
   --radius-xs: 4px;
   --radius-sm: 6px;
@@ -82,20 +83,50 @@ html {
   background-color: var(--bg-light);
   color: var(--ink);
   font-size: 16px;
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
 }
 
 body {
   font-family: var(--font-sans);
-  background-color: var(--bg-light);
+  background-color: #faf5ec;
+  background-image: 
+    /* Left Margin: Hand-Painted Mughal Botanical Vine in Aged Champagne Gold (Hasheeya Beli) */
+    url("data:image/svg+xml,%3Csvg width='44' height='260' viewBox='0 0 44 260' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M22 0 C22 45 36 75 22 130 C8 185 22 215 22 260' fill='none' stroke='%23bfa36a' stroke-width='1' stroke-linecap='round' opacity='0.22'/%3E%3Cpath d='M22 40 Q34 32 32 20 Q24 24 22 40 Z' fill='%23bfa36a' opacity='0.16'/%3E%3Cpath d='M22 95 Q10 88 12 76 Q20 80 22 95 Z' fill='%23bfa36a' opacity='0.16'/%3E%3Cpath d='M22 170 Q34 162 32 150 Q24 154 22 170 Z' fill='%23bfa36a' opacity='0.16'/%3E%3Cpath d='M22 225 Q10 218 12 206 Q20 210 22 225 Z' fill='%23bfa36a' opacity='0.16'/%3E%3Ccircle cx='32' cy='18' r='2' fill='%23bfa36a' opacity='0.25'/%3E%3Ccircle cx='12' cy='74' r='2' fill='%23bfa36a' opacity='0.25'/%3E%3Ccircle cx='32' cy='148' r='2' fill='%23bfa36a' opacity='0.25'/%3E%3Ccircle cx='12' cy='204' r='2' fill='%23bfa36a' opacity='0.25'/%3E%3C/svg%3E"),
+    /* Right Margin: Mirrored Hand-Painted Mughal Botanical Vine in Aged Champagne Gold */
+    url("data:image/svg+xml,%3Csvg width='44' height='260' viewBox='0 0 44 260' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M22 0 C22 45 8 75 22 130 C36 185 22 215 22 260' fill='none' stroke='%23bfa36a' stroke-width='1' stroke-linecap='round' opacity='0.22'/%3E%3Cpath d='M22 40 Q10 32 12 20 Q20 24 22 40 Z' fill='%23bfa36a' opacity='0.16'/%3E%3Cpath d='M22 95 Q34 88 32 76 Q24 80 22 95 Z' fill='%23bfa36a' opacity='0.16'/%3E%3Cpath d='M22 170 Q10 162 12 150 Q20 154 22 170 Z' fill='%23bfa36a' opacity='0.16'/%3E%3Cpath d='M22 225 Q34 218 32 206 Q24 210 22 225 Z' fill='%23bfa36a' opacity='0.16'/%3E%3Ccircle cx='12' cy='18' r='2' fill='%23bfa36a' opacity='0.25'/%3E%3Ccircle cx='32' cy='74' r='2' fill='%23bfa36a' opacity='0.25'/%3E%3Ccircle cx='12' cy='148' r='2' fill='%23bfa36a' opacity='0.25'/%3E%3Ccircle cx='32' cy='204' r='2' fill='%23bfa36a' opacity='0.25'/%3E%3C/svg%3E"),
+    /* Authentic Organic Handmade Wasli Paper Grain Filter */
+    url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='wasliNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.54   0 0 0 0 0.46   0 0 0 0 0.36  0 0 0 0.052 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23wasliNoise)'/%3E%3C/svg%3E"),
+    /* Soft Parchment Radial & Linear Lighting Undertones */
+    radial-gradient(circle at 50% 12%, rgba(255, 255, 255, 0.72) 0%, rgba(250, 245, 236, 0.45) 55%, rgba(244, 236, 224, 0.8) 100%);
+  background-position: 
+    left clamp(6px, 1.2vw, 22px) top 0,
+    right clamp(6px, 1.2vw, 22px) top 0,
+    0 0,
+    0 0;
+  background-repeat: 
+    repeat-y,
+    repeat-y,
+    repeat,
+    no-repeat;
+  background-size: 
+    44px 260px,
+    44px 260px,
+    180px 180px,
+    100% 100%;
   color: var(--ink);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
 }
 
 body.no-scroll {
-  overflow: hidden;
+  overflow: hidden !important;
+  touch-action: none;
 }
 
 a {
@@ -244,28 +275,29 @@ ul, ol {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255, 255, 255, 0.97);
+  background: rgba(250, 245, 236, 0.94);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  border-bottom: 1px solid rgba(191, 163, 106, 0.28);
   transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .site-header.is-scrolled {
-  background: rgba(255, 255, 255, 0.99);
-  box-shadow: 0 4px 20px rgba(27, 38, 32, 0.08);
-  border-bottom-color: rgba(197, 160, 89, 0.25);
+  background: rgba(247, 241, 230, 0.98);
+  box-shadow: 0 4px 20px rgba(78, 64, 45, 0.08);
+  border-bottom-color: rgba(191, 163, 106, 0.4);
 }
 
 .site-header-inner {
-  max-width: var(--container);
+  max-width: 1440px;
+  width: 100%;
   margin: 0 auto;
-  padding: 0 var(--page-gutter);
+  padding: 0 clamp(1rem, 2.2vw, 2.5rem);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 5.25rem;
-  gap: 1.5rem;
+  height: clamp(4.5rem, 5.2vw, 5.25rem);
+  gap: clamp(0.6rem, 1.3vw, 1.6rem);
 }
 
 /* --------------------------------------------------------------------------
@@ -274,15 +306,15 @@ ul, ol {
 .site-brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.9rem;
+  gap: clamp(0.5rem, 0.75vw, 0.85rem);
   text-decoration: none;
   flex-shrink: 0;
 }
 
 .brand-emblem-wrap {
   position: relative;
-  width: 2.85rem;
-  height: 2.85rem;
+  width: clamp(2.35rem, 2.6vw, 2.85rem);
+  height: clamp(2.35rem, 2.6vw, 2.85rem);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -308,9 +340,9 @@ ul, ol {
 
 .brand-name {
   font-family: var(--font-display);
-  font-size: 1.15rem;
+  font-size: clamp(0.96rem, 1.1vw, 1.15rem);
   font-weight: 600;
-  letter-spacing: 0.16em;
+  letter-spacing: clamp(0.1em, 0.14vw, 0.16em);
   color: var(--ink-rich);
   line-height: 1.1;
   white-space: nowrap;
@@ -327,15 +359,15 @@ ul, ol {
 
 .brand-subline {
   font-family: var(--font-sans);
-  font-size: 0.52rem;
+  font-size: clamp(0.46rem, 0.5vw, 0.52rem);
   font-weight: 600;
-  letter-spacing: 0.28em;
+  letter-spacing: clamp(0.18em, 0.24vw, 0.28em);
   text-transform: uppercase;
   color: var(--gold-dark);
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.4rem;
+  gap: 0.35rem;
   margin-top: 0.25rem;
 }
 
@@ -343,7 +375,7 @@ ul, ol {
 .brand-subline::after {
   content: "";
   height: 1px;
-  width: 1.2rem;
+  width: clamp(0.8rem, 1.1vw, 1.2rem);
   background: var(--gold);
   opacity: 0.6;
 }
@@ -354,21 +386,29 @@ ul, ol {
 .primary-nav {
   display: flex;
   align-items: center;
-  gap: clamp(1.2rem, 2.2vw, 2.5rem);
+  justify-content: center;
+  gap: clamp(0.45rem, 1.1vw, 1.45rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  flex: 1 1 auto;
+  min-width: 0;
+  flex-wrap: nowrap;
 }
 
 .nav-item {
   position: relative;
   list-style: none;
+  flex-shrink: 0;
 }
 
 .nav-link {
   display: inline-flex;
   align-items: center;
-  gap: 0.3rem;
-  padding: 1.5rem 0.2rem;
+  gap: 0.25rem;
+  padding: 0.5rem clamp(0.2rem, 0.35vw, 0.45rem);
   font-family: var(--font-sans);
-  font-size: 0.88rem;
+  font-size: clamp(0.78rem, 0.85vw, 0.88rem);
   font-weight: 500;
   color: var(--ink);
   text-decoration: none;
@@ -391,9 +431,9 @@ ul, ol {
 .nav-item.is-current-page > .nav-link::after {
   content: "";
   position: absolute;
-  bottom: 1.1rem;
-  left: 0.1rem;
-  right: 0.1rem;
+  bottom: -4px;
+  left: clamp(0.2rem, 0.35vw, 0.45rem);
+  right: clamp(0.2rem, 0.35vw, 0.45rem);
   height: 2px;
   background: var(--gold-light);
   border-radius: 1px;
@@ -640,13 +680,13 @@ ul, ol {
 .header-actions {
   display: flex;
   align-items: center;
-  gap: clamp(0.7rem, 1.2vw, 1.2rem);
+  gap: clamp(0.35rem, 0.75vw, 0.95rem);
   flex-shrink: 0;
 }
 
 .nav-icon-btn {
-  width: 2.35rem;
-  height: 2.35rem;
+  width: clamp(2.1rem, 2.3vw, 2.35rem);
+  height: clamp(2.1rem, 2.3vw, 2.35rem);
   border-radius: 50%;
   display: inline-flex;
   align-items: center;
@@ -986,7 +1026,7 @@ ul, ol {
    -------------------------------------------------------------------------- */
 .art-forms-section {
   padding: clamp(4.5rem, 8vw, 7.5rem) 0;
-  background: var(--bg-light);
+  background: transparent;
   position: relative;
 }
 
@@ -1093,14 +1133,21 @@ ul, ol {
   aspect-ratio: 1.22 / 1;
   overflow: hidden;
   position: relative;
-  background: #ede6d8;
+  background: #f6f3eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem;
+  box-sizing: border-box;
 }
 
 .card-img-box img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center center;
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  filter: drop-shadow(0 3px 10px rgba(0, 0, 0, 0.08));
 }
 
 .artform-card:hover .card-img-box img {
@@ -1179,8 +1226,8 @@ ul, ol {
    -------------------------------------------------------------------------- */
 .gallery-section {
   padding: clamp(4.5rem, 8vw, 7.5rem) 0;
-  background: var(--bg-paper);
-  border-top: 1px solid var(--line);
+  background: transparent;
+  border-top: 1px solid rgba(191, 163, 106, 0.28);
 }
 
 .filter-tabs-row {
@@ -1251,16 +1298,23 @@ ul, ol {
   position: relative;
   width: 100%;
   aspect-ratio: 1 / 1.05;
-  background: #ede6d8;
+  background: #fbf9f5;
   overflow: hidden;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem;
+  box-sizing: border-box;
 }
 
 .gallery-thumb-wrap img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center center;
   transition: transform 0.5s ease;
+  filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.09));
 }
 
 .gallery-card:hover .gallery-thumb-wrap img {
@@ -1363,9 +1417,14 @@ ul, ol {
    THE MASTER'S LINEAGE & ROYAL HERITAGE INTERLUDE
    -------------------------------------------------------------------------- */
 .heritage-interlude-section {
-  background: var(--bg-dark);
+  background-color: #121814;
+  background-image: 
+    url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='wasliDarkInterlude'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.54 0 0 0 0 0.46 0 0 0 0 0.36 0 0 0 0.052 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23wasliDarkInterlude)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at 50% 30%, rgba(26, 36, 29, 0.95) 0%, rgba(14, 20, 16, 0.98) 100%);
   color: #ffffff;
   padding: clamp(5rem, 9vw, 8.5rem) 0;
+  border-top: 1px solid rgba(191, 163, 106, 0.35);
+  border-bottom: 1px solid rgba(191, 163, 106, 0.35);
   position: relative;
   overflow: hidden;
 }
@@ -1388,12 +1447,16 @@ ul, ol {
   border: 1px solid rgba(197, 160, 89, 0.45);
   padding: 0.8rem;
   background: rgba(255, 255, 255, 0.03);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .heritage-frame img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center 20%;
 }
 
 .heritage-badge {
@@ -1432,6 +1495,34 @@ ul, ol {
   font-size: 1rem;
   line-height: 1.8;
   margin-bottom: 1.4rem;
+}
+
+.heritage-copy .heritage-lead {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-style: italic;
+  color: var(--gold-light);
+  line-height: 1.6;
+  margin-bottom: 1.35rem;
+}
+
+.story-artist-name {
+  color: #ffffff;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(197, 160, 89, 0.45);
+  padding-bottom: 1px;
+}
+
+.heritage-tagline {
+  margin: 1.8rem 0;
+  padding: 0.85rem 0 0.85rem 1.25rem;
+  border-left: 2px solid var(--gold);
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-style: italic;
+  color: var(--gold-light);
+  line-height: 1.45;
+  letter-spacing: 0.01em;
 }
 
 .heritage-actions {
@@ -1490,7 +1581,9 @@ ul, ol {
    -------------------------------------------------------------------------- */
 .studio-section {
   padding: clamp(5rem, 8vw, 8rem) 0;
-  background: #f4f0e6;
+  background: rgba(244, 236, 224, 0.45);
+  border-top: 1px solid rgba(191, 163, 106, 0.28);
+  border-bottom: 1px solid rgba(191, 163, 106, 0.28);
 }
 
 .studio-grid {
@@ -1972,11 +2065,25 @@ ul, ol {
    MASTER FOOTER
    -------------------------------------------------------------------------- */
 .master-footer {
-  background: #0d1410;
-  color: #9aa8a0;
+  background-color: #121814;
+  background-image: 
+    url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='wasliDarkFooter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.54 0 0 0 0 0.46 0 0 0 0 0.36 0 0 0 0.052 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23wasliDarkFooter)'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 50% 15%, rgba(26, 36, 29, 0.95) 0%, rgba(14, 20, 16, 0.98) 100%);
+  color: #a4b3aa;
   padding: 5rem 0 2rem;
-  border-top: 1px solid rgba(197, 160, 89, 0.2);
+  border-top: 1px solid rgba(191, 163, 106, 0.35);
   font-size: 0.85rem;
+  position: relative;
+}
+
+.master-footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(191, 163, 106, 0.45), rgba(223, 202, 160, 0.8), rgba(191, 163, 106, 0.45), transparent);
 }
 
 .footer-grid {
@@ -2077,13 +2184,13 @@ ul, ol {
 /* --------------------------------------------------------------------------
    RESPONSIVE DESIGN (Tablets & Mobile)
    -------------------------------------------------------------------------- */
-@media (max-width: 1140px) {
+@media (max-width: 1040px) {
   .primary-nav {
-    display: none;
+    display: none !important;
   }
   
   .mobile-menu-toggle {
-    display: flex;
+    display: flex !important;
   }
   
   .art-forms-grid {
@@ -2271,18 +2378,24 @@ ul, ol {
    -------------------------------------------------------------------------- */
 .page-hero {
   position: relative;
-  background: linear-gradient(135deg, #121a15 0%, #1e2c24 50%, #151c17 100%);
-  color: #ffffff;
+  background-color: var(--bg-paper);
+  background-image: 
+    radial-gradient(ellipse 80% 60% at 50% 25%, rgba(255, 255, 255, 0.65) 0%, rgba(244, 236, 224, 0.35) 60%, rgba(235, 222, 203, 0.7) 100%),
+    url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='wasliHero'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.54 0 0 0 0 0.46 0 0 0 0 0.36 0 0 0 0.052 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23wasliHero)'/%3E%3C/svg%3E");
+  color: var(--ink-rich);
   padding: clamp(3.5rem, 6vw, 5.5rem) 0 clamp(3rem, 5vw, 4.5rem);
-  border-bottom: 1px solid rgba(197, 160, 89, 0.25);
+  border-bottom: 1px solid var(--gold-border);
   overflow: hidden;
 }
 
 .page-hero::before {
   content: "";
   position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at 75% 30%, rgba(197, 160, 89, 0.15), transparent 60%);
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold-light), var(--gold), var(--gold-light), transparent);
   pointer-events: none;
 }
 
@@ -2299,19 +2412,19 @@ ul, ol {
   align-items: center;
   gap: 0.6rem;
   font-size: 0.75rem;
-  color: #a8b5ac;
+  color: var(--ink-muted);
   margin-bottom: 1.2rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
 
 .breadcrumb-nav a {
-  color: var(--gold-light);
+  color: var(--gold-dark);
   transition: color 0.2s ease;
 }
 
 .breadcrumb-nav a:hover {
-  color: #ffffff;
+  color: var(--ink-rich);
 }
 
 .page-hero-title {
@@ -2320,14 +2433,14 @@ ul, ol {
   font-weight: 400;
   line-height: 1.08;
   letter-spacing: -0.02em;
-  color: #ffffff;
+  color: var(--ink-rich);
   margin-bottom: 1rem;
 }
 
 .page-hero-subtitle {
   font-family: var(--font-sans);
   font-size: clamp(0.95rem, 1.2vw, 1.15rem);
-  color: #d2ded7;
+  color: var(--ink-soft);
   max-width: 36rem;
   line-height: 1.7;
   font-weight: 300;
@@ -2399,3 +2512,339 @@ ul, ol {
 .gold-pulse-target {
   animation: goldPulse 3s infinite;
 }
+
+/* ==========================================================================
+   GAURAV HANDICRAFT-INSPIRED LUXURY TRUST PILLARS & E-COMMERCE ENHANCEMENTS
+   ========================================================================== */
+.trust-pillars-bar {
+  background: #FAF6EF;
+  background-image: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.8) 0%, rgba(250, 246, 239, 0.95) 100%);
+  border-top: 1px solid rgba(197, 160, 89, 0.35);
+  border-bottom: 1px solid rgba(197, 160, 89, 0.35);
+  padding: 2.4rem 0;
+  position: relative;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.trust-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.8rem;
+  align-items: stretch;
+}
+
+.trust-pillar-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  border-right: 1px solid rgba(197, 160, 89, 0.22);
+}
+
+.trust-pillar-item:last-child {
+  border-right: none;
+}
+
+.trust-pillar-icon-box {
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+  background: rgba(197, 160, 89, 0.12);
+  border: 1px solid rgba(197, 160, 89, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--gold-dark);
+  font-size: 1.25rem;
+}
+
+.trust-pillar-icon-box svg {
+  width: 1.4rem;
+  height: 1.4rem;
+  stroke: var(--gold-dark);
+}
+
+.trust-pillar-content h4 {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-rich);
+  margin-bottom: 0.3rem;
+  line-height: 1.25;
+}
+
+.trust-pillar-content p {
+  font-family: var(--font-sans);
+  font-size: 0.77rem;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+
+@media (max-width: 992px) {
+  .trust-pillars-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.4rem;
+  }
+  .trust-pillar-item:nth-child(2) {
+    border-right: none;
+  }
+}
+
+@media (max-width: 580px) {
+  .trust-pillars-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .trust-pillar-item {
+    border-right: none;
+    border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+    padding-bottom: 1rem;
+  }
+  .trust-pillar-item:last-child {
+    border-bottom: none;
+  }
+}
+
+/* Card Instant WhatsApp Inquiry Button */
+.btn-card-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  background: rgba(37, 211, 102, 0.1);
+  border: 1px solid rgba(37, 211, 102, 0.4);
+  color: #128C7E;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.45rem 0.75rem;
+  border-radius: var(--radius-xs);
+  text-decoration: none;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.btn-card-whatsapp:hover {
+  background: #25D366;
+  color: #ffffff;
+  border-color: #25D366;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+}
+
+.btn-card-whatsapp svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  fill: currentColor;
+}
+
+/* ==========================================================================
+   OFFICIAL SOCIAL & MESSAGING SVG ICONS (WhatsApp & Instagram)
+   ========================================================================== */
+.icon-whatsapp-svg {
+  display: inline-block;
+  vertical-align: -2px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.icon-instagram-svg {
+  display: inline-block;
+  vertical-align: -2px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.social-link-whatsapp {
+  color: #25D366;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.social-link-whatsapp:hover {
+  color: #128C7E;
+  transform: translateY(-1px);
+}
+
+.social-link-instagram {
+  color: #E1306C;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.social-link-instagram:hover {
+  color: #fd1d1d;
+  transform: translateY(-1px);
+}
+
+.social-card-insta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1.1rem;
+  border-radius: var(--radius-xs);
+  background: rgba(225, 48, 108, 0.08);
+  border: 1px solid rgba(225, 48, 108, 0.35);
+  color: #E1306C;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.social-card-insta-btn:hover {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  color: #ffffff;
+  border-color: transparent;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(225, 48, 108, 0.3);
+}
+
+/* ==========================================================================
+   ANTIQUE GOLD WASLI THEME: TRADITIONAL MINIATURE ART HERITAGE COMPONENTS
+   ========================================================================== */
+
+/* Handcrafted Traditional Mughal / Rajasthani Lotus & Vine Section Divider */
+.wasli-gold-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2.2rem 1rem;
+  color: var(--gold);
+}
+
+.wasli-divider-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(191, 163, 106, 0.35), rgba(191, 163, 106, 0.75));
+}
+
+.wasli-divider-line.right {
+  background: linear-gradient(90deg, rgba(191, 163, 106, 0.75), rgba(191, 163, 106, 0.35), transparent);
+}
+
+.wasli-divider-motif {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-dark);
+}
+
+.wasli-divider-svg {
+  width: 90px;
+  height: 24px;
+  color: var(--gold);
+  filter: drop-shadow(0 1px 1px rgba(255, 255, 255, 0.8));
+}
+
+/* Corner Frame Utility for Heritage Containers and Cards */
+.wasli-framed {
+  position: relative;
+}
+
+.wasli-framed::before,
+.wasli-framed::after {
+  content: "";
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-size: contain;
+  opacity: 0.45;
+  transition: opacity 0.3s ease;
+  z-index: 2;
+}
+
+/* Top-Left */
+.wasli-framed::before {
+  top: 8px;
+  left: 8px;
+  background-image: url("data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 32 L0 0 L32 0' fill='none' stroke='%23bfa36a' stroke-width='1.4'/%3E%3Cpath d='M4 32 L4 4 L32 4' fill='none' stroke='%23bfa36a' stroke-width='0.8' opacity='0.7'/%3E%3Cpath d='M4 4 Q16 6 18 18 Q6 16 4 4 Z' fill='%23bfa36a' opacity='0.4'/%3E%3Ccircle cx='18' cy='18' r='2' fill='%23bfa36a'/%3E%3C/svg%3E");
+}
+
+/* Bottom-Right */
+.wasli-framed::after {
+  bottom: 8px;
+  right: 8px;
+  background-image: url("data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M32 0 L32 32 L0 32' fill='none' stroke='%23bfa36a' stroke-width='1.4'/%3E%3Cpath d='M28 0 L28 28 L0 28' fill='none' stroke='%23bfa36a' stroke-width='0.8' opacity='0.7'/%3E%3Cpath d='M28 28 Q16 26 14 14 Q26 16 28 28 Z' fill='%23bfa36a' opacity='0.4'/%3E%3Ccircle cx='14' cy='14' r='2' fill='%23bfa36a'/%3E%3C/svg%3E");
+}
+
+.wasli-framed:hover::before,
+.wasli-framed:hover::after {
+  opacity: 0.8;
+}
+
+/* Corner bracket classes for pages and cards */
+.wasli-corner-tl,
+.wasli-corner-tr,
+.wasli-corner-bl,
+.wasli-corner-br {
+  position: absolute;
+  width: 54px;
+  height: 54px;
+  background-image: url('images/motif-gold-corner.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  opacity: 0.38;
+  z-index: 2;
+  transition: opacity 0.3s ease;
+}
+
+.wasli-corner-tl { top: 12px; left: 12px; }
+.wasli-corner-tr { top: 12px; right: 12px; transform: scaleX(-1); }
+.wasli-corner-bl { bottom: 12px; left: 12px; transform: scaleY(-1); }
+.wasli-corner-br { bottom: 12px; right: 12px; transform: scale(-1, -1); }
+
+/* Card Wasli Backing */
+.artform-card,
+.gallery-card,
+.stat-box,
+.timeline-card,
+.workshop-tier-card {
+  background: var(--bg-card);
+  border: 1px solid var(--gold-border);
+}
+
+/* Mobile responsive adjustments for Wasli vines */
+@media (max-width: 768px) {
+  body {
+    background-position: 
+      left 2px top 0,
+      right 2px top 0,
+      0 0,
+      0 0;
+    background-size: 
+      26px 180px,
+      26px 180px,
+      160px 160px,
+      100% 100%;
+  }
+  
+  .wasli-gold-divider {
+    padding: 1.5rem 0.5rem;
+    max-width: 90%;
+  }
+  
+  .wasli-divider-svg {
+    width: 64px;
+    height: 18px;
+  }
+}
+

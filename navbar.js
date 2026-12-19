@@ -29,7 +29,7 @@
       id: 'art-01',
       title: 'Princess with Pink Lotus',
       school: 'Kishangarh & Mewar School',
-      details: 'Hand-painted on antique Wasli with 24K pure Hilkari gold & emerald green pigments',
+      details: 'Hand-painted on antique Wasli with 22K pure Hilkari gold & emerald green pigments',
       priceINR: 195000,
       image: 'images/dropdown_art.jpg'
     },
@@ -37,7 +37,7 @@
       id: 'art-02',
       title: 'The Court of Maharaja Ranjit Singh',
       school: 'Sikh Durbar Heritage',
-      details: 'Monumental royal darbar with 24K Hilkari gold & natural mineral colors',
+      details: 'Monumental royal darbar with 22K Hilkari gold & natural mineral colors',
       priceINR: 320000,
       image: 'images/image7.jpeg'
     }
@@ -51,7 +51,7 @@
     },
     mughal: {
       img: 'images/school_mughal.jpg',
-      quote: '"Imperial durbar realism, single-hair squirrel brushwork, and 24K gold illumination."'
+      quote: '"Imperial durbar realism, single-hair squirrel brushwork, and 22K gold illumination."'
     },
     pahari: {
       img: 'images/school_pahari.jpg',
@@ -88,7 +88,7 @@
       index: 2,
       kicker: 'ROYAL DURBAR HERITAGE',
       headline: 'The Grand<br>Royal Courts',
-      summary: 'Centuries of regal legacy brought alive in single-hair squirrel brushwork and 24K pure gold illumination.',
+      summary: 'Centuries of regal legacy brought alive in single-hair squirrel brushwork and 22K pure gold illumination.',
       image: 'images/image4.jpeg'
     },
     {
@@ -441,7 +441,7 @@
       }
 
       const searchableArt = [
-        { title: 'Princess with Pink Lotus (Kishangarh)', type: 'Original Painting', desc: 'Hand-painted Wasli with pure 24K Hilkari gold & emerald green pigments', link: '#gallery' },
+        { title: 'Princess with Pink Lotus (Kishangarh)', type: 'Original Painting', desc: 'Hand-painted Wasli with pure 22K Hilkari gold & emerald green pigments', link: '#gallery' },
         { title: 'The Court of Maharaja Ranjit Singh', type: 'Durbar Heritage', desc: 'Monumental Sikh durbar featuring gold canopies and historic courtiers', link: '#gallery' },
         { title: 'Mughal Durbar Realism', type: 'Imperial Court Art', desc: 'Shah Jahan era assembly with single squirrel-hair realism', link: '#gallery' },
         { title: 'Radha Krishna in Monsoons (Kangra)', type: 'Pahari Poetics', desc: 'Lyrical devotional scene in lush Himalayan landscape', link: '#gallery' },
@@ -546,22 +546,25 @@
     const mobileDrawer = document.getElementById('mobile-drawer-backdrop');
     const mobileClose = document.getElementById('mobile-drawer-close');
 
-    mobileBtn?.addEventListener('click', () => {
+    function openMobileDrawer() {
       mobileDrawer?.classList.add('is-open');
-    });
+      document.body.classList.add('no-scroll');
+    }
 
-    mobileClose?.addEventListener('click', () => {
+    function closeMobileDrawer() {
       mobileDrawer?.classList.remove('is-open');
-    });
+      document.body.classList.remove('no-scroll');
+    }
+
+    mobileBtn?.addEventListener('click', openMobileDrawer);
+    mobileClose?.addEventListener('click', closeMobileDrawer);
 
     mobileDrawer?.addEventListener('click', (e) => {
-      if (e.target === mobileDrawer) mobileDrawer.classList.remove('is-open');
+      if (e.target === mobileDrawer) closeMobileDrawer();
     });
 
     document.querySelectorAll('.mobile-drawer-link').forEach((link) => {
-      link.addEventListener('click', () => {
-        mobileDrawer?.classList.remove('is-open');
-      });
+      link.addEventListener('click', closeMobileDrawer);
     });
   }
 
@@ -572,3 +575,4 @@
     initApp();
   }
 })();
+

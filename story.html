@@ -1,173 +1,1918 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#151c17">
-  <title>Our Story &amp; Royal Lineage — Master Om Prakash Kumawat | OM &amp; PRIYANKA</title>
-  <meta name="description" content="Explore the life, lineage, and sacred alchemy of senior miniature artist Om Prakash Kumawat and artist Priyanka Kumawat. Preserving India's royal schools across Rashtrapati Bhavan, PMO, and global collections.">
-  
+  <title>Our Story &amp; Lineage — Senior Artist Om Prakash &amp; Artist Priyanka | OM &amp; PRIYANKA MINIATURE ART
+  </title>
+  <meta name="description"
+    content="Discover the authentic story of OM &amp; PRIYANKA MINIATURE ART. An artistic legacy across generations: Senior Artist Om Prakash Kumawat (26+ years experience, mastering the diverse artistic traditions of Indian miniature painting) and Artist Priyanka Kumawat (Jaipur-based artist, daughter and artistic successor).">
+
   <!-- Preconnect & Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
   <!-- Master Stylesheet -->
   <link rel="stylesheet" href="navbar.css">
+
   <style>
-    /* Page specific story styles */
+    /* ==========================================================================
+       OM & PRIYANKA MINIATURE ART — OUR STORY & ARTISTIC LEGACY
+       International Luxury Art Gallery Aesthetic
+       Palette: Ivory (#fcfaf7, #f7f4ee), Charcoal (#111a15, #1b2620),
+                Muted Gold (#c5a059, #967433, #dfc38a), Warm Beige (#efebe2)
+       ========================================================================== */
+
+    /* Root and Page Overrides */
+    .story-page {
+      background-color: transparent;
+      color: var(--ink);
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Common Editorial Section Styles */
     .story-section {
-      padding: clamp(4.5rem, 8vw, 7rem) 0;
-      border-bottom: 1px solid var(--line);
+      padding: clamp(4.5rem, 8vw, 7.5rem) 0;
+      border-bottom: 1px solid rgba(191, 163, 106, 0.25);
+      position: relative;
+      overflow: hidden;
+      background-color: transparent;
     }
-    .story-section:nth-of-type(even) {
-      background: var(--bg-paper);
+
+    .story-section.bg-paper {
+      background-color: rgba(244, 236, 224, 0.45);
     }
-    .story-grid-2col {
+
+    .story-section.bg-cream {
+      background-color: rgba(238, 227, 210, 0.4);
+    }
+
+    .story-section.bg-charcoal {
+      background-color: var(--bg-dark);
+      color: #f7f4ee;
+    }
+
+    .story-section-header {
+      max-width: 820px;
+      margin: 0 auto 3.8rem;
+      text-align: center;
+    }
+
+    .story-section-header.text-left {
+      margin-left: 0;
+      text-align: left;
+    }
+
+    .story-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-family: var(--font-display);
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 1rem;
+    }
+
+    .story-section.bg-charcoal .story-kicker {
+      color: var(--gold-light);
+    }
+
+    .story-kicker-rule {
+      display: inline-block;
+      width: 2.2rem;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.7;
+    }
+
+    .story-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--ink-rich);
+      letter-spacing: -0.01em;
+      margin-bottom: 1.2rem;
+    }
+
+    .story-section.bg-charcoal .story-title {
+      color: #ffffff;
+    }
+
+    .story-title em {
+      font-style: italic;
+      font-weight: 300;
+    }
+
+    .story-lead {
+      font-family: var(--font-sans);
+      font-size: clamp(1.02rem, 1.4vw, 1.18rem);
+      font-weight: 300;
+      line-height: 1.8;
+      color: var(--ink-soft);
+    }
+
+    .story-section.bg-charcoal .story-lead {
+      color: #ded9cd;
+    }
+
+    /* --------------------------------------------------------------------------
+       1. HERO SECTION: "An Artistic Legacy Across Generations"
+       -------------------------------------------------------------------------- */
+    .story-hero-section {
+      padding: clamp(3rem, 6vw, 5.5rem) 0 clamp(4rem, 7vw, 6.5rem);
+      background: transparent;
+      border-bottom: 1px solid var(--line-gold);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .story-hero-section::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .story-hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(2.5rem, 5vw, 5.5rem);
+      align-items: center;
+    }
+
+    .hero-editorial-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.4rem 1rem;
+      background: rgba(197, 160, 89, 0.12);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-pill);
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      color: var(--gold-dark);
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-main-headline {
+      font-family: var(--font-serif);
+      font-size: clamp(2.8rem, 5.8vw, 4.6rem);
+      font-weight: 400;
+      line-height: 1.08;
+      color: var(--ink-rich);
+      letter-spacing: -0.015em;
+      margin-bottom: 1.6rem;
+    }
+
+    .hero-lead-narrative {
+      font-family: var(--font-serif);
+      font-size: clamp(1.2rem, 1.8vw, 1.45rem);
+      font-weight: 300;
+      line-height: 1.65;
+      color: var(--ink);
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-body-narrative {
+      font-size: 0.98rem;
+      color: var(--ink-soft);
+      line-height: 1.8;
+      margin-bottom: 2.2rem;
+    }
+
+    .hero-story-narrative {
+      margin-bottom: 2.2rem;
+    }
+
+    .hero-story-narrative p {
+      font-size: 1.02rem;
+      color: var(--ink-soft);
+      line-height: 1.8;
+      margin-bottom: 1.1rem;
+    }
+
+    .story-hero-section .story-artist-name {
+      color: var(--ink-rich);
+      font-weight: 600;
+      border-bottom: 1px solid rgba(197, 160, 89, 0.6);
+      padding-bottom: 1px;
+    }
+
+    .story-hero-section .story-tagline {
+      margin: 1.6rem 0 0.5rem;
+      padding: 0.85rem 0 0.85rem 1.25rem;
+      border-left: 3px solid var(--gold);
+      font-family: var(--font-serif);
+      font-size: 1.22rem;
+      font-style: italic;
+      color: var(--gold-dark);
+      line-height: 1.45;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-metrics-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.2rem;
+      padding: 1.4rem 1.6rem;
+      background: var(--bg-card);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 2.2rem;
+      position: relative;
+    }
+
+    .hero-metric-item {
+      text-align: left;
+      border-right: 1px solid rgba(27, 38, 32, 0.08);
+      padding-right: 1rem;
+    }
+
+    .hero-metric-item:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+
+    .hero-metric-num {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 600;
+      color: var(--gold-dark);
+      line-height: 1;
+      margin-bottom: 0.35rem;
+    }
+
+    .hero-metric-label {
+      font-size: 0.74rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      line-height: 1.35;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-story-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--ink-rich);
+      color: #ffffff;
+      padding: 0.95rem 1.8rem;
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      border-radius: var(--radius-xs);
+      border: 1px solid var(--ink-rich);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .btn-story-primary:hover {
+      background: var(--gold-dark);
+      border-color: var(--gold-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      color: #ffffff;
+    }
+
+    .btn-story-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: transparent;
+      color: var(--ink);
+      padding: 0.95rem 1.8rem;
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      border-radius: var(--radius-xs);
+      border: 1px solid var(--gold-border);
+      transition: var(--transition);
+    }
+
+    .btn-story-secondary:hover {
+      background: var(--bg-card);
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    /* Hero Visual Showcase */
+    .hero-showcase-box {
+      position: relative;
+    }
+
+    .hero-main-frame {
+      position: relative;
+      background: #ffffff;
+      padding: 0.9rem;
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-main-frame img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+      border-radius: 2px;
+    }
+
+    .hero-floating-quote {
+      position: absolute;
+      bottom: -1.8rem;
+      left: -2rem;
+      max-width: 340px;
+      background: var(--bg-card);
+      border: 1px solid var(--gold-border);
+      border-left: 4px solid var(--gold);
+      padding: 1.25rem 1.4rem;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-card);
+    }
+
+    .hero-floating-quote p {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.98rem;
+      color: var(--ink-rich);
+      line-height: 1.5;
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-floating-quote span {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-dark);
+    }
+
+    .hero-zoom-badge {
+      position: absolute;
+      top: 1.8rem;
+      right: 1.8rem;
+      background: rgba(17, 26, 21, 0.85);
+      backdrop-filter: blur(4px);
+      color: #ffffff;
+      padding: 0.35rem 0.75rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .hero-zoom-badge:hover {
+      background: var(--gold-dark);
+    }
+
+    /* --------------------------------------------------------------------------
+       2. SECTION: OUR HERITAGE (Journey, Traditional Techniques, Studio)
+       -------------------------------------------------------------------------- */
+    .heritage-intro-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: clamp(2.5rem, 5vw, 5rem);
       align-items: center;
+      margin-bottom: 4.5rem;
     }
-    .story-photo-frame {
-      border: 1px solid var(--gold-border);
-      padding: 0.8rem;
-      background: #ffffff;
-      border-radius: var(--radius-sm);
-      box-shadow: var(--shadow-md);
-      position: relative;
+
+    .heritage-text-block p {
+      font-size: 1.02rem;
+      color: var(--ink-soft);
+      line-height: 1.85;
+      margin-bottom: 1.2rem;
     }
-    .story-photo-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
+
+    .heritage-text-block strong {
+      color: var(--ink-rich);
+      font-weight: 600;
     }
-    .story-quote-card {
-      margin-top: 1.5rem;
-      padding: 1.4rem;
-      background: var(--bg-card);
+
+    .heritage-quote-banner {
+      padding: 1.6rem 2rem;
+      background: var(--bg-paper);
       border-left: 3px solid var(--gold);
       border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-      box-shadow: var(--shadow-sm);
-    }
-    .story-quote-card blockquote {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 1.05rem;
-      color: var(--ink-rich);
-      line-height: 1.6;
-      margin-bottom: 0.5rem;
-    }
-    .story-quote-card cite {
-      font-family: var(--font-sans);
-      font-size: 0.75rem;
-      color: var(--rust);
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-    .guru-scroll-list {
-      display: flex;
-      flex-direction: column;
-      gap: 1.2rem;
       margin-top: 1.8rem;
     }
-    .guru-box {
-      padding: 1.2rem 1.4rem;
-      background: var(--bg-card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-sm);
-      border-left: 3px solid var(--gold-dark);
-    }
-    .guru-box h4 {
-      font-family: var(--font-display);
-      font-size: 0.95rem;
+
+    .heritage-quote-banner blockquote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.12rem;
       color: var(--ink-rich);
-      margin-bottom: 0.3rem;
+      line-height: 1.6;
+      margin-bottom: 0.6rem;
     }
-    .guru-box p {
-      font-size: 0.85rem;
-      color: var(--ink-soft);
-      line-height: 1.5;
+
+    .heritage-quote-banner cite {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold-dark);
+      display: block;
     }
-    .alchemy-grid-4 {
+
+    .heritage-media-stack {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1.2rem;
+    }
+
+    .heritage-media-card {
+      background: #ffffff;
+      padding: 0.6rem;
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-sm);
+      position: relative;
+    }
+
+    .heritage-media-card img {
+      width: 100%;
+      height: 270px;
+      object-fit: cover;
+      display: block;
+      border-radius: 2px;
+    }
+
+    .heritage-media-caption {
+      padding: 0.7rem 0.5rem 0.3rem;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      line-height: 1.4;
+      font-family: var(--font-sans);
+    }
+
+    /* The 4 Sacred Pillars Grid */
+    .techniques-grid-4 {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 1.5rem;
-      margin-top: 3rem;
+      gap: 1.6rem;
+      margin-top: 2rem;
     }
-    .alchemy-box {
+
+    .technique-card {
       background: var(--bg-card);
-      padding: 1.8rem 1.5rem;
+      border: 1px solid rgba(197, 160, 89, 0.28);
+      background: rgba(255, 253, 248, 0.95);
+      border: 1px solid rgba(197, 160, 89, 0.35);
       border-radius: var(--radius-md);
-      border: 1px solid rgba(197, 160, 89, 0.3);
+      padding: 2.2rem 1.6rem 1.8rem;
       box-shadow: var(--shadow-sm);
+      box-shadow: 0 4px 18px rgba(78, 64, 45, 0.05);
+      position: relative;
       transition: var(--transition);
+      display: flex;
+      flex-direction: column;
     }
-    .alchemy-box:hover {
-      transform: translateY(-4px);
+
+    .technique-card:hover {
+      transform: translateY(-5px);
       box-shadow: var(--shadow-md);
       border-color: var(--gold);
     }
-    .alchemy-icon {
+
+    .technique-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 1.5rem;
+      right: 1.5rem;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .technique-card:hover::before {
+      opacity: 1;
+    }
+
+    .technique-num {
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.2em;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+    }
+
+    .technique-icon {
       font-size: 1.8rem;
       color: var(--gold-dark);
-      margin-bottom: 0.8rem;
+      margin-bottom: 1rem;
+      line-height: 1;
     }
-    .alchemy-box h3 {
+
+    .technique-card h3 {
       font-family: var(--font-serif);
-      font-size: 1.25rem;
+      font-size: 1.35rem;
+      font-weight: 500;
       color: var(--ink-rich);
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.3;
     }
-    .alchemy-box p {
-      font-size: 0.82rem;
+
+    .technique-card p {
+      font-size: 0.86rem;
       color: var(--ink-soft);
-      line-height: 1.55;
+      line-height: 1.65;
+      flex-grow: 1;
     }
-    .venue-card-item {
-      display: flex;
-      gap: 1rem;
-      padding: 1.2rem;
-      background: var(--bg-card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-sm);
+
+    .technique-tag {
+      display: inline-block;
+      margin-top: 1.2rem;
+      padding: 0.25rem 0.65rem;
+      background: var(--gold-faint);
+      color: var(--gold-dark);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      border-radius: var(--radius-xs);
+      text-transform: uppercase;
+      align-self: flex-start;
+    }
+
+    /* --------------------------------------------------------------------------
+       3. SECTION: MEET THE ARTISTS (Two Equal Editorial Profiles)
+       -------------------------------------------------------------------------- */
+    .artists-intro-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.9rem;
+      background: var(--gold-faint);
+      color: var(--gold-dark);
+      border-radius: var(--radius-pill);
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
       margin-bottom: 1rem;
     }
-    .venue-icon {
-      font-size: 1.4rem;
+
+    .dual-artists-container {
+      display: flex;
+      flex-direction: column;
+      gap: 4.5rem;
+    }
+
+    /* Individual Artist Editorial Profile Spread */
+    .artist-profile-card {
+      background: #ffffff;
+      border: 1px solid var(--gold-border);
+      background: rgba(255, 253, 248, 0.95);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      box-shadow: 0 10px 32px rgba(78, 64, 45, 0.07);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      position: relative;
+    }
+
+    .artist-profile-card.reverse-grid {
+      grid-template-columns: 1.05fr 0.95fr;
+    }
+
+    .artist-profile-visual {
+      background: var(--bg-paper);
+      padding: clamp(1.8rem, 3.5vw, 2.8rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-right: 1px solid rgba(197, 160, 89, 0.22);
+      position: relative;
+    }
+
+    .artist-profile-card.reverse-grid .artist-profile-visual {
+      border-right: none;
+      border-left: 1px solid rgba(197, 160, 89, 0.22);
+      order: 2;
+    }
+
+    .artist-portrait-frame {
+      background: #FAF7F0;
+      padding: 0.85rem;
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      border-radius: var(--radius-sm);
+      box-shadow: 0 6px 20px rgba(78, 64, 45, 0.08);
+      position: relative;
+    }
+
+    .artist-portrait-frame img {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+      border-radius: 2px;
+    }
+
+    /* Editorial Archival Placeholder for Priyanka Kumawat */
+    .archival-placeholder-frame {
+      width: 100%;
+      height: 440px;
+      background: linear-gradient(145deg, #fdfbf7 0%, #f3eee3 100%);
+      border: 2px solid var(--gold-border);
+      border-radius: 2px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2.2rem;
+      position: relative;
+      box-shadow: inset 0 0 40px rgba(197, 160, 89, 0.08);
+    }
+
+    .archival-placeholder-frame::before {
+      content: "";
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      pointer-events: none;
+    }
+
+    .archival-emblem-svg {
+      width: 72px;
+      height: 72px;
+      margin-bottom: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .archival-label-tag {
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
       color: var(--gold-dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .archival-name-title {
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      font-weight: 500;
+      color: var(--ink-rich);
+      margin-bottom: 0.35rem;
+      letter-spacing: -0.01em;
+    }
+
+    .archival-desig-sub {
+      font-size: 0.82rem;
+      color: var(--rust-dark);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .archival-meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.85rem;
+      background: rgba(197, 160, 89, 0.15);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-pill);
+      font-size: 0.73rem;
+      color: var(--ink-soft);
+      font-family: var(--font-sans);
+    }
+
+    .artist-visual-inset {
+      display: grid;
+      grid-template-columns: 100px 1fr;
+      gap: 1.1rem;
+      align-items: center;
+      margin-top: 1.4rem;
+      padding: 0.85rem 1.1rem;
+      background: var(--bg-card);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .artist-visual-inset:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .artist-visual-inset .inset-img-wrap {
+      width: 100px;
+      height: 75px;
+      background: #ffffff;
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2px;
+      overflow: hidden;
+    }
+
+    .artist-visual-inset img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 1px;
+    }
+
+    .artist-visual-inset-text h5 {
+      font-family: var(--font-serif);
+      font-size: 0.95rem;
+      color: var(--ink-rich);
+      margin-bottom: 0.15rem;
+    }
+
+    .artist-visual-inset-text p {
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      line-height: 1.35;
+    }
+
+    /* Artist Profile Information Column */
+    .artist-profile-content {
+      padding: clamp(2.2rem, 4.5vw, 3.8rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .artist-designation-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-display);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--rust-dark);
+      margin-bottom: 0.6rem;
+    }
+
+    .artist-name-headline {
+      font-family: var(--font-serif);
+      font-size: clamp(2.2rem, 3.6vw, 3rem);
+      font-weight: 400;
+      color: var(--ink-rich);
+      line-height: 1.15;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    .artist-subtitle-line {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--gold-dark);
+      margin-bottom: 1.6rem;
+    }
+
+    .artist-bio-text {
+      font-size: 0.96rem;
+      color: var(--ink-soft);
+      line-height: 1.8;
+      margin-bottom: 1.6rem;
+    }
+
+    .artist-bio-text p {
+      margin-bottom: 0.9rem;
+    }
+
+    .artist-bio-text strong {
+      color: var(--ink-rich);
+      font-weight: 600;
+    }
+
+    /* Specialities List */
+    .artist-specialities-wrap {
+      margin-bottom: 1.8rem;
+    }
+
+    .artist-specialities-title {
+      font-family: var(--font-display);
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-rich);
+      margin-bottom: 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .artist-specialities-title::after {
+      content: "";
+      flex-grow: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    .specialities-tags-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .speciality-tag {
+      padding: 0.35rem 0.75rem;
+      background: var(--bg-paper);
+      border: 1px solid rgba(197, 160, 89, 0.25);
+      border-radius: var(--radius-xs);
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.3;
+      transition: var(--transition);
+    }
+
+    .speciality-tag:hover {
+      background: #ffffff;
+      border-color: var(--gold);
+      color: var(--gold-dark);
+    }
+
+    .artist-quote-callout {
+      padding: 1.25rem 1.4rem;
+      background: var(--bg-paper);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin-top: 0.5rem;
+    }
+
+    .artist-quote-callout blockquote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1rem;
+      color: var(--ink-rich);
+      line-height: 1.6;
+      margin-bottom: 0.35rem;
+    }
+
+    .artist-quote-callout cite {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-dark);
+    }
+
+    /* --------------------------------------------------------------------------
+       4. SECTION: THE ARTISTIC SCHOOLS (Horizontal Editorial Layout)
+       -------------------------------------------------------------------------- */
+    .schools-editorial-section {
+      background: var(--bg-paper);
+      overflow: hidden;
+    }
+
+    .schools-nav-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+    }
+
+    .schools-counter-box {
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+    }
+
+    .schools-counter-box strong {
+      color: var(--gold-dark);
+      font-size: 1.05rem;
+    }
+
+    .schools-arrow-btns {
+      display: flex;
+      gap: 0.6rem;
+    }
+
+    .btn-school-nav {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--gold-border);
+      background: #ffffff;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-school-nav:hover {
+      background: var(--gold);
+      color: #ffffff;
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    /* Quick Filter Pills for Schools */
+    .schools-filter-track {
+      display: flex;
+      gap: 0.6rem;
+      overflow-x: auto;
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+      scrollbar-width: thin;
+      scrollbar-color: var(--gold) transparent;
+    }
+
+    .schools-filter-track::-webkit-scrollbar {
+      height: 4px;
+    }
+
+    .schools-filter-track::-webkit-scrollbar-thumb {
+      background: var(--gold-light);
+      border-radius: 4px;
+    }
+
+    .school-pill-btn {
+      padding: 0.5rem 1.1rem;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-pill);
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--ink-soft);
+      white-space: nowrap;
+      transition: var(--transition);
+    }
+
+    .school-pill-btn:hover,
+    .school-pill-btn.active {
+      background: var(--ink-rich);
+      color: #ffffff;
+      border-color: var(--ink-rich);
+    }
+
+    /* Horizontal Scroll Showcase Track */
+    .schools-horizontal-viewport {
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      padding: 1rem 0 2.5rem;
+      scrollbar-width: thin;
+      scrollbar-color: var(--gold) var(--line);
+    }
+
+    .schools-horizontal-viewport::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .schools-horizontal-viewport::-webkit-scrollbar-track {
+      background: rgba(27, 38, 32, 0.06);
+      border-radius: 3px;
+    }
+
+    .schools-horizontal-viewport::-webkit-scrollbar-thumb {
+      background: var(--gold);
+      border-radius: 3px;
+    }
+
+    .schools-cards-track {
+      display: flex;
+      gap: 1.8rem;
+      width: max-content;
+    }
+
+    .school-folio-card {
+      width: 360px;
+      background: #ffffff;
+      border: 1px solid var(--gold-border);
+      background: rgba(255, 253, 248, 0.95);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      box-shadow: 0 4px 18px rgba(78, 64, 45, 0.06);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .school-folio-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--gold);
+    }
+
+    .school-folio-img-wrap {
+      height: 240px;
+      position: relative;
+      overflow: hidden;
+      background: #0f1612;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.6rem;
+      box-sizing: border-box;
+    }
+
+    .school-folio-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center center;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.25));
+    }
+
+    .school-folio-card[data-index="6"] .school-folio-img-wrap {
+      background: #0d1410;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+    }
+
+    .school-folio-card[data-index="6"] .school-folio-img-wrap img {
+      object-fit: contain;
+      width: 100%;
+      height: 100%;
+    }
+
+    .school-folio-card:hover .school-folio-img-wrap img {
+      transform: scale(1.06);
+    }
+
+    .school-folio-badge {
+      position: absolute;
+      top: 0.9rem;
+      left: 0.9rem;
+      background: rgba(17, 26, 21, 0.88);
+      backdrop-filter: blur(4px);
+      color: var(--gold-light);
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-xs);
+      font-family: var(--font-display);
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: 1px solid rgba(197, 160, 89, 0.4);
+    }
+
+    .school-folio-zoom {
+      position: absolute;
+      bottom: 0.9rem;
+      right: 0.9rem;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(17, 26, 21, 0.85);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      opacity: 0;
+      transform: scale(0.8);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .school-folio-card:hover .school-folio-zoom {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .school-folio-body {
+      padding: 1.6rem 1.5rem 1.8rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .school-num-index {
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      letter-spacing: 0.18em;
+      margin-bottom: 0.4rem;
+      text-transform: uppercase;
+    }
+
+    .school-folio-body h3 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      color: var(--ink-rich);
+      margin-bottom: 0.3rem;
+      line-height: 1.25;
+    }
+
+    .school-region-sub {
+      font-size: 0.78rem;
+      color: var(--rust);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.85rem;
+    }
+
+    .school-folio-body p {
+      font-size: 0.86rem;
+      color: var(--ink-soft);
+      line-height: 1.65;
+      margin-bottom: 1.2rem;
+      flex-grow: 1;
+    }
+
+    .school-hallmarks-list {
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    .school-hallmarks-list strong {
+      color: var(--ink-rich);
+    }
+
+    /* --------------------------------------------------------------------------
+       5. SECTION: TWO GENERATIONS, ONE LEGACY
+       -------------------------------------------------------------------------- */
+    .generations-dialogue-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2rem, 4vw, 4rem);
+      margin-top: 3.5rem;
+      position: relative;
+    }
+
+    .generations-dialogue-wrap::after {
+      content: "✦";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--bg-card);
+      background: #FAF6EF;
+      border: 1px solid var(--gold);
+      color: var(--gold-dark);
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+      box-shadow: 0 4px 16px rgba(184, 147, 76, 0.18);
+      z-index: 2;
+    }
+
+    .generation-column-card {
+      background: var(--bg-card);
+      border: 1px solid var(--gold-border);
+      background: rgba(255, 253, 248, 0.95);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      border-radius: var(--radius-md);
+      padding: clamp(2rem, 4vw, 3.2rem);
+      box-shadow: var(--shadow-sm);
+      box-shadow: 0 4px 18px rgba(78, 64, 45, 0.05);
+      position: relative;
+    }
+
+    .gen-pillar-tag {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--gold-dark);
+      text-transform: uppercase;
+      margin-bottom: 0.6rem;
+    }
+
+    .generation-column-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.9rem;
+      font-weight: 500;
+      color: var(--ink-rich);
+      margin-bottom: 0.4rem;
+    }
+
+    .gen-artist-role {
+      font-size: 0.84rem;
+      color: var(--rust-dark);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 1.4rem;
+    }
+
+    .gen-points-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .gen-point-item {
+      display: flex;
+      gap: 0.9rem;
+      align-items: flex-start;
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+      line-height: 1.6;
+    }
+
+    .gen-bullet {
+      color: var(--gold-dark);
+      font-size: 1rem;
       flex-shrink: 0;
       margin-top: 0.1rem;
     }
-    .venue-info h4 {
-      font-family: var(--font-serif);
-      font-size: 1.1rem;
+
+    .gen-point-item strong {
       color: var(--ink-rich);
-      margin-bottom: 0.25rem;
     }
-    .venue-info p {
-      font-size: 0.82rem;
+
+    /* Generational Harmony Core Bar */
+    .generational-harmony-bar {
+      margin-top: 3.5rem;
+      background: linear-gradient(135deg, #f7f4ee 0%, #efebe2 100%);
+      border: 1px solid var(--gold-border);
+      background: linear-gradient(135deg, rgba(250, 246, 239, 0.95) 0%, rgba(243, 235, 221, 0.95) 100%);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      border-radius: var(--radius-md);
+      padding: 2.2rem 2.8rem;
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 2.5rem;
+      align-items: center;
+      box-shadow: 0 4px 18px rgba(78, 64, 45, 0.04);
+      position: relative;
+    }
+
+    .harmony-bar-title {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 400;
+      color: var(--ink-rich);
+      line-height: 1.3;
+    }
+
+    .harmony-bar-title span {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      color: var(--gold-dark);
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+
+    .harmony-bar-text {
+      font-size: 0.95rem;
       color: var(--ink-soft);
-      line-height: 1.45;
+      line-height: 1.75;
     }
-    @media (max-width: 900px) {
-      .story-grid-2col {
+
+    /* --------------------------------------------------------------------------
+       6. SECTION: OUR VISION ("Preserving India's Artistic Heritage. Inspiring the World.")
+       -------------------------------------------------------------------------- */
+    .story-vision-section {
+      background: radial-gradient(circle at 50% 30%, #1e2821 0%, #151c17 100%);
+      color: #ffffff;
+      padding: clamp(5.5rem, 9vw, 8.5rem) 0;
+      text-align: center;
+      position: relative;
+    }
+
+    .vision-inner-container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .vision-kicker-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.25em;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      margin-bottom: 1.8rem;
+    }
+
+    .vision-monumental-quote {
+      font-family: var(--font-serif);
+      font-size: clamp(2.4rem, 4.8vw, 4.2rem);
+      font-weight: 400;
+      line-height: 1.18;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+      margin-bottom: 2rem;
+    }
+
+    .vision-monumental-quote em {
+      font-style: italic;
+      color: var(--gold-light);
+    }
+
+    .vision-sub-narrative {
+      font-family: var(--font-sans);
+      font-size: clamp(1.02rem, 1.4vw, 1.15rem);
+      font-weight: 300;
+      line-height: 1.85;
+      color: #ded9cd;
+      margin-bottom: 3.2rem;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .vision-pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+      margin-bottom: 3.5rem;
+      text-align: left;
+    }
+
+    .vision-pillar-box {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(197, 160, 89, 0.25);
+      border-radius: var(--radius-sm);
+      padding: 1.8rem 1.5rem;
+      transition: var(--transition);
+    }
+
+    .vision-pillar-box:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--gold);
+      transform: translateY(-4px);
+    }
+
+    .vision-pillar-icon {
+      color: var(--gold-light);
+      font-size: 1.4rem;
+      margin-bottom: 0.7rem;
+    }
+
+    .vision-pillar-box h4 {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: #ffffff;
+      margin-bottom: 0.5rem;
+    }
+
+    .vision-pillar-box p {
+      font-size: 0.84rem;
+      color: #b7b0a2;
+      line-height: 1.6;
+    }
+
+    .vision-cta-suite {
+      display: flex;
+      justify-content: center;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-vision-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--gold);
+      color: #111a15;
+      padding: 1rem 2rem;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      border-radius: var(--radius-xs);
+      transition: var(--transition);
+      box-shadow: 0 4px 18px rgba(197, 160, 89, 0.35);
+    }
+
+    .btn-vision-gold:hover {
+      background: #ffffff;
+      color: var(--ink-rich);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-vision-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: transparent;
+      color: #ffffff;
+      padding: 1rem 2rem;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      border-radius: var(--radius-xs);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      transition: var(--transition);
+    }
+
+    .btn-vision-outline:hover {
+      border-color: var(--gold-light);
+      color: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    /* --------------------------------------------------------------------------
+       RESPONSIVE DESIGN ADAPTATIONS
+       -------------------------------------------------------------------------- */
+    @media (max-width: 1024px) {
+      .story-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 3.5rem;
+      }
+
+      .hero-showcase-box {
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .hero-floating-quote {
+        position: static;
+        margin-top: 1.2rem;
+        max-width: 100%;
+      }
+
+      .artist-profile-card,
+      .artist-profile-card.reverse-grid {
         grid-template-columns: 1fr;
       }
-      .alchemy-grid-4 {
+
+      .artist-profile-card.reverse-grid .artist-profile-visual {
+        order: 0;
+        border-left: none;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .artist-profile-visual {
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .heritage-intro-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .techniques-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .generations-dialogue-wrap {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .generations-dialogue-wrap::after {
+        display: none;
+      }
+
+      .generational-harmony-bar {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+        padding: 2rem;
+      }
+
+      .vision-pillars-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-metrics-bar {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.2rem;
+      }
+
+      .hero-metric-item:nth-child(2) {
+        border-right: none;
+      }
+
+      .techniques-grid-4 {
+        grid-template-columns: 1fr;
+      }
+
+      .school-folio-card {
+        width: 300px;
+      }
+
+      .artist-portrait-frame img,
+      .archival-placeholder-frame {
+        height: 360px;
+      }
+    }
+
+    /* ==========================================================================
+       PRESS ARCHIVE & NATIONAL RECOGNITION SECTION STYLES
+       ========================================================================== */
+    .press-section-intro {
+      text-align: center;
+      max-width: 820px;
+      margin: 0 auto 3.5rem;
+    }
+
+    .press-editorial-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2.5rem;
+      align-items: stretch;
+    }
+
+    .press-card {
+      background: #ffffff;
+      border: 1px solid var(--gold-border);
+      background: rgba(255, 253, 248, 0.95);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.05);
+      box-shadow: 0 8px 28px rgba(78, 64, 45, 0.06);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+      position: relative;
+    }
+
+    .press-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 45px rgba(197, 160, 89, 0.18);
+      border-color: var(--gold);
+    }
+
+    .press-img-wrap {
+      position: relative;
+      background: #111a15;
+      overflow: hidden;
+      aspect-ratio: 16 / 11;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border-bottom: 1px solid var(--gold-border);
+    }
+
+    .press-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .press-card:hover .press-img-wrap img {
+      transform: scale(1.03);
+    }
+
+    .press-badge-tag {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      background: rgba(17, 26, 21, 0.88);
+      color: var(--gold-light);
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      backdrop-filter: blur(6px);
+      padding: 0.35rem 0.85rem;
+      font-family: var(--font-display);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border-radius: 2px;
+      z-index: 2;
+    }
+
+    .press-zoom-pill {
+      position: absolute;
+      bottom: 1rem;
+      right: 1rem;
+      background: rgba(17, 26, 21, 0.85);
+      color: #ffffff;
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      backdrop-filter: blur(6px);
+      padding: 0.4rem 0.9rem;
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: background 0.3s ease;
+      z-index: 2;
+    }
+
+    .press-card:hover .press-zoom-pill {
+      background: var(--gold);
+      color: var(--ink-rich);
+    }
+
+    .press-card-body {
+      padding: 2rem 2.2rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      background: #fdfbf7;
+    }
+
+    .press-publication-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.8rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 1px dashed rgba(197, 160, 89, 0.3);
+      font-family: var(--font-display);
+      font-size: 0.76rem;
+      color: var(--gold-dark);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .press-headline-hindi {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      line-height: 1.35;
+      color: var(--ink-rich);
+      margin-bottom: 0.8rem;
+      font-weight: 600;
+    }
+
+    .press-headline-en {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--gold-dark);
+      line-height: 1.45;
+      margin-bottom: 1rem;
+    }
+
+    .press-narrative-summary {
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      line-height: 1.7;
+      color: var(--ink-soft);
+      margin-bottom: 1.4rem;
+      flex-grow: 1;
+    }
+
+    .press-highlights-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: auto;
+    }
+
+    .press-pill {
+      background: rgba(197, 160, 89, 0.1);
+      border: 1px solid rgba(197, 160, 89, 0.25);
+      color: var(--ink-rich);
+      padding: 0.25rem 0.7rem;
+      font-size: 0.72rem;
+      font-weight: 500;
+      border-radius: 2px;
+      font-family: var(--font-sans);
+    }
+
+    /* ==========================================================================
+       EXHIBITION CHRONICLES & LIVE ATELIER SECTION STYLES
+       ========================================================================== */
+    .exhibition-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      align-items: stretch;
+    }
+
+    .exhibition-card {
+      background: #ffffff;
+      border: 1px solid var(--gold-border);
+      background: rgba(255, 253, 248, 0.95);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      box-shadow: 0 8px 24px rgba(78, 64, 45, 0.06);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+      position: relative;
+    }
+
+    .exhibition-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px rgba(197, 160, 89, 0.2);
+      border-color: var(--gold);
+    }
+
+    .exhibition-img-frame {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      background: #111a15;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .exhibition-img-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .exhibition-card:hover .exhibition-img-frame img {
+      transform: scale(1.05);
+    }
+
+    .exhibition-card-body {
+      padding: 1.6rem 1.8rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      background: #ffffff;
+    }
+
+    .exhibition-card-meta {
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--gold-dark);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+
+    .exhibition-card-title {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      line-height: 1.3;
+      color: var(--ink-rich);
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+
+    .exhibition-card-desc {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      line-height: 1.65;
+      color: var(--ink-soft);
+      margin-bottom: 1.2rem;
+      flex-grow: 1;
+    }
+
+    .exhibition-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid rgba(197, 160, 89, 0.2);
+      padding-top: 0.8rem;
+      margin-top: auto;
+      font-size: 0.75rem;
+      color: var(--gold-dark);
+    }
+
+    @media (max-width: 1024px) {
+      .press-editorial-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .exhibition-grid-3 {
         grid-template-columns: repeat(2, 1fr);
       }
     }
-    @media (max-width: 580px) {
-      .alchemy-grid-4 {
+
+    /* Translucent Wasli Header Tint */
+    .story-page .site-header {
+      background: rgba(252, 248, 240, 0.96);
+      border-bottom: 1px solid rgba(197, 160, 89, 0.25);
+    }
+
+    .story-page .site-header.is-scrolled {
+      background: rgba(250, 245, 236, 0.98);
+      box-shadow: 0 4px 20px rgba(78, 64, 45, 0.08);
+    }
+
+    @media (max-width: 768px) {
+      .exhibition-grid-3 {
         grid-template-columns: 1fr;
+      }
+
+      .press-card-body {
+        padding: 1.5rem 1.4rem;
+      }
+
+      .exhibition-card-body {
+        padding: 1.4rem;
+      }
+
+      .story-bg-watermark.watermark-buta-left {
+        width: 140px;
+        height: 240px;
+        left: -50px;
+        opacity: 0.038;
+      }
+
+      .story-bg-watermark.watermark-buta-right {
+        width: 140px;
+        height: 240px;
+        right: -50px;
+        opacity: 0.038;
+      }
+
+      .story-bg-watermark.watermark-lotus-center {
+        width: 260px;
+        height: 260px;
+        opacity: 0.03;
+      }
+
+      .story-bg-watermark.watermark-vine-left,
+      .story-bg-watermark.watermark-vine-right {
+        display: none;
+      }
+
+      .hashiya-corner-accent {
+        width: 18px;
+        height: 18px;
+        opacity: 0.28;
+      }
+
+      .story-folio-divider {
+        max-width: 320px;
+        height: 24px;
+        opacity: 0.35;
       }
     }
   </style>
 </head>
-<body>
+
+<body class="story-page">
 
   <!-- Top Curator Bar -->
   <div class="top-curator-bar" role="region" aria-label="Announcement">
@@ -181,7 +1926,8 @@
       </div>
       <div class="top-bar-right">
         <span class="top-bar-shipping">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="width:1rem;height:1rem;color:var(--gold-light);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"
+            style="width:1rem;height:1rem;color:var(--gold-light);">
             <rect x="1" y="3" width="15" height="13" rx="1"></rect>
             <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
             <circle cx="5.5" cy="18.5" r="2.5"></circle>
@@ -190,7 +1936,15 @@
           Worldwide Shipping
         </span>
         <span class="top-bar-separator">|</span>
+        <a href="mailto:kumawato347@gmail.com" style="color: var(--gold-light);">✉ kumawato347@gmail.com</a>
+        <span class="top-bar-separator">|</span>
+        <a href="https://wa.me/918209399076" target="_blank" rel="noopener noreferrer" style="color: #25D366; font-weight: 600; display: inline-flex; align-items: center; gap: 0.35rem;">
+          <svg class="icon-whatsapp-svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/></svg>
+          +91 82093 99076
+        </a>
+        <span class="top-bar-separator">|</span>
         <a href="story.html" style="color: #ffffff; font-weight: 600;">Our Story</a>
+        <span class="top-bar-separator">|</span>
         <a href="contact.html">Contact</a>
         <span class="top-bar-separator">|</span>
         <div class="currency-lang-wrap">
@@ -211,15 +1965,21 @@
       <!-- Royal Intertwined OP Monogram Logo -->
       <a href="index.html" class="site-brand" aria-label="OM & PRIYANKA Home">
         <div class="brand-emblem-wrap">
-          <svg class="brand-emblem-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <circle cx="50" cy="50" r="46" stroke="#c5a059" stroke-width="1.2" stroke-opacity="0.45" stroke-dasharray="2 2" />
+          <svg class="brand-emblem-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <circle cx="50" cy="50" r="46" stroke="#c5a059" stroke-width="1.2" stroke-opacity="0.45"
+              stroke-dasharray="2 2" />
             <circle cx="50" cy="50" r="42" stroke="#c5a059" stroke-width="0.8" stroke-opacity="0.75" />
             <path d="M50 4 Q50 8 48 9 Q50 10 50 14 Q50 10 52 9 Q50 8 50 4Z" fill="#c5a059" />
             <path d="M50 86 Q50 90 48 91 Q50 92 50 96 Q50 92 52 91 Q50 90 50 86Z" fill="#c5a059" />
             <path d="M14 45 Q17 48 18 50 Q17 52 14 55 Q16 52 18 50 Q16 48 14 45Z" fill="#c5a059" />
             <path d="M86 45 Q83 48 82 50 Q83 52 86 55 Q84 52 82 50 Q84 48 86 45Z" fill="#c5a059" />
-            <path d="M48 20 C32 20 23 32 23 50 C23 68 32 80 48 80 C64 80 73 68 73 50 C73 32 64 20 48 20 Z M48 24.5 C60.5 24.5 67 34.5 67 50 C67 65.5 60.5 75.5 48 75.5 C35.5 75.5 29 65.5 29 50 C29 34.5 35.5 24.5 48 24.5 Z" fill="#b89b64" />
-            <path d="M38 28 H58 C68 28 74 34 74 43 C74 52 67 58 57 58 H46 V72 H49 C50.5 72 52 73 52 74.5 C52 76 50.5 77 49 77 H35 C33.5 77 32 76 32 74.5 C32 73 33.5 72 35 72 H38 V33 H35 C33.5 33 32 32 32 30.5 C32 29 33.5 28 35 28 Z M46 33 V53 H56 C63 53 67.5 49 67.5 43 C67.5 37 63 33 56 33 Z" fill="#8f723c" />
+            <path
+              d="M48 20 C32 20 23 32 23 50 C23 68 32 80 48 80 C64 80 73 68 73 50 C73 32 64 20 48 20 Z M48 24.5 C60.5 24.5 67 34.5 67 50 C67 65.5 60.5 75.5 48 75.5 C35.5 75.5 29 65.5 29 50 C29 34.5 35.5 24.5 48 24.5 Z"
+              fill="#b89b64" />
+            <path
+              d="M38 28 H58 C68 28 74 34 74 43 C74 52 67 58 57 58 H46 V72 H49 C50.5 72 52 73 52 74.5 C52 76 50.5 77 49 77 H35 C33.5 77 32 76 32 74.5 C32 73 33.5 72 35 72 H38 V33 H35 C33.5 33 32 32 32 30.5 C32 29 33.5 28 35 28 Z M46 33 V53 H56 C63 53 67.5 49 67.5 43 C67.5 37 63 33 56 33 Z"
+              fill="#8f723c" />
           </svg>
         </div>
         <div class="brand-title-wrap">
@@ -228,60 +1988,10 @@
         </div>
       </a>
 
-      <!-- Primary Navigation Links (All 8 Core Sections) -->
+      <!-- Primary Navigation Links -->
       <nav class="primary-nav" aria-label="Main atelier navigation">
         <li class="nav-item">
           <a href="index.html" class="nav-link">Home</a>
-        </li>
-        <li class="nav-item has-dropdown">
-          <a href="art-traditions.html" class="nav-link">
-            Art &amp; Traditions
-            <svg class="nav-chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-          </a>
-          <div class="dropdown-popover art-forms-dropdown">
-            <div class="dropdown-caret"></div>
-            <div class="dropdown-content-grid">
-              <div class="dropdown-schools-list">
-                <a href="art-traditions.html#rajasthani" class="dropdown-school-link active" data-school="rajasthani">
-                  <span>Rajasthani</span>
-                  <svg class="item-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-                <a href="art-traditions.html#mughal" class="dropdown-school-link" data-school="mughal">
-                  <span>Mughal</span>
-                  <svg class="item-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-                <a href="art-traditions.html#pahari" class="dropdown-school-link" data-school="pahari">
-                  <span>Pahari</span>
-                  <svg class="item-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-                <a href="art-traditions.html#deccani" class="dropdown-school-link" data-school="deccani">
-                  <span>Deccani</span>
-                  <svg class="item-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-                <a href="art-traditions.html#sikh" class="dropdown-school-link" data-school="sikh">
-                  <span>Sikh</span>
-                  <svg class="item-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-                <a href="art-traditions.html#malwa" class="dropdown-school-link" data-school="malwa">
-                  <span>Malwa</span>
-                  <svg class="item-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-                <div class="dropdown-divider"></div>
-                <a href="art-traditions.html" class="dropdown-school-link highlight" data-school="all">
-                  <span>All Art Forms</span>
-                  <svg class="item-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                </a>
-              </div>
-              <div class="dropdown-feature-card">
-                <div class="dropdown-img-wrap">
-                  <img id="dropdown-preview-img" src="images/dropdown_art.jpg" alt="Princess with Lotus Indian Miniature Painting" loading="eager">
-                </div>
-                <p id="dropdown-preview-quote" class="dropdown-quote">
-                  "Each style tells a different story, all rooted in India’s rich artistic heritage."
-                </p>
-              </div>
-            </div>
-          </div>
         </li>
         <li class="nav-item">
           <a href="collections.html" class="nav-link">Our Collections</a>
@@ -306,219 +2016,1429 @@
       <!-- Right Header Actions -->
       <div class="header-actions">
         <button type="button" class="nav-icon-btn" data-action="open-search-modal" aria-label="Search artworks">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
         </button>
         <button type="button" class="nav-icon-btn" data-action="open-user-modal" aria-label="Collector profile">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
         </button>
         <button type="button" class="nav-icon-btn" data-action="toggle-bag" aria-label="View collector bag">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
           <span class="bag-counter-badge">2</span>
         </button>
         <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open mobile menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.3rem;height:1.3rem;" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            style="width:1.3rem;height:1.3rem;" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
         </button>
       </div>
-    </div>
-  </header>
-
-  <!-- Page Hero Header -->
-  <header class="page-hero">
-    <div class="page-hero-container">
-      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
-        <a href="index.html">Home</a>
-        <span>&bull;</span>
-        <span>Our Story &amp; Lineage</span>
-      </nav>
-      <h1 class="page-hero-title">Where Centuries of Lineage Breathe Upon a Single Hair</h1>
-      <p class="page-hero-subtitle">
-        The life, devotion, and sacred alchemy of Senior Artist Om Prakash Kumawat and Artist Priyanka Kumawat. Preserving India's royal schools across Rashtrapati Bhavan, the PMO, and global collections.
-      </p>
     </div>
   </header>
 
   <main>
-    <!-- Section 1: The Master & The Boraj Roots -->
-    <section class="story-section">
-      <div class="section-container">
-        <div class="story-grid-2col">
-          <div>
-            <div class="section-kicker">
-              <span class="kicker-rule"></span>
-              LIVING MASTER OF RAJASTHAN
-            </div>
-            <h2 class="section-main-title">The Roots of Boraj &amp; Guru-Shishya Parampara</h2>
-            <p style="color: var(--ink-soft); font-size: 1rem; line-height: 1.8; margin-top: 1rem;">
-              Born in 1986 in the historic village of Boraj near Jaipur, <strong>Om Prakash Kumawat</strong> has spent more than twenty-six years in quiet, transcendent dialogue with India’s greatest miniature painting traditions.
-            </p>
-            <p style="color: var(--ink-soft); font-size: 1rem; line-height: 1.8; margin-top: 0.8rem;">
-              Recognizing that miniature art is not merely an aesthetic pursuit but a spiritual tapasya (devotion), he surrendered himself completely to the sacred Guru-Shishya parampara of Jaipur, learning the ancient science of facial contouring (*chinnha-vidya*) and Hilkari gold levigation.
-            </p>
-            
-            <div class="guru-scroll-list">
-              <div class="guru-box">
-                <h4>Shri Rajesh Ji &bull; Composition &amp; Geometry</h4>
-                <p>Mastered the mathematical balance of royal durbar courts, elephant cavalries, and perspective.</p>
-              </div>
-              <div class="guru-box">
-                <h4>Shri Rajendra Gaid Ji &bull; Mineral Extraction</h4>
-                <p>Unveiled the secrets of natural gemstone grinding, lapis lazuli levigation, and Hilkari gold.</p>
-              </div>
-              <div class="guru-box">
-                <h4>Shri R.K. Sharma Ji &bull; Devotional *Bhava*</h4>
-                <p>Instilled the classical philosophy, emotional depth, and poetic lyricism that define Kangra and Mewar.</p>
-              </div>
-            </div>
-          </div>
+    <!-- ========================================================================
+         1. HERO SECTION: "An Artistic Legacy Across Generations"
+         ======================================================================== -->
+    <section class="story-hero-section">
+      <!-- Traditional Subtle Miniature Watermark Motifs -->
+      <div class="story-bg-watermark watermark-buta-left" aria-hidden="true">
+        <img src="images/motif-mughal-buta.svg" alt="">
+      </div>
+      <div class="story-bg-watermark watermark-lotus-topright" aria-hidden="true">
+        <img src="images/motif-lotus-flower.svg" alt="">
+      </div>
 
+      <div class="section-container">
+        <!-- Breadcrumb Navigation -->
+        <nav class="breadcrumb-nav" aria-label="Breadcrumb" style="margin-bottom: 2rem;">
+          <a href="index.html">Home</a>
+          <span>&bull;</span>
+          <span style="color: var(--ink-rich); font-weight: 500;">Our Story &amp; Lineage</span>
+        </nav>
+
+        <div class="story-hero-grid">
           <div>
-            <div class="story-photo-frame">
-              <img src="images/image2.jpeg" alt="Master Om Prakash Kumawat studying a miniature artwork at his atelier desk" loading="eager">
+            <div class="hero-editorial-badge">
+              <span>✦</span> OM &amp; PRIYANKA MINIATURE ART &bull; JAIPUR
             </div>
-            <div class="story-quote-card">
-              <blockquote>
-                "A small miniature takes months, but preparing the colors takes longer still. It demands complete surrender. You do not paint through glass; you hold your breath and steady your gaze until the universe appears without a single flaw."
-              </blockquote>
-              <cite>&mdash; Om Prakash Kumawat (Dainik Bhaskar Feature)</cite>
+
+            <h1 class="hero-main-headline">
+              An Artistic Legacy Across Generations
+            </h1>
+
+            <p class="hero-lead-narrative">
+              Two artists, two unique creative journeys, and one shared passion — keeping India's traditional miniature
+              art alive.
+            </p>
+
+            <div class="hero-story-narrative">
+              <p>
+                Based in Jaipur, OM &amp; PRIYANKA MINIATURE ART brings together the experience of Senior Artist <strong
+                  class="story-artist-name">Om Prakash Kumawat</strong> and the creativity of <strong
+                  class="story-artist-name">Priyanka Kumawat</strong>, his daughter and artistic successor.
+              </p>
+              <p>
+                With over 26 years of experience, <strong class="story-artist-name">Om Prakash Kumawat</strong> has
+                dedicated his life to mastering the traditional Indian miniature painting style. Continuing this
+                artistic journey, <strong class="story-artist-name">Priyanka</strong> brings her own creativity, ideas,
+                and artistic expression to this beautiful tradition.
+              </p>
+              <p>
+                Together, they create artworks that connect India's rich artistic heritage with a new generation, using
+                traditional techniques, handmade Wasli paper, and fine detailing.
+              </p>
+              <div class="story-tagline">
+                A tradition passed down. A new vision carried forward.
+              </div>
+            </div>
+
+            <!-- Key Atelier Metrics -->
+            <div class="hero-metrics-bar">
+              <div class="hero-metric-item">
+                <div class="hero-metric-num">26+</div>
+                <div class="hero-metric-label">Years of Mastery</div>
+              </div>
+              <div class="hero-metric-item">
+                <div class="hero-metric-num">9+</div>
+                <div class="hero-metric-label">Artistic Traditions</div>
+              </div>
+              <div class="hero-metric-item">
+                <div class="hero-metric-num">100%</div>
+                <div class="hero-metric-label">Mineral &amp; 22K Gold</div>
+              </div>
+              <div class="hero-metric-item">
+                <div class="hero-metric-num">2</div>
+                <div class="hero-metric-label">Generations, 1 Legacy</div>
+              </div>
+            </div>
+
+              <div class="hero-cta-group">
+                <a href="#meet-the-artists" class="btn-story-primary">
+                  Meet the Artists &darr;
+                </a>
+                <a href="#press-recognition" class="btn-story-secondary">
+                  Press Coverage &darr;
+                </a>
+                <a href="#exhibition-chronicles" class="btn-story-secondary"
+                  style="border-color: var(--gold-border); color: var(--gold-light);">
+                  Exhibitions &darr;
+                </a>
+              </div>
+            </div>
+
+            <!-- Hero Right Visual Presentation -->
+            <div class="hero-showcase-box">
+              <div class="hero-main-frame">
+                <img src="images/omprakash-studio-magnifier.jpg"
+                  alt="Master Om Prakash Kumawat painting intricate miniature details with magnifying lamp in the Jaipur atelier"
+                  loading="eager" data-full-image="images/omprakash-studio-magnifier.jpg"
+                  data-image-alt="Senior Artist Om Prakash Kumawat painting with single hair brush at Jaipur atelier">
+                <div class="hero-zoom-badge" data-full-image="images/omprakash-studio-magnifier.jpg"
+                  data-image-alt="Single-Hair Squirrel Brushwork in the Jaipur Atelier">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    style="width:0.9rem;height:0.9rem;" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Zoom Atelier Work
+                </div>
+              </div>
+
+              <div class="hero-floating-quote">
+                <p>
+                  "A miniature painting is not an image; it is an act of deep contemplation where every leaf, eye, and
+                  jewel demands stillness of breath."
+                </p>
+                <span>Om Prakash Kumawat &bull; Senior Artist</span>
+              </div>
             </div>
           </div>
         </div>
-      </div>
     </section>
 
-    <!-- Section 2: The Sacred Alchemy -->
-    <section class="story-section">
+    <!-- ========================================================================
+         2. SECTION: OUR HERITAGE (Journey, Traditional Techniques, Atelier)
+         ======================================================================== -->
+    <section class="story-section bg-paper" id="heritage">
+
       <div class="section-container">
-        <div style="text-align: center; max-width: 720px; margin: 0 auto 3rem;">
-          <div class="section-kicker" style="justify-content: center;">
-            <span class="kicker-rule"></span>
-            MATERIALS UNTOUCHED BY TIME
-            <span class="kicker-rule"></span>
+        <div class="story-section-header">
+          <div class="story-kicker">
+            <span class="story-kicker-rule"></span>
+            THE SACRED CRAFT &bull; JAIPUR
+            <span class="story-kicker-rule"></span>
           </div>
-          <h2 class="section-main-title">The Sacred Alchemy: From Earth to Eternity</h2>
-          <p style="color: var(--ink-soft); font-size: 1rem; line-height: 1.7; margin-top: 0.8rem;">
-            In an era of mass reproduction, Master Om Prakash Kumawat adheres strictly to the orthodox techniques practiced in royal karkhanas six centuries ago.
+          <h2 class="story-title">Our Heritage &amp; The Sacred Atelier</h2>
+          <p class="story-lead">
+            Centuries of knowledge, mineral alchemy, and Guru-Shishya devotion preserved untouched by modern
+            mechanization.
           </p>
         </div>
 
-        <div class="alchemy-grid-4">
-          <div class="alchemy-box">
-            <div class="alchemy-icon">◈</div>
+        <div class="heritage-intro-grid">
+          <div class="heritage-text-block">
+            <p>
+              The artistic journey of <strong>OM &amp; PRIYANKA MINIATURE ART</strong> is grounded in the historic
+              Guru-Shishya parampara of Rajasthan. In an era dominated by synthetic pigments and fleeting digital
+              reproductions, our atelier continues to practice miniature painting exactly as it was conceived in royal
+              karkhanas over six centuries ago.
+            </p>
+            <p>
+              Every artwork represents weeks and often months of solitary discipline. The process begins not on paper,
+              but in the patient gathering of earth’s rarest elements: unearthing semi-precious lapis lazuli and
+              malachite, harvesting wild gum arabic from acacia trees, and preparing archival Wasli surfaces capable of
+              surviving for centuries without yellowing or decay.
+            </p>
+            <div class="heritage-quote-banner">
+              <blockquote>
+                "To create a traditional miniature is to surrender completely to patience. You do not paint through
+                haste; you hold your breath and steady your gaze until the universe appears without a single flaw."
+              </blockquote>
+              <cite>Atelier Philosophy &bull; OM &amp; PRIYANKA</cite>
+            </div>
+          </div>
+
+          <div class="heritage-media-stack">
+            <div class="heritage-media-card" data-full-image="images/pigment-seashells-mandala.jpg"
+              data-image-alt="Handmade natural gemstone pigments in authentic ocean seashells arranged in floral mandala">
+              <img src="images/pigment-seashells-mandala.jpg"
+                alt="Mandala of natural mineral pigments inside authentic ocean seashells" loading="lazy">
+              <div class="heritage-media-caption">
+                <strong>Natural Mineral Pigments:</strong> Raw lapis lazuli, malachite, yellow ochre, and cinnabar
+                ground in real ocean seashells with natural gum arabic.
+              </div>
+            </div>
+            <div class="heritage-media-card" data-full-image="images/hilkari-22k-gold-cups.jpg"
+              data-image-alt="22K pure Hilkari liquid gold in ceramic cups for miniature illumination">
+              <img src="images/hilkari-22k-gold-cups.jpg"
+                alt="22K Hilkari gold leaf ground into liquid gold in ceramic cups" loading="lazy">
+              <div class="heritage-media-caption">
+                <strong>22K Hilkari Gold:</strong> Genuine twenty-two-karat gold leaf levigated with wild acacia gum for
+                royal court illumination.
+              </div>
+            </div>
+            <div class="heritage-media-card" data-full-image="images/jaipur-studio-interior.jpg"
+              data-image-alt="Inside the sunlit OM &amp; PRIYANKA atelier in Jaipur">
+              <img src="images/jaipur-studio-interior.jpg"
+                alt="The sunlit OM &amp; PRIYANKA miniature art atelier studio in Jaipur" loading="lazy">
+              <div class="heritage-media-caption">
+                <strong>The Jaipur Atelier Sanctuary:</strong> Low chowki desks, masnads, and jars of mineral ores where
+                generations create in meditative stillness.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- The 4 Pillars of Classical Miniature Alchemy -->
+        <div class="techniques-grid-4">
+          <div class="technique-card">
+            <div class="technique-num">Pillar 01</div>
+            <div class="technique-icon">◈</div>
             <h3>Handmade Wasli Paper</h3>
-            <p>Multiple layers of unbleached sunn-hemp and cotton rag paper fused with wheat starch, burnished for days with an agate stone (*gholta*) for a porcelain sheen.</p>
+            <p>
+              Multiple layers of unbleached sunn-hemp and pure cotton rag paper bound with natural wheat starch, dried
+              under the Jaipur sun, and burnished for days with a smooth agate stone (<em>gholta</em>) to produce a
+              porcelain-like, non-porous surface.
+            </p>
+            <span class="technique-tag">Archival Lifespan 500+ Yrs</span>
           </div>
-          <div class="alchemy-box">
-            <div class="alchemy-icon">✦</div>
-            <h3>100% Mineral Stones</h3>
-            <p>Raw lapis lazuli for ultramarine blues, malachite for deep jade greens, cinnabar (hinglu) for vermilion, and conch shell white ground in real seashells.</p>
+
+          <div class="technique-card">
+            <div class="technique-num">Pillar 02</div>
+            <div class="technique-icon">✦</div>
+            <h3>100% Mineral Pigments</h3>
+            <p>
+              Authentic semi-precious mineral stones ground by hand with pestle and mortar: lapis lazuli for ultramarine
+              blues, malachite for deep jade greens, cinnabar (<em>hinglu</em>) for vermilion, and conch shell white
+              cured in seashells with babool gum.
+            </p>
+            <span class="technique-tag">Pure Gemstone Ores</span>
           </div>
-          <div class="alchemy-box">
-            <div class="alchemy-icon">✒</div>
+
+          <div class="technique-card">
+            <div class="technique-num">Pillar 03</div>
+            <div class="technique-icon">✒</div>
             <h3>Single-Hair Squirrel Brush</h3>
-            <p>Hand-crafted brushes (*kalam*) bound inside bird quills, tapering to a single micro-point finer than human hair to execute the famed *pardaz* stippling.</p>
+            <p>
+              Hand-crafted brushes (<em>kalam</em>) fashioned from winter hairs of mountain squirrels, bound delicately
+              inside bird quills with silk thread. The brush tapers to a single micro-point capable of executing the
+              famed <em>pardaz</em> stippling.
+            </p>
+            <span class="technique-tag">Microscopic Precision</span>
           </div>
-          <div class="alchemy-box">
-            <div class="alchemy-icon">★</div>
-            <h3>24K Hilkari Gold</h3>
-            <p>Pure twenty-four-karat gold leaf rubbed with gum arabic and honey into liquid gold powder, burnished with a heated agate needle for a permanent celestial gleam.</p>
+
+          <div class="technique-card">
+            <div class="technique-num">Pillar 04</div>
+            <div class="technique-icon">★</div>
+            <h3>22K Hilkari Gold</h3>
+            <p>
+              Pure twenty-two-karat gold leaf rubbed patiently between the hands with honey and gum arabic into liquid
+              gold pigment. Once painted on royal robes and jewelry, it is burnished with an agate needle for an
+              enduring celestial luster.
+            </p>
+            <span class="technique-tag">Pure 22K Leaf Levigation</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section 3: National Provenance & Curated Honors -->
-    <section class="story-section">
+    <!-- ========================================================================
+         3. SECTION: MEET THE ARTISTS (Two Equal Editorial Profiles)
+         ======================================================================== -->
+    <section class="story-section" id="meet-the-artists">
       <div class="section-container">
-        <div class="story-grid-2col">
-          <div class="story-photo-frame">
-            <img src="images/image7.jpeg" alt="The monumental Durbar of Maharaja Ranjit Singh miniature painting" loading="lazy">
-            <div style="padding: 1.2rem; background: var(--bg-paper); border-top: 1px solid var(--line);">
-              <span class="card-badge" style="position: static; display: inline-block; margin-bottom: 0.5rem;">Monumental Masterpiece</span>
-              <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--ink-rich);">The Court of Maharaja Ranjit Singh</h4>
-              <p style="font-size: 0.8rem; color: var(--ink-soft); line-height: 1.5; margin-top: 0.3rem;">
-                Five years in the making, depicting the historic Lahore Durbar with intricate gold canopies. Acquired by an international curator for over ₹1 Crore ($120,000+ USD).
+        <div class="story-section-header">
+          <div class="artists-intro-badge">
+            <span>✦</span> TWO ARTISTS &bull; EQUAL DIGNITY
+          </div>
+          <h2 class="story-title">Meet the Artists</h2>
+          <p class="story-lead">
+            Two distinct artistic identities united by mutual respect, shared lineage, and an unwavering devotion to
+            Indian miniature art.
+          </p>
+        </div>
+
+        <div class="dual-artists-container">
+          <!-- ------------------------------------------------------------------
+               ARTIST 1: OM PRAKASH KUMAWAT (Senior Artist)
+               ------------------------------------------------------------------ -->
+          <article class="artist-profile-card">
+            <div class="artist-profile-visual">
+                <div class="artist-portrait-frame">
+                  <img src="images/image3.jpeg"
+                    alt="Senior Artist Om Prakash Kumawat standing beside miniature artwork in his Jaipur studio"
+                    loading="lazy" data-full-image="images/image3.jpeg"
+                    data-image-alt="Senior Artist Om Prakash Kumawat in his Jaipur atelier">
+                  <div class="hero-zoom-badge" data-full-image="images/image3.jpeg"
+                    data-image-alt="Senior Artist Om Prakash Kumawat">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      style="width:0.85rem;height:0.85rem;" aria-hidden="true">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    Inspect Portrait
+                  </div>
+                </div>
+
+                <!-- Artwork Inset -->
+                <div class="artist-visual-inset" data-full-image="images/image7.jpeg"
+                  data-image-alt="Monumental Court Chronicle: Grand Royal Durbar painted with pure 22K Hilkari gold">
+                  <div class="inset-img-wrap">
+                    <img src="images/image7.jpeg" alt="Monumental Court Chronicle miniature painting" loading="lazy">
+                  </div>
+                  <div class="artist-visual-inset-text">
+                    <h5>Monumental Court Chronicle</h5>
+                    <p>Grand Durbar with 22K Hilkari gold leaf on antique Wasli &bull; Complete original artwork.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="artist-profile-content">
+                <div class="artist-designation-badge">
+                  <span>✦</span> Designation: Senior Artist
+                </div>
+                <h3 class="artist-name-headline">Om Prakash Kumawat</h3>
+                <p class="artist-subtitle-line">Master of Traditional Indian Miniature Painting &bull; Over 26 Years of
+                  Dedicated Mastery</p>
+
+                <div class="artist-bio-text">
+                  <p>
+                    With over twenty-six years of disciplined practice, <strong>Om Prakash Kumawat</strong> is a revered
+                    senior artist dedicated to the living preservation of India's classical miniature painting
+                    traditions. Steeped in the authentic Guru-Shishya parampara of Rajasthan, he has dedicated his life
+                    to mastering the nuanced disciplines of historical royal courts.
+                  </p>
+                  <p>
+                    As a specialist in traditional Indian painting styles, his artistic expertise encompasses mastering
+                    the diverse artistic traditions of Indian miniature painting: <strong>Mewar, Mughal, Kangra,
+                      Kota-Bundi, Bikaner, Punjab, Deccan, Jaipur, and Alwar</strong> schools. His practice is
+                    characterized by rigorous brush control, exquisite facial contouring (<em>chinnha-vidya</em>), and
+                    microscopic <em>pardaz</em> shading.
+                  </p>
+                  <p>
+                    Om Prakash Kumawat’s central artistic mission is the uncompromising preservation of traditional
+                    painting techniques, intricate details, and Indian artistic heritage, ensuring that historical
+                    courtly knowledge survives with absolute authenticity.
+                  </p>
+                </div>
+
+                <!-- Specialities -->
+                <div class="artist-specialities-wrap">
+                  <div class="artist-specialities-title">Artistic Specialities &amp; Mastery</div>
+                  <div class="specialities-tags-list">
+                    <span class="speciality-tag">26+ Years Traditional Experience</span>
+                    <span class="speciality-tag">Specialist in Traditional Styles</span>
+                    <span class="speciality-tag">Mewar &amp; Mughal Schools</span>
+                    <span class="speciality-tag">Kangra &amp; Kota-Bundi Schools</span>
+                    <span class="speciality-tag">Bikaner &amp; Punjab Schools</span>
+                    <span class="speciality-tag">Deccan, Jaipur &amp; Alwar Schools</span>
+                    <span class="speciality-tag">Single-Hair Squirrel Brushwork</span>
+                    <span class="speciality-tag">22K Hilkari Gold Levigation</span>
+                    <span class="speciality-tag">Heritage Technique Preservation</span>
+                  </div>
+                </div>
+
+                <!-- Artist Quote -->
+                <div class="artist-quote-callout">
+                  <blockquote>
+                    "Miniature art is not merely an illustration; it is a sacred tapasya. You hold your breath, steady
+                    your heart, and allow centuries of Indian heritage to flow through a single hair."
+                  </blockquote>
+                  <cite>&mdash; Om Prakash Kumawat &bull; Senior Artist</cite>
+                </div>
+
+                <div style="margin-top: 1.2rem;">
+                  <a href="https://www.instagram.com/op_kumawat_art" target="_blank" rel="noopener noreferrer"
+                    class="social-card-insta-btn">
+                    <svg class="icon-instagram-svg" viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    <span>Follow Senior Artist @op_kumawat_art on Instagram &rarr;</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- ------------------------------------------------------------------
+               ARTIST 2: PRIYANKA KUMAWAT (Artist)
+               ------------------------------------------------------------------ -->
+            <article class="artist-profile-card reverse-grid">
+              <div class="artist-profile-visual">
+                  <div class="artist-portrait-frame">
+                    <img src="images/priyanka-artist-portrait.jpg"
+                      alt="Artist Priyanka Kumawat at art gallery exhibition" loading="lazy"
+                      data-full-image="images/priyanka-artist-portrait.jpg"
+                      data-image-alt="Artist Priyanka Kumawat at Jaipur &amp; Chandigarh Art Exhibition">
+                    <div class="hero-zoom-badge" data-full-image="images/priyanka-artist-portrait.jpg"
+                      data-image-alt="Artist Priyanka Kumawat">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        style="width:0.85rem;height:0.85rem;" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      </svg>
+                      Inspect Portrait
+                    </div>
+                  </div>
+
+                  <!-- Inset 1: Active Painting Process -->
+                  <div class="artist-visual-inset" data-full-image="images/priyanka-painting-action.jpg"
+                    data-image-alt="Priyanka Kumawat executing microscopic single-hair brushwork on garden miniature">
+                    <div class="inset-img-wrap">
+                      <img src="images/priyanka-painting-action.jpg"
+                        alt="Priyanka Kumawat painting Rama and Sita miniature with single squirrel hair"
+                        loading="lazy">
+                    </div>
+                    <div class="artist-visual-inset-text">
+                      <h5>Microscopic Brushwork</h5>
+                      <p>Executing Rama &amp; Sita forest narrative with single-hair squirrel kalam.</p>
+                    </div>
+                  </div>
+
+                  <!-- Inset 2: Completed Masterpiece -->
+                  <div class="artist-visual-inset" data-full-image="images/priyanka-with-painting.jpg"
+                    data-image-alt="Priyanka Kumawat with hand-painted Radha-Krishna miniature artwork">
+                    <div class="inset-img-wrap">
+                      <img src="images/priyanka-with-painting.jpg"
+                        alt="Priyanka Kumawat holding classical miniature artwork" loading="lazy">
+                    </div>
+                    <div class="artist-visual-inset-text">
+                      <h5>Radha-Krishna Lyrical Harmony</h5>
+                      <p>Hand-painted on Wasli paper with pure mineral pigments &amp; 22K gold.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="artist-profile-content">
+                  <div class="artist-designation-badge">
+                    <span>✦</span> Designation: Artist
+                  </div>
+                  <h3 class="artist-name-headline">Priyanka Kumawat</h3>
+                  <p class="artist-subtitle-line">Jaipur-Based Miniature Artist &bull; Daughter &amp; Artistic Successor
+                  </p>
+
+                  <div class="artist-bio-text">
+                    <p>
+                      <strong>Priyanka Kumawat</strong> is a Jaipur-based miniature artist and the daughter and artistic
+                      successor of Senior Artist Om Prakash Kumawat. Raised in the creative sanctuary of the family
+                      atelier, she was trained rigorously in traditional Indian miniature painting under her father's
+                      direct guidance and mentorship.
+                    </p>
+                    <p>
+                      While honoring the ancestral foundations of stone pigment extraction, single-hair brush
+                      discipline, and Wasli burnishing, Priyanka possesses her own distinct creative identity and
+                      artistic expression. Her work breathes refined lyricism, emotional subtlety, and graceful
+                      narrative balance into classical compositions.
+                    </p>
+                    <p>
+                      Priyanka Kumawat represents the vital continuation of India's traditional art through a new
+                      generation, ensuring that this sacred craft remains dynamic, resonant, and inspiring for
+                      contemporary art connoisseurs and global collectors alike.
+                    </p>
+                  </div>
+
+                  <!-- Specialities -->
+                  <div class="artist-specialities-wrap">
+                    <div class="artist-specialities-title">Artistic Specialities &amp; Creative Identity</div>
+                    <div class="specialities-tags-list">
+                      <span class="speciality-tag">Jaipur-Based Miniature Artist</span>
+                      <span class="speciality-tag">Artistic Successor to Om Prakash</span>
+                      <span class="speciality-tag">Traditional Miniature Painting</span>
+                      <span class="speciality-tag">Distinct Creative Identity</span>
+                      <span class="speciality-tag">New Generational Continuation</span>
+                      <span class="speciality-tag">Poetic Narrative Expression</span>
+                      <span class="speciality-tag">Natural Wasli &amp; Stone Pigments</span>
+                      <span class="speciality-tag">Fine Line Grace &amp; Delicate Detailing</span>
+                      <span class="speciality-tag">Contemporary Heritage Dialogue</span>
+                    </div>
+                  </div>
+
+                  <!-- Artist Quote -->
+                  <div class="artist-quote-callout">
+                    <blockquote>
+                      "To inherit a tradition is not to preserve ashes, but to carry forward the living flame. Through
+                      the patient discipline my father taught me, I express my own voice and ensure our heritage
+                      inspires the world."
+                    </blockquote>
+                    <cite>&mdash; Priyanka Kumawat &bull; Artist</cite>
+                  </div>
+
+                  <div style="margin-top: 1.2rem;">
+                    <a href="https://www.instagram.com/kumawatpriyanka786" target="_blank" rel="noopener noreferrer"
+                      class="social-card-insta-btn">
+                      <svg class="icon-instagram-svg" viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                      <span>Follow Artist @kumawatpriyanka786 on Instagram &rarr;</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         4. SECTION: PRESS & NATIONAL RECOGNITION (Newspaper Features & Media Archives)
+         ======================================================================== -->
+    <section class="story-section bg-paper" id="press-recognition">
+      <div class="section-container">
+        <div class="story-section-header press-section-intro">
+          <div class="story-kicker">
+            <span class="story-kicker-rule"></span>
+            NATIONAL CRITICAL ACCLAIM &bull; PRESS ARCHIVE
+            <span class="story-kicker-rule"></span>
+          </div>
+          <h2 class="story-title">Press Coverage &amp; Royal Provenance</h2>
+          <p class="story-lead">
+            Documented by India's leading national publications, premier art critics, and institutional collectors for
+            museum-grade authenticity and monumental commissions.
+          </p>
+        </div>
+
+        <div class="press-editorial-grid">
+          <!-- Press Card 1: Dainik Bhaskar -->
+          <article class="press-card">
+            <div class="press-img-wrap" data-full-image="images/press-dainik-bhaskar.jpg"
+              data-image-alt="Dainik Bhaskar City Life feature on Om Prakash and Priyanka Kumawat miniature art">
+              <img src="images/press-dainik-bhaskar.jpg"
+                alt="Dainik Bhaskar newspaper article on miniature painting dedication" loading="lazy">
+              <span class="press-badge-tag">Dainik Bhaskar &bull; City Life</span>
+              <div class="press-zoom-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                Read Press Clipping
+              </div>
+            </div>
+            <div class="press-card-body">
+              <div class="press-publication-row">
+                <span>Dainik Bhaskar &bull; Chandigarh</span>
+                <span>14 May 2026</span>
+              </div>
+              <h3 class="press-headline-hindi">
+                "आंख और ध्यान पूरी तरह समर्पित करना पड़ता है तब बनती है मिनिएचर पेंटिंग"
+              </h3>
+              <p class="press-headline-en">
+                "Complete dedication of eye and mind: the solitary meditation of creating Indian miniature paintings."
+              </p>
+              <p class="press-narrative-summary">
+                Extensive coverage of Senior Artist Om Prakash Kumawat and Artist Priyanka Kumawat’s solo exhibition
+                at AIM Gallery, Sector-21, Chandigarh. Highlights their historic masterpiece depicting the monumental
+                <strong>Maharaja Ranjit Singh Court Durbar</strong>, created over five dedicated years of rigorous
+                single-hair squirrel brushwork, along with prestigious state exhibitions and cultural gatherings.
+              </p>
+              <div class="press-highlights-pills">
+                <span class="press-pill">Historic Durbar Chronicle</span>
+                <span class="press-pill">Solo Gallery Exhibition</span>
+                <span class="press-pill">Traditional Miniature Mastery</span>
+                <span class="press-pill">5 Years Disciplined Creation</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Press Card 2: Dainik Jagran City Spice -->
+          <article class="press-card">
+            <div class="press-img-wrap" data-full-image="images/press-jagran-cityspice.jpg"
+              data-image-alt="Dainik Jagran City Spice feature on Om Prakash and Priyanka Kumawat live workshop">
+              <img src="images/press-jagran-cityspice.jpg"
+                alt="Dainik Jagran feature on miniature art heritage and live painting" loading="lazy">
+              <span class="press-badge-tag">Dainik Jagran &bull; City Spice</span>
+              <div class="press-zoom-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                Read Press Clipping
+              </div>
+            </div>
+            <div class="press-card-body">
+              <div class="press-publication-row">
+                <span>Dainik Jagran &bull; Punjab &amp; Chandigarh</span>
+                <span>14 May 2026</span>
+              </div>
+              <h3 class="press-headline-hindi">
+                "मिनिएचर पेंटिंग का महत्व बताने के साथ विरासत से करवाया जा रहा रूबरू"
+              </h3>
+              <p class="press-headline-en">
+                "Connecting modern audiences to royal heritage while demonstrating the sacred importance of
+                classical miniature art."
+              </p>
+              <p class="press-narrative-summary">
+                Special editorial profile on Priyanka Kumawat painting live at the atelier workshop curated by Art,
+                Ink &amp; Musings Gallery. Details the authentic preparation of natural stone colors ground in
+                authentic ocean seashells (lapis lazuli, malachite, turquoise, indigo), the application of pure 22K
+                gold foil, and Priyanka’s generational philosophy of preserving timeless techniques while bringing
+                fresh narrative poetics.
+              </p>
+              <div class="press-highlights-pills">
+                <span class="press-pill">Live Atelier Demonstration</span>
+                <span class="press-pill">Natural Gemstone Colors</span>
+                <span class="press-pill">23K Gold Illumination</span>
+                <span class="press-pill">Father-Daughter Heritage</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Press Card 3: Kala Manthan -->
+          <article class="press-card">
+            <div class="press-img-wrap" data-full-image="images/press-kala-manthan.jpg"
+              data-image-alt="Kala Manthan national cultural feature by art critic Pankaj Tiwari">
+              <img src="images/press-kala-manthan.jpg"
+                alt="Kala Manthan art critique highlighting Om Prakash Kumawat" loading="lazy">
+              <span class="press-badge-tag">Kala Manthan &bull; National Review</span>
+              <div class="press-zoom-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                Read Critique
+              </div>
+            </div>
+            <div class="press-card-body">
+              <div class="press-publication-row">
+                <span>Kala Manthan &bull; Critic Pankaj Tiwari</span>
+                <span>National Cultural Forum</span>
+              </div>
+              <h3 class="press-headline-hindi">
+                "कला मंथन - सृजनशील कलाकारों का सजग मंच"
+              </h3>
+              <p class="press-headline-en">
+                "Kala Manthan: The conscientious forum honoring master artists upholding India's living heritage."
+              </p>
+              <p class="press-narrative-summary">
+                Critical retrospective celebrating Senior Artist Om Prakash Kumawat’s 26+ years devoted
+                exclusively to traditional Rajasthani miniature painting, royal procession folios, and folk
+                deities like Pabuji and Devnarayan Ji. Highlights his uncompromising refusal of modern shortcuts
+                or synthetic media, celebrating his masterworks shown at premier state and national art conclaves
+                across India.
+              </p>
+              <div class="press-highlights-pills">
+                <span class="press-pill">26+ Years Classical Devotion</span>
+                <span class="press-pill">Rajasthani Court Traditions</span>
+                <span class="press-pill">Pabuji &amp; Royal Processions</span>
+                <span class="press-pill">Art Critic Acclaim</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Press Card 4: AIM Gallery Monograph -->
+          <article class="press-card">
+            <div class="press-img-wrap" data-full-image="images/priyanka-artist-brochure.jpg"
+              data-image-alt="AIM Gallery official monograph on Miniature Art Specialist Priyanka Kumawat">
+              <img src="images/priyanka-artist-brochure.jpg"
+                alt="AIM Gallery brochure documenting Priyanka Kumawat's artistic practice" loading="lazy">
+              <span class="press-badge-tag">AIM Gallery &bull; Official Monograph</span>
+              <div class="press-zoom-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                View Monograph
+              </div>
+            </div>
+            <div class="press-card-body">
+              <div class="press-publication-row">
+                <span>AIM Gallery &bull; Art &bull; Ink &bull; Musings</span>
+                <span>Exhibition Publication</span>
+              </div>
+              <h3 class="press-headline-hindi">
+                "Indian Miniature School of Art Experiential &bull; Know The Artist"
+              </h3>
+              <p class="press-headline-en">
+                "Priyanka Kumawat &bull; Dedicated miniature art specialist carrying forward a rich artistic
+                legacy."
+              </p>
+              <p class="press-narrative-summary">
+                Official curatorial monograph highlighting Priyanka Kumawat’s specialized practice across Kangra
+                and Rajasthani miniature traditions. Documents her use of handmade Wasli paper, natural stone
+                and plant-based pigments, and delicate gold leaf detailing, focusing on classical spiritual
+                narratives from Krishna Leela and the Ramayana with refined emotional subtlety.
+              </p>
+              <div class="press-highlights-pills">
+                <span class="press-pill">Kangra &amp; Rajasthani Mastery</span>
+                <span class="press-pill">Krishna Leela &amp; Ramayana</span>
+                <span class="press-pill">Handmade Wasli &amp; Stone Pigments</span>
+                <span class="press-pill">Institutional Documentation</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         4. SECTION: THE ARTISTIC SCHOOLS (Horizontal Editorial Layout)
+         ======================================================================== -->
+    <section class="story-section schools-editorial-section" id="artistic-schools">
+
+      <div class="section-container">
+        <div class="story-section-header">
+          <div class="story-kicker">
+            <span class="story-kicker-rule"></span>
+            MASTERING THE DIVERSE ARTISTIC TRADITIONS OF INDIAN MINIATURE PAINTING
+            <span class="story-kicker-rule"></span>
+          </div>
+          <h2 class="story-title">Mastering the Diverse Artistic Traditions of Indian Miniature Painting</h2>
+          <p class="story-lead">
+            Explore the diverse Indian miniature painting traditions mastered by Senior Artist Om Prakash Kumawat and
+            nurtured within our atelier.
+          </p>
+        </div>
+
+        <!-- Schools Navigation Controls -->
+        <div class="schools-nav-controls">
+          <div class="schools-counter-box">
+            Showing <strong id="school-current-num">01</strong> of <strong>09</strong> Artistic Traditions
+          </div>
+          <div class="schools-arrow-btns">
+            <button type="button" class="btn-school-nav" id="btn-schools-prev" aria-label="Previous school">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                style="width:1.2rem;height:1.2rem;" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button type="button" class="btn-school-nav" id="btn-schools-next" aria-label="Next school">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                style="width:1.2rem;height:1.2rem;" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Filter Pills -->
+        <div class="schools-filter-track" role="tablist" aria-label="Filter school folios">
+          <button type="button" class="school-pill-btn active" data-school-index="0">01. Mewar</button>
+          <button type="button" class="school-pill-btn" data-school-index="1">02. Mughal</button>
+          <button type="button" class="school-pill-btn" data-school-index="2">03. Kangra</button>
+          <button type="button" class="school-pill-btn" data-school-index="3">04. Kota-Bundi</button>
+          <button type="button" class="school-pill-btn" data-school-index="4">05. Bikaner</button>
+          <button type="button" class="school-pill-btn" data-school-index="5">06. Punjab</button>
+          <button type="button" class="school-pill-btn" data-school-index="6">07. Deccan</button>
+          <button type="button" class="school-pill-btn" data-school-index="7">08. Jaipur</button>
+          <button type="button" class="school-pill-btn" data-school-index="8">09. Alwar</button>
+        </div>
+
+        <!-- Horizontal Scrollable Viewport -->
+        <div class="schools-horizontal-viewport" id="schools-viewport">
+          <div class="schools-cards-track" id="schools-track">
+            <!-- 1. MEWAR SCHOOL -->
+            <article class="school-folio-card" data-index="1">
+              <div class="school-folio-img-wrap" data-full-image="images/school_rajasthani.jpg"
+                data-image-alt="Mewar School Classical Indian Miniature Painting">
+                <img src="images/school_rajasthani.jpg" alt="Mewar School Miniature Art" loading="lazy">
+                <span class="school-folio-badge">Rajasthan &bull; 16th–18th C.</span>
+                <div class="school-folio-zoom" title="Inspect artwork">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    style="width:1rem;height:1rem;" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="school-folio-body">
+                <div class="school-num-index">Tradition 01</div>
+                <h3>Mewar School</h3>
+                <div class="school-region-sub">Udaipur, Rajasthan</div>
+                <p>
+                  Celebrated for bold emotional intensity, deep cinnabar reds, bright saffron yellows, and vigorous line
+                  rhythms depicting devotional Krishna Leela and Ramayana narratives.
+                </p>
+                <div class="school-hallmarks-list">
+                  <strong>Mastery Focus:</strong> Saturated mineral grounds, expressive fish-shaped eyes, and rhythmic
+                  multi-register court compositions.
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. MUGHAL SCHOOL -->
+            <article class="school-folio-card" data-index="2">
+              <div class="school-folio-img-wrap" data-full-image="images/school_mughal.jpg"
+                data-image-alt="Mughal Imperial Court Indian Miniature Painting">
+                <img src="images/school_mughal.jpg" alt="Mughal School Miniature Art" loading="lazy">
+                <span class="school-folio-badge">Imperial Court &bull; 16th–18th C.</span>
+                <div class="school-folio-zoom" title="Inspect artwork">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    style="width:1rem;height:1rem;" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="school-folio-body">
+                <div class="school-num-index">Tradition 02</div>
+                <h3>Mughal School</h3>
+                <div class="school-region-sub">Delhi &amp; Agra Imperial Durbars</div>
+                <p>
+                  Unrivaled naturalism, subtle facial modelling, jewel-like floral arabesque margins (<em>hashiya</em>),
+                  and grand court gatherings illuminated with pure 22K Hilkari gold.
+                </p>
+                <div class="school-hallmarks-list">
+                  <strong>Mastery Focus:</strong> Single-hair squirrel portrait realism, architectural perspective, and
+                  gold embroidery rendering.
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. KANGRA SCHOOL -->
+            <article class="school-folio-card" data-index="3">
+              <div class="school-folio-img-wrap" data-full-image="images/school_pahari.jpg"
+                data-image-alt="Kangra Pahari School Indian Miniature Painting">
+                <img src="images/school_pahari.jpg" alt="Kangra School Miniature Art" loading="lazy">
+                <span class="school-folio-badge">Pahari Hills &bull; 18th C.</span>
+                <div class="school-folio-zoom" title="Inspect artwork">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    style="width:1rem;height:1rem;" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="school-folio-body">
+                <div class="school-num-index">Tradition 03</div>
+                <h3>Kangra School</h3>
+                <div class="school-region-sub">Himachal Pradesh (Pahari)</div>
+                <p>
+                  Lyrical poetic grace, tender emotional depth, and serene Himalayan landscapes depicting Radha and
+                  Krishna's divine love amidst blossoming groves and gentle monsoons.
+                </p>
+                <div class="school-hallmarks-list">
+                  <strong>Mastery Focus:</strong> Graceful feminine contours, delicate facial features, and soft,
+                  luminous pastel color harmonies.
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. KOTA-BUNDI SCHOOL -->
+            <article class="school-folio-card" data-index="4">
+              <div class="school-folio-img-wrap" data-full-image="images/image4.jpeg"
+                data-image-alt="Kota-Bundi School Dynamic Indian Miniature Painting">
+                <img src="images/image4.jpeg" alt="Kota-Bundi School Miniature Art" loading="lazy">
+                <span class="school-folio-badge">Hadoti Region &bull; 17th–18th C.</span>
+                <div class="school-folio-zoom" title="Inspect artwork">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    style="width:1rem;height:1rem;" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="school-folio-body">
+                <div class="school-num-index">Tradition 04</div>
+                <h3>Kota-Bundi School</h3>
+                <div class="school-region-sub">Hadoti, Rajasthan</div>
+                <p>
+                  Renowned for dramatic hunting expeditions, stormy monsoon skies with golden lightning, dense tropical
+                  foliage, and extraordinary dynamism in portraying wildlife and elephants.
+                </p>
+                <div class="school-hallmarks-list">
+                  <strong>Mastery Focus:</strong> Malachite emerald greens, swirling monsoon clouds, and kinetic animal
+                  anatomy.
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. BIKANER SCHOOL -->
+            <article class="school-folio-card" data-index="5">
+              <div class="school-folio-img-wrap" data-full-image="images/dropdown_art.jpg"
+                data-image-alt="Bikaner School Refined Indian Miniature Painting">
+                <img src="images/dropdown_art.jpg" alt="Bikaner School Miniature Art" loading="lazy">
+                <span class="school-folio-badge">Thar Desert Court &bull; 17th C.</span>
+                <div class="school-folio-zoom" title="Inspect artwork">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    style="width:1rem;height:1rem;" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="school-folio-body">
+                <div class="school-num-index">Tradition 05</div>
+                <h3>Bikaner School</h3>
+                <div class="school-region-sub">Bikaner, Rajasthan</div>
+                <p>
+                  Distinguished by an exquisite blend of Rajput chivalry and Deccan-Persian finesse, subdued refined
+                  palettes, fine calligraphic line work, and serene courtly portraits.
+                </p>
+                <div class="school-hallmarks-list">
+                  <strong>Mastery Focus:</strong> Gossamer odhna veils, intricate jewelry stippling, and soft
+                  atmospheric desert skies.
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. PUNJAB SCHOOL (SIKH) -->
+            <article class="school-folio-card" data-index="6">
+              <div class="school-folio-img-wrap" data-full-image="images/image7.jpeg"
+                data-image-alt="Punjab School Sikh Durbar Gathering Indian Miniature Painting">
+                <img src="images/image7.jpeg" alt="Punjab Sikh Durbar School Miniature Art" loading="lazy">
+                <span class="school-folio-badge">Lahore Durbar &bull; 19th C.</span>
+                <div class="school-folio-zoom" title="Inspect artwork">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    style="width:1rem;height:1rem;" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="school-folio-body">
+                <div class="school-num-index">Tradition 06</div>
+                <h3>Punjab School (Sikh)</h3>
+                <div class="school-region-sub">Lahore &amp; Amritsar Durbars</div>
+                <p>
+                  Monumental court gatherings of Maharaja Ranjit Singh, celebrating martial dignity, historical
+                  chronicles, rich velvet carpets, and regal golden canopies.
+                </p>
+                <div class="school-hallmarks-list">
+                  <strong>Mastery Focus:</strong> Vast multi-figure compositions, authentic Sikh armor and textiles, and
+                  22K gold illumination.
+                </div>
+              </div>
+            </article>
+
+            <!-- 7. DECCAN SCHOOL -->
+            <article class="school-folio-card" data-index="7">
+              <div class="school-folio-img-wrap" data-full-image="images/school_deccani.jpg"
+                data-image-alt="Deccan School Golconda Splendor Indian Miniature Painting">
+                <img src="images/school_deccani.jpg" alt="Deccan School Miniature Art" loading="lazy">
+                <span class="school-folio-badge">Sultanate Courts &bull; 16th–17th C.</span>
+                <div class="school-folio-zoom" title="Inspect artwork">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    style="width:1rem;height:1rem;" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="school-folio-body">
+                <div class="school-num-index">Tradition 07</div>
+                <h3>Deccan School</h3>
+                <div class="school-region-sub">Bijapur, Golconda &amp; Ahmednagar</div>
+                <p>
+                  Sensuous, poetic atmospheres, mystical intensity, deep lapis lazuli grounds, elongated noble figures,
+                  and lavish ornamental gilding synthesizing Indian and Persian soul.
+                </p>
+                <div class="school-hallmarks-list">
+                  <strong>Mastery Focus:</strong> Pure lapis lazuli levigation, exotic plant flora, and luminous
+                  embossed gold ornaments.
+                </div>
+              </div>
+            </article>
+
+            <!-- 8. JAIPUR SCHOOL -->
+            <article class="school-folio-card" data-index="8">
+              <div class="school-folio-img-wrap" data-full-image="images/image6.jpeg"
+                data-image-alt="Jaipur School Royal Court Miniature Painting">
+                <img src="images/image6.jpeg" alt="Jaipur School Dhundhar Miniature Art" loading="lazy">
+                <span class="school-folio-badge">Kachhwaha Court &bull; 18th–19th C.</span>
+                <div class="school-folio-zoom" title="Inspect artwork">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    style="width:1rem;height:1rem;" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="school-folio-body">
+                <div class="school-num-index">Tradition 08</div>
+                <h3>Jaipur School (Dhundhar)</h3>
+                <div class="school-region-sub">Jaipur (Pink City), Rajasthan</div>
+                <p>
+                  Royal Kachhwaha court portraiture, large festive durbar assemblies, Radha-Govind devotional themes,
+                  and opulent ruby, emerald, and gold ornamentation.
+                </p>
+                <div class="school-hallmarks-list">
+                  <strong>Mastery Focus:</strong> Traditional Pink City architectural symmetry, festive court regalia,
+                  and Pichwai-inspired borders.
+                </div>
+              </div>
+            </article>
+
+            <!-- 9. ALWAR SCHOOL -->
+            <article class="school-folio-card" data-index="9">
+              <div class="school-folio-img-wrap" data-full-image="images/hero_art.jpg"
+                data-image-alt="Alwar School Refined Manuscript Folio Indian Miniature Painting">
+                <img src="images/hero_art.jpg" alt="Alwar School Miniature Art" loading="lazy">
+                <span class="school-folio-badge">Alwar Court &bull; 18th–19th C.</span>
+                <div class="school-folio-zoom" title="Inspect artwork">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    style="width:1rem;height:1rem;" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="school-folio-body">
+                <div class="school-num-index">Tradition 09</div>
+                <h3>Alwar School</h3>
+                <div class="school-region-sub">Alwar, Rajasthan</div>
+                <p>
+                  Distinguished by fine manuscript illuminations, delicate floral arabesque borders, and a harmonious
+                  fusion of Rajput rhythm and later Mughal precision.
+                </p>
+                <div class="school-hallmarks-list">
+                  <strong>Mastery Focus:</strong> Intricate manuscript margin gilding, subtle mineral washes, and
+                  refined courtly portraits.
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         6. SECTION: EXHIBITION CHRONICLES & LIVE ATELIER (Gallery Moments)
+         ======================================================================== -->
+    <section class="story-section" id="exhibition-chronicles">
+
+      <div class="section-container">
+        <div class="story-section-header">
+          <div class="story-kicker">
+            <span class="story-kicker-rule"></span>
+            THE ATELIER IN ACTION &bull; PUBLIC CHRONICLES
+            <span class="story-kicker-rule"></span>
+          </div>
+          <h2 class="story-title">Exhibition Chronicles &amp; Masterclasses</h2>
+          <p class="story-lead">
+            Moments from national galleries, prestigious inaugurations, live painting guilds, and intimate studio
+            masterclasses.
+          </p>
+        </div>
+
+        <div class="exhibition-grid-3">
+          <!-- Card 1: Jehangir Gallery -->
+          <article class="exhibition-card">
+            <div class="exhibition-img-frame" data-full-image="images/artists-inauguration-jehangir.jpg"
+              data-image-alt="Senior Artist Om Prakash Kumawat lighting ceremonial lamp at Sir Hirji Jehangir Gallery Mumbai">
+              <img src="images/artists-inauguration-jehangir.jpg"
+                alt="Om Prakash Kumawat lighting inaugural lamp at Jehangir Art Gallery" loading="lazy">
+            </div>
+            <div class="exhibition-card-body">
+              <div class="exhibition-card-meta">Mumbai &bull; Sir Hirji Jehangir Gallery</div>
+              <h3 class="exhibition-card-title">Ceremonial Lamp Lighting</h3>
+              <p class="exhibition-card-desc">
+                Senior Artist Om Prakash Kumawat inaugurating the national miniature art exhibition with the auspicious
+                lighting of the brass lamp before eminent art dignitaries, curators, and collectors.
+              </p>
+              <div class="exhibition-card-footer">
+                <span>✦ Official Gallery Inauguration</span>
+                <span>Mumbai, India</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Live Atelier Demonstration -->
+          <article class="exhibition-card">
+            <div class="exhibition-img-frame" data-full-image="images/artists-live-painting-gallery.jpg"
+              data-image-alt="Om Prakash Kumawat and Priyanka Kumawat painting live together on floor carpets at AIM Gallery">
+              <img src="images/artists-live-painting-gallery.jpg"
+                alt="Father and daughter painting live on floor in gallery atelier" loading="lazy">
+            </div>
+            <div class="exhibition-card-body">
+              <div class="exhibition-card-meta">Live Masterclass &bull; AIM Gallery</div>
+              <h3 class="exhibition-card-title">Live Atelier on Floor Carpets</h3>
+              <p class="exhibition-card-desc">
+                Demonstrating the traditional posture and stillness required for Indian miniature painting. Seated on
+                handmade rugs, Om Prakash and Priyanka paint intricate folios live for exhibition patrons.
+              </p>
+              <div class="exhibition-card-footer">
+                <span>✦ Live Traditional Technique</span>
+                <span>Chandigarh Atelier</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Priyanka Miniature Painting Action -->
+          <article class="exhibition-card">
+            <div class="exhibition-img-frame" data-full-image="images/priyanka-painting-action.jpg"
+              data-image-alt="Artist Priyanka Kumawat painting Rama and Sita garden miniature with single-hair squirrel brush">
+              <img src="images/priyanka-painting-action.jpg"
+                alt="Priyanka Kumawat executing microscopic details with squirrel hair kalam" loading="lazy">
+            </div>
+            <div class="exhibition-card-body">
+              <div class="exhibition-card-meta">Jaipur Atelier &bull; Fine Line Precision</div>
+              <h3 class="exhibition-card-title">Microscopic Garden Detailing</h3>
+              <p class="exhibition-card-desc">
+                Artist Priyanka Kumawat working with single-hair squirrel brush and test paper, painstakingly rendering
+                peacock feathers, miniature trees, and royal figures on handmade Wasli.
+              </p>
+              <div class="exhibition-card-footer">
+                <span>✦ Single-Hair Kalam Technique</span>
+                <span>Jaipur Studio</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Connoisseur Presentation -->
+          <article class="exhibition-card">
+            <div class="exhibition-img-frame" data-full-image="images/artists-together-patrons.jpg"
+              data-image-alt="Om Prakash Kumawat and Priyanka Kumawat presenting botanical folios with distinguished patrons">
+              <img src="images/artists-together-patrons.jpg"
+                alt="Artists presenting floral miniature folios to art collectors" loading="lazy">
+            </div>
+            <div class="exhibition-card-body">
+              <div class="exhibition-card-meta">Curator Guild &bull; Private Viewings</div>
+              <h3 class="exhibition-card-title">Patron Connoisseur Sessions</h3>
+              <p class="exhibition-card-desc">
+                Presenting newly completed Mughal &amp; Rajasthani botanical folios to distinguished connoisseurs and
+                patrons, explaining the natural mineral pigment recipes and Wasli burnishing methods.
+              </p>
+              <div class="exhibition-card-footer">
+                <span>✦ Private Collector Preview</span>
+                <span>Jaipur &amp; New Delhi</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: Successor with Radha-Krishna Masterpiece -->
+          <article class="exhibition-card">
+            <div class="exhibition-img-frame" data-full-image="images/priyanka-with-painting.jpg"
+              data-image-alt="Priyanka Kumawat presenting her hand-painted Radha Krishna miniature painting in exhibition gallery">
+              <img src="images/priyanka-with-painting.jpg"
+                alt="Priyanka Kumawat holding finished classical miniature painting" loading="lazy">
+            </div>
+            <div class="exhibition-card-body">
+              <div class="exhibition-card-meta">Exhibition Gallery &bull; Solo Presentation</div>
+              <h3 class="exhibition-card-title">Radha-Krishna Lyrical Folio</h3>
+              <p class="exhibition-card-desc">
+                Artist Priyanka Kumawat displaying her completed classical miniature work depicting Radha and Krishna
+                under monsoon skies, illuminated with Hilkari gold and natural cinnabar borders.
+              </p>
+              <div class="exhibition-card-footer">
+                <span>✦ Original Classical Folio</span>
+                <span>Exhibition Showcase</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6: Curatorial Discourse -->
+          <article class="exhibition-card">
+            <div class="exhibition-img-frame" data-full-image="images/artists-exhibition-discussion.jpg"
+              data-image-alt="Om Prakash and Priyanka Kumawat discussing miniature painting technique at exhibition stall">
+              <img src="images/artists-exhibition-discussion.jpg"
+                alt="Father and daughter discussing art techniques in front of framed paintings" loading="lazy">
+            </div>
+            <div class="exhibition-card-body">
+              <div class="exhibition-card-meta">Curatorial Discourse &bull; Framed Works</div>
+              <h3 class="exhibition-card-title">Technique &amp; Lineage Dialogue</h3>
+              <p class="exhibition-card-desc">
+                Discussing fine line discipline, Wasli aging, and historical court aesthetics in front of framed
+                miniature paintings from their personal collection during an international art symposium.
+              </p>
+              <div class="exhibition-card-footer">
+                <span>✦ Technical Discourse</span>
+                <span>Symposium Gallery</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 7: 22K Hilkari Gold Levigation -->
+          <article class="exhibition-card">
+            <div class="exhibition-img-frame" data-full-image="images/hilkari-22k-gold-cups.jpg"
+              data-image-alt="22K pure Hilkari liquid gold in ceramic cups for miniature illumination">
+              <img src="images/hilkari-22k-gold-cups.jpg"
+                alt="22K Hilkari pure gold leaf ground into liquid gold in ceramic cups" loading="lazy">
+            </div>
+            <div class="exhibition-card-body">
+              <div class="exhibition-card-meta">Sacred Alchemy &bull; Royal Illumination</div>
+              <h3 class="exhibition-card-title">22K Hilkari Liquid Gold</h3>
+              <p class="exhibition-card-desc">
+                Pure twenty-two-karat gold leaf patiently rubbed with wild acacia gum in ceramic cups to form liquid
+                gold pigment for royal durbar crowns, jewelry, and celestial halos.
+              </p>
+              <div class="exhibition-card-footer">
+                <span>✦ Pure 22K Leaf Levigation</span>
+                <span>Atelier Sanctuary</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 8: Seashell Palettes -->
+          <article class="exhibition-card">
+            <div class="exhibition-img-frame" data-full-image="images/mineral-pigments-seashells.jpg"
+              data-image-alt="Authentic ocean seashells filled with hand-ground gemstone mineral pigments">
+              <img src="images/mineral-pigments-seashells.jpg"
+                alt="Seashell palettes with natural mineral and stone colors" loading="lazy">
+            </div>
+            <div class="exhibition-card-body">
+              <div class="exhibition-card-meta">Earth &amp; Ore &bull; Natural Chemistry</div>
+              <h3 class="exhibition-card-title">Seashell Mineral Palettes</h3>
+              <p class="exhibition-card-desc">
+                Natural lapis lazuli, yellow ochre, malachite green, and cinnabar kept in authentic sea shells,
+                preserving color purity and preventing oxidation across decades.
+              </p>
+              <div class="exhibition-card-footer">
+                <span>✦ Authentic Ocean Shells</span>
+                <span>Jaipur Palette</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 9: Microscopic Studio Precision -->
+          <article class="exhibition-card">
+            <div class="exhibition-img-frame" data-full-image="images/image2.jpeg"
+              data-image-alt="Master Om Prakash Kumawat using magnifying glass to paint single-hair lines in studio">
+              <img src="images/image2.jpeg" alt="Senior Artist painting with single squirrel hair and magnifying glass"
+                loading="lazy">
+            </div>
+            <div class="exhibition-card-body">
+              <div class="exhibition-card-meta">Jaipur Atelier &bull; Solitary Meditation</div>
+              <h3 class="exhibition-card-title">The Single Squirrel-Hair Stroke</h3>
+              <p class="exhibition-card-desc">
+                A view into the meditative stillness of the Jaipur studio desk: executing microscopic eyes, jewelry, and
+                gold brocades using a single hair plucked from the throat of a squirrel.
+              </p>
+              <div class="exhibition-card-footer">
+                <span>✦ Microscopic Mastery</span>
+                <span>Jaipur Atelier</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         5. SECTION: TWO GENERATIONS, ONE LEGACY
+         ======================================================================== -->
+    <section class="story-section bg-cream" id="two-generations">
+      <div class="section-container">
+        <div class="story-section-header">
+          <div class="story-kicker">
+            <span class="story-kicker-rule"></span>
+            CONTINUITY &bull; CREATIVE IDENTITY
+            <span class="story-kicker-rule"></span>
+          </div>
+          <h2 class="story-title">Two Generations, One Legacy</h2>
+          <p class="story-lead">
+            The connection between Om Prakash and Priyanka: honoring classical mastery while celebrating the vital
+            creative expression of a new generation.
+          </p>
+        </div>
+
+        <div class="generations-dialogue-wrap">
+          <!-- The Senior Master's Bedrock -->
+          <div class="generation-column-card">
+            <span class="gen-pillar-tag">The Grounding Anchor</span>
+            <h3>Om Prakash Kumawat</h3>
+            <div class="gen-artist-role">Senior Artist &bull; 26+ Years of Traditional Mastery</div>
+
+            <div class="gen-points-list">
+              <div class="gen-point-item">
+                <span class="gen-bullet">◈</span>
+                <div>
+                  <strong>Encyclopedic Heritage Knowledge:</strong> Specialist mastering the diverse artistic
+                  traditions of Indian miniature painting, preserving the exact iconography and techniques of
+                  historical royal courts.
+                </div>
+              </div>
+              <div class="gen-point-item">
+                <span class="gen-bullet">◈</span>
+                <div>
+                  <strong>Orthodox Guru-Shishya Discipline:</strong> Unwavering adherence to centuries-old methods:
+                  levigating pure lapis lazuli and malachite, making Wasli, and single-hair brushwork.
+                </div>
+              </div>
+              <div class="gen-point-item">
+                <span class="gen-bullet">◈</span>
+                <div>
+                  <strong>Preservation of Intricate Details:</strong> Dedicated to safeguarding the sacred alchemy of
+                  Hilkari 22K gold and microscopic <em>pardaz</em> shading for future generations.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- The Next Generation's Vitality -->
+          <div class="generation-column-card">
+            <span class="gen-pillar-tag">The Living Horizon</span>
+            <h3>Priyanka Kumawat</h3>
+            <div class="gen-artist-role">Artist &bull; Daughter &amp; Artistic Successor</div>
+
+            <div class="gen-points-list">
+              <div class="gen-point-item">
+                <span class="gen-bullet">✦</span>
+                <div>
+                  <strong>Rigorous Classical Training:</strong> Formed under the direct mentorship of her father,
+                  mastering the discipline of stone pigments, Wasli burnishing, and traditional brush techniques.
+                </div>
+              </div>
+              <div class="gen-point-item">
+                <span class="gen-bullet">✦</span>
+                <div>
+                  <strong>Distinct Creative Identity:</strong> Expresses her own artistic vision with refined
+                  lyrical grace, emotional nuance, and contemporary compositional balance.
+                </div>
+              </div>
+              <div class="gen-point-item">
+                <span class="gen-bullet">✦</span>
+                <div>
+                  <strong>New Generational Continuation:</strong> Bringing traditional Indian miniature art into
+                  dialogue with modern collectors, ensuring the craft remains vibrant and inspiring worldwide.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Generational Harmony Core Bar -->
+        <div class="generational-harmony-bar">
+          <div class="harmony-bar-title">
+            <span>The Shared Core</span>
+            One Atelier.<br>One Uncompromising Standard.
+          </div>
+          <div class="harmony-bar-text">
+            While each artist possesses a distinct creative voice and designation, both Om Prakash Kumawat and
+            Priyanka Kumawat share an unshakeable bond: absolute reverence for India's artistic heritage. In their
+            studio, no synthetic colors are ever used, no machines touch the paper, and every single stroke is
+            executed with the patient devotion of human hands.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         6. SECTION: OUR VISION ("Preserving India's Artistic Heritage. Inspiring the World.")
+         ======================================================================== -->
+    <section class="story-vision-section" id="our-vision">
+
+      <div class="section-container">
+        <div class="vision-inner-container">
+          <div class="vision-kicker-bar">
+            <span>✦</span> ATELIER MANIFESTO <span>✦</span>
+          </div>
+
+          <h2 class="vision-monumental-quote">
+            "Preserving India's Artistic Heritage.<br><em>Inspiring the World.</em>"
+          </h2>
+
+          <p class="vision-sub-narrative">
+            We believe that traditional Indian miniature painting is not an artifact of a bygone era, but a living,
+            breathing treasure of human civilization. In every millimeter of burnished Wasli paper, every grain of
+            crushed lapis lazuli, and every stroke of pure 22-karat gold, our atelier is committed to keeping this
+            sublime heritage authentic, revered, and accessible to art lovers across the globe.
+          </p>
+
+          <div class="vision-pillars-grid">
+            <div class="vision-pillar-box">
+              <div class="vision-pillar-icon">🏛</div>
+              <h4>Living Authenticity</h4>
+              <p>
+                Zero chemical shortcuts or mass production. Every artwork is 100% hand-painted with genuine gemstone
+                pigments and pure gold.
+              </p>
+            </div>
+            <div class="vision-pillar-box">
+              <div class="vision-pillar-icon">✦</div>
+              <h4>Generational Continuity</h4>
+              <p>
+                Bridging master knowledge to the next generation, ensuring that the rare science of single-hair
+                brushwork continues to flourish.
+              </p>
+            </div>
+            <div class="vision-pillar-box">
+              <div class="vision-pillar-icon">🌐</div>
+              <h4>Global Inspiration</h4>
+              <p>
+                Connecting international art institutions, connoisseurs, and private collectors with the timeless
+                spiritual beauty of Indian art.
               </p>
             </div>
           </div>
 
-          <div>
-            <div class="section-kicker">
-              <span class="kicker-rule"></span>
-              PROVENANCE &amp; PRESTIGE
-            </div>
-            <h2 class="section-main-title">Enshrined in India's Supreme Corridors</h2>
-            <p style="color: var(--ink-soft); font-size: 1rem; line-height: 1.8; margin-top: 1rem;">
-              Om Prakash Kumawat’s artworks have transcended private gallery walls to occupy pride of place within India’s national patrimony, greeting heads of state and global dignitaries.
-            </p>
-
-            <div style="margin-top: 1.8rem;">
-              <div class="venue-card-item">
-                <span class="venue-icon">🏛</span>
-                <div class="venue-info">
-                  <h4>Rashtrapati Bhavan (Presidential Palace, New Delhi)</h4>
-                  <p>Permanent installation of classical Rajasthani miniature narratives within India’s supreme sovereign residence.</p>
-                </div>
-              </div>
-              <div class="venue-card-item">
-                <span class="venue-icon">★</span>
-                <div class="venue-info">
-                  <h4>Prime Minister’s Office (PMO, New Delhi)</h4>
-                  <p>Specially selected works representing India’s cultural heritage presented to foreign dignitaries and visiting delegations.</p>
-                </div>
-              </div>
-              <div class="venue-card-item">
-                <span class="venue-icon">◈</span>
-                <div class="venue-info">
-                  <h4>Delhi Vidhan Sabha &amp; Virasat-e-Khalsa</h4>
-                  <p>Monumental historical commissions honoring Sikh history, Punjab court narratives, and constitutional heritage.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 4: Mentorship & Next Generation -->
-    <section class="story-section">
-      <div class="section-container">
-        <div class="story-grid-2col">
-          <div>
-            <div class="section-kicker">
-              <span class="kicker-rule"></span>
-              PRESERVING THE FLAME
-            </div>
-            <h2 class="section-main-title">Mentorship &amp; The Next Generation</h2>
-            <p style="color: var(--ink-soft); font-size: 1rem; line-height: 1.8; margin-top: 1rem;">
-              For Master Om Prakash, mastery is a sacred responsibility to future generations. Alongside his daughter and protégé, talented artist <strong>Priyanka Kumawat</strong>, he trains apprentices and hosts international masterclasses.
-            </p>
-            <p style="color: var(--ink-soft); font-size: 1rem; line-height: 1.8; margin-top: 0.8rem;">
-              Together, they ensure that the knowledge of stone levigation, single squirrel hair brushes, and Wasli preparation continues to flourish in Jaipur and worldwide.
-            </p>
-            <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
-              <a href="workshops.html" class="btn-hero-explore">
-                View Masterclasses &rarr;
-              </a>
-              <button type="button" class="btn-acquire" style="padding: 0.88rem 1.6rem; border-color: var(--ink);" data-action="open-commission-modal">
-                Commission Heirloom
-              </button>
-            </div>
-          </div>
-
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
-            <div class="story-photo-frame">
-              <img src="images/image1.jpeg" alt="Atelier studio in Jaipur" loading="lazy">
-            </div>
-            <div class="story-photo-frame">
-              <img src="images/image3.jpeg" alt="Senior artist in studio" loading="lazy">
-            </div>
+          <div class="vision-cta-suite">
+            <a href="collections.html" class="btn-vision-gold">
+              Explore Our Collections &rarr;
+            </a>
+            <button type="button" class="btn-vision-outline" data-action="open-commission-modal">
+              Commission an Heirloom Artwork
+            </button>
+            <a href="contact.html" class="btn-vision-outline">
+              Plan a Studio Visit in Jaipur
+            </a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Master Footer -->
+  <!-- Antique Gold Wasli Decorative Section Divider -->
+  <div class="wasli-gold-divider" aria-hidden="true">
+    <span class="wasli-divider-line"></span>
+    <span class="wasli-divider-motif">
+      <svg class="wasli-divider-svg" viewBox="0 0 90 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M45 4 C43 9 40 14 36 17 C42 17 45 13 45 13 C45 13 48 17 54 17 C50 14 47 9 45 4 Z" fill="currentColor" opacity="0.85"/>
+        <path d="M45 10 C42 13 38 16 33 16 C38 18 43 15 44 14" stroke="#8c713b" stroke-width="0.8"/>
+        <path d="M45 10 C48 13 52 16 57 16 C52 18 47 15 46 14" stroke="#8c713b" stroke-width="0.8"/>
+        <circle cx="45" cy="18" r="1.5" fill="#8c713b"/>
+        <path d="M35 15 C26 15 20 9 10 12 C6 13 2 12 0 12" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+        <path d="M22 13 Q25 9 20 8 Q19 11 22 13 Z" fill="currentColor" opacity="0.6"/>
+        <path d="M55 15 C64 15 70 9 80 12 C84 13 88 12 90 12" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+        <path d="M68 13 Q65 9 70 8 Q71 11 68 13 Z" fill="currentColor" opacity="0.6"/>
+      </svg>
+    </span>
+    <span class="wasli-divider-line right"></span>
+  </div>
+
+  <!-- ========================================================================
+       MASTER FOOTER
+       ======================================================================== -->
   <footer class="master-footer">
     <div class="section-container">
       <div class="footer-grid">
@@ -530,23 +3450,46 @@
             </div>
           </a>
           <p>
-            An internationally renowned atelier honoring India's classical miniature painting traditions. Hand-painted on antique Wasli paper with pure 24K Hilkari gold and gemstone pigments.
+            An internationally renowned atelier honoring India's classical miniature painting traditions. Hand-painted
+            on antique Wasli paper with pure 22K Hilkari gold and gemstone pigments.
           </p>
-          <div style="margin-top: 1.5rem;">
-            <a href="https://wa.me/919829000000" target="_blank" rel="noopener noreferrer" style="color: #25D366; font-size: 0.85rem; font-weight: 600;">
-              💬 WhatsApp Concierge
+          <div style="margin-top: 1.4rem; display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.84rem;">
+            <a href="mailto:kumawato347@gmail.com" style="color: var(--gold-light); display: inline-flex; align-items: center; gap: 0.45rem;">
+              <span>✉</span> kumawato347@gmail.com
             </a>
+            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; align-items: center;">
+              <a href="https://wa.me/918209399076" target="_blank" rel="noopener noreferrer" style="color: #25D366; font-weight: 600; display: inline-flex; align-items: center; gap: 0.35rem;">
+                <svg class="icon-whatsapp-svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/></svg>
+                <span>WhatsApp:</span> +91 82093 99076
+              </a>
+              <a href="tel:+918094993361" style="color: #dfc38a; display: inline-flex; align-items: center; gap: 0.35rem;">
+                <span>📞 Call:</span> +91 80949 93361
+              </a>
+            </div>
+            <div style="display: flex; gap: 0.8rem; align-items: center; margin-top: 0.3rem; font-size: 0.78rem; flex-wrap: wrap;">
+              <span style="color: #98a59d; display: inline-flex; align-items: center; gap: 0.3rem;">
+                <svg class="icon-instagram-svg" viewBox="0 0 24 24" width="13" height="13" fill="#E1306C" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                Instagram:
+              </span>
+              <a href="https://www.instagram.com/op_kumawat_art" target="_blank" rel="noopener noreferrer" style="color: #E1306C; font-weight: 500;">
+                @op_kumawat_art
+              </a>
+              <span style="color: rgba(255,255,255,0.2);">|</span>
+              <a href="https://www.instagram.com/kumawatpriyanka786" target="_blank" rel="noopener noreferrer" style="color: #E1306C; font-weight: 500;">
+                @kumawatpriyanka786
+              </a>
+            </div>
           </div>
         </div>
         <div class="footer-col">
-          <h4>Art &amp; Traditions</h4>
+          <h4>Our Collections</h4>
           <ul class="footer-links-list">
-            <li><a href="art-traditions.html#rajasthani">Rajasthani School</a></li>
-            <li><a href="art-traditions.html#mughal">Mughal Durbar School</a></li>
-            <li><a href="art-traditions.html#pahari">Pahari Kangra School</a></li>
-            <li><a href="art-traditions.html#deccani">Deccani Golconda School</a></li>
-            <li><a href="art-traditions.html#sikh">Sikh Durbar Heritage</a></li>
-            <li><a href="art-traditions.html#malwa">Malwa &amp; Central India</a></li>
+            <li><a href="collections.html?filter=rajasthani">Rajasthani School</a></li>
+            <li><a href="collections.html?filter=mughal">Mughal Durbar School</a></li>
+            <li><a href="collections.html?filter=pahari">Pahari Kangra School</a></li>
+            <li><a href="collections.html?filter=deccani">Deccani Golconda School</a></li>
+            <li><a href="collections.html?filter=sikh">Sikh Durbar Heritage</a></li>
+            <li><a href="collections.html?filter=malwa">Malwa &amp; Central India</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -562,8 +3505,10 @@
         </div>
         <div class="footer-col newsletter-box">
           <h4>Collector Circle</h4>
-          <p>Receive private catalog previews of new heirloom miniature artworks and upcoming Jaipur atelier masterclasses.</p>
-          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing.'); this.reset();">
+          <p>Receive private catalog previews of new heirloom miniature artworks and upcoming Jaipur atelier
+            masterclasses.</p>
+          <form class="newsletter-form"
+            onsubmit="event.preventDefault(); alert('Thank you for subscribing to OM & PRIYANKA Collector Circle.'); this.reset();">
             <input type="email" class="newsletter-input" placeholder="Your email" required>
             <button type="submit" class="newsletter-btn">Join</button>
           </form>
@@ -580,7 +3525,10 @@
     </div>
   </footer>
 
-  <!-- Modals & Drawers -->
+  <!-- ========================================================================
+       MODALS, DRAWERS & LIGHTBOX
+       ======================================================================== -->
+  <!-- Collector Bag Drawer -->
   <div class="collector-drawer-backdrop" id="collector-drawer-backdrop" aria-hidden="true">
     <div class="collector-drawer">
       <div class="drawer-header">
@@ -591,35 +3539,43 @@
         <div id="drawer-items-list"></div>
       </div>
       <div class="drawer-footer">
-        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem; font-weight: 600;">
+        <div
+          style="display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem; font-weight: 600;">
           <span>Estimated Total:</span>
           <span id="drawer-subtotal-price" style="color: var(--rust-dark); font-size: 1.15rem;">₹ 5,15,000</span>
         </div>
-        <a href="https://wa.me/919829000000" target="_blank" rel="noopener noreferrer" class="btn-drawer-whatsapp">
-          💬 Inquire Directly via WhatsApp
+        <a href="https://wa.me/918209399076" target="_blank" rel="noopener noreferrer" class="btn-drawer-whatsapp" style="display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;">
+          <svg class="icon-whatsapp-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/></svg>
+          <span>Inquire Directly via WhatsApp</span>
         </a>
       </div>
     </div>
   </div>
 
+  <!-- Search Modal -->
   <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
     <div class="modal-box search-modal-box">
       <button type="button" class="modal-close-btn">&times;</button>
       <h3>Search Atelier Masterpieces &amp; Heritage</h3>
-      <p class="modal-sub">Search by classical school, theme, technique or historical durbar chronicle.</p>
+      <p class="modal-sub">Search by classical school, artist, technique or historical durbar chronicle.</p>
       <div class="search-input-wrap">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-        <input type="text" id="search-input" class="search-input-field" placeholder="Search 'Lotus', 'Mughal', 'Durbar'...">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="search-input" class="search-input-field"
+          placeholder="Search 'Om Prakash', 'Priyanka', 'Mughal', 'Durbar'...">
       </div>
       <div id="search-results"></div>
     </div>
   </div>
 
+  <!-- Bespoke Commission Modal -->
   <div class="modal-backdrop" id="commission-modal-backdrop" aria-hidden="true">
     <div class="modal-box">
       <button type="button" class="modal-close-btn">&times;</button>
       <h3>Bespoke Royal Heritage Commission</h3>
-      <p class="modal-sub">Commission Senior Artist Om Prakash Kumawat to paint a custom heirloom miniature artwork.</p>
+      <p class="modal-sub">Commission an authentic heirloom miniature painting from OM &amp; PRIYANKA MINIATURE ART.</p>
       <form id="commission-form">
         <div class="form-group">
           <label>Your Full Name</label>
@@ -630,11 +3586,22 @@
           <input type="email" class="form-control" required placeholder="collector@domain.com">
         </div>
         <div class="form-group">
+          <label>Artist Preference</label>
+          <select class="form-control">
+            <option>Senior Artist Om Prakash Kumawat</option>
+            <option>Artist Priyanka Kumawat</option>
+            <option>Atelier Collaboration (Both Artists)</option>
+          </select>
+        </div>
+        <div class="form-group">
           <label>Desired School / Subject</label>
           <select class="form-control">
-            <option>Royal Durbar &amp; Court Scene (Mughal / Sikh)</option>
-            <option>Sacred Devotional &amp; Pichwai</option>
-            <option>Custom Family Royal Portrait</option>
+            <option>Mewar / Rajasthani Classical Devotional</option>
+            <option>Mughal Imperial Durbar &amp; Architecture</option>
+            <option>Kangra / Pahari Lyrical Radha-Krishna</option>
+            <option>Punjab / Sikh Durbar Gathering</option>
+            <option>Kota-Bundi Monsoon &amp; Hunting Chronicle</option>
+            <option>Custom Heirloom Royal Portrait</option>
           </select>
         </div>
         <button type="submit" class="btn-modal-submit">Submit Bespoke Commission Inquiry</button>
@@ -642,11 +3609,12 @@
     </div>
   </div>
 
+  <!-- User Account Modal -->
   <div class="modal-backdrop" id="user-modal-backdrop" aria-hidden="true">
     <div class="modal-box">
       <button type="button" class="modal-close-btn">&times;</button>
       <h3>Collector Circle Portal</h3>
-      <p class="modal-sub">Sign in or register to track commissions and private folios.</p>
+      <p class="modal-sub">Sign in or register to track commissions and private atelier folios.</p>
       <form id="user-form">
         <div class="form-group"><label>Email</label><input type="email" class="form-control" required></div>
         <div class="form-group"><label>Password</label><input type="password" class="form-control" required></div>
@@ -655,6 +3623,7 @@
     </div>
   </div>
 
+  <!-- Lightbox Dialog -->
   <dialog class="lightbox" id="artwork-lightbox">
     <div class="lightbox-inner">
       <img src="" alt="Full-screen miniature art view">
@@ -671,22 +3640,127 @@
       </div>
       <div class="mobile-drawer-body">
         <a href="index.html" class="mobile-drawer-link"><span>Home</span><span class="badge-num">01</span></a>
-        <a href="art-traditions.html" class="mobile-drawer-link"><span>Art &amp; Traditions</span><span class="badge-num">02</span></a>
-        <a href="collections.html" class="mobile-drawer-link"><span>Our Collections</span><span class="badge-num">03</span></a>
-        <a href="story.html" class="mobile-drawer-link active"><span>Our Story</span><span class="badge-num">04</span></a>
-        <a href="achievements.html" class="mobile-drawer-link"><span>Achievements</span><span class="badge-num">05</span></a>
-        <a href="workshops.html" class="mobile-drawer-link"><span>Workshops &amp; Classes</span><span class="badge-num">06</span></a>
-        <a href="shop.html" class="mobile-drawer-link"><span>Shop / Enquire</span><span class="badge-num">07</span></a>
-        <a href="contact.html" class="mobile-drawer-link"><span>Contact Us</span><span class="badge-num">08</span></a>
+        <a href="collections.html" class="mobile-drawer-link"><span>Our Collections</span><span
+            class="badge-num">02</span></a>
+        <a href="story.html" class="mobile-drawer-link active"><span>Our Story</span><span
+            class="badge-num">03</span></a>
+        <a href="achievements.html" class="mobile-drawer-link"><span>Achievements</span><span
+            class="badge-num">04</span></a>
+        <a href="workshops.html" class="mobile-drawer-link"><span>Workshops &amp; Classes</span><span
+            class="badge-num">05</span></a>
+        <a href="shop.html" class="mobile-drawer-link"><span>Shop / Enquire</span><span class="badge-num">06</span></a>
+        <a href="contact.html" class="mobile-drawer-link"><span>Contact Us</span><span class="badge-num">07</span></a>
       </div>
       <div class="mobile-drawer-footer">
-        <a href="https://wa.me/919829000000" target="_blank" rel="noopener noreferrer" class="mobile-drawer-contact-btn">
-          💬 WhatsApp Atelier (+91)
+        <a href="https://wa.me/918209399076" target="_blank" rel="noopener noreferrer"
+          class="mobile-drawer-contact-btn" style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+          <svg class="icon-whatsapp-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/></svg>
+          <span>WhatsApp Atelier (+91 82093 99076)</span>
         </a>
       </div>
     </div>
   </div>
 
+  <!-- Core Scripts -->
   <script src="navbar.js"></script>
+
+  <!-- Dedicated Horizontal Schools Interactive Slider Controller -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Horizontal Scroll Controls for The Artistic Schools
+      const viewport = document.getElementById('schools-viewport');
+      const prevBtn = document.getElementById('btn-schools-prev');
+      const nextBtn = document.getElementById('btn-schools-next');
+      const counterEl = document.getElementById('school-current-num');
+      const pillBtns = document.querySelectorAll('.school-pill-btn');
+      const cards = document.querySelectorAll('.school-folio-card');
+
+      if (viewport && cards.length) {
+        const cardWidth = 360 + 29; // card width + gap
+
+        // Scroll to specific index
+        function scrollToSchoolIndex(idx) {
+          const targetScroll = idx * cardWidth;
+          viewport.scrollTo({
+            left: targetScroll,
+            behavior: 'smooth'
+          });
+          updateActiveState(idx);
+        }
+
+        function updateActiveState(idx) {
+          const clampedIdx = Math.max(0, Math.min(cards.length - 1, idx));
+          if (counterEl) {
+            counterEl.textContent = String(clampedIdx + 1).padStart(2, '0');
+          }
+          pillBtns.forEach((btn, bIdx) => {
+            if (bIdx === clampedIdx) {
+              btn.classList.add('active');
+            } else {
+              btn.classList.remove('active');
+            }
+          });
+        }
+
+        // Button clicks
+        if (nextBtn) {
+          nextBtn.addEventListener('click', function () {
+            const currentIdx = Math.round(viewport.scrollLeft / cardWidth);
+            scrollToSchoolIndex(currentIdx + 1);
+          });
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener('click', function () {
+            const currentIdx = Math.round(viewport.scrollLeft / cardWidth);
+            scrollToSchoolIndex(currentIdx - 1);
+          });
+        }
+
+        // Pill clicks
+        pillBtns.forEach((btn) => {
+          btn.addEventListener('click', function () {
+            const idx = parseInt(this.getAttribute('data-school-index'), 10) || 0;
+            scrollToSchoolIndex(idx);
+          });
+        });
+
+        // Track scroll position on user drag/touch
+        let scrollTimeout;
+        viewport.addEventListener('scroll', function () {
+          clearTimeout(scrollTimeout);
+          scrollTimeout = setTimeout(function () {
+            const currentIdx = Math.round(viewport.scrollLeft / cardWidth);
+            updateActiveState(currentIdx);
+          }, 80);
+        }, { passive: true });
+      }
+
+      // Ensure all data-full-image triggers activate the master lightbox from navbar.js
+      const lightbox = document.getElementById('artwork-lightbox');
+      if (lightbox) {
+        const lightboxImg = lightbox.querySelector('img');
+        document.querySelectorAll('[data-full-image]').forEach(function (trigger) {
+          trigger.style.cursor = 'pointer';
+          trigger.addEventListener('click', function (e) {
+            // Prevent if child button was clicked
+            if (e.target.tagName.toLowerCase() === 'button') return;
+            const src = this.getAttribute('data-full-image');
+            const alt = this.getAttribute('data-image-alt') || 'Miniature Artwork';
+            if (src && lightboxImg) {
+              lightboxImg.src = src;
+              lightboxImg.alt = alt;
+              if (typeof lightbox.showModal === 'function') {
+                lightbox.showModal();
+              } else {
+                lightbox.setAttribute('open', '');
+              }
+            }
+          });
+        });
+      }
+    });
+  </script>
 </body>
+
 </html>

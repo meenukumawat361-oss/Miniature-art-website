@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 400" width="100" height="400" fill="none">
+  <!-- Undulating Miniature Margin Floral Vine (Bel) -->
+  <g id="floral-bel" opacity="0.8">
+    <!-- Continuous undulating central stem -->
+    <path d="M50 0 C68 40, 68 80, 50 120 C32 160, 32 200, 50 240 C68 280, 68 320, 50 360 C38 385, 42 400, 50 400" stroke="#B8934C" stroke-width="1.6" stroke-linecap="round" />
+    
+    <!-- Wave 1: Swirling branch to Right -->
+    <path d="M56 60 C70 55, 82 45, 85 30" stroke="#B8934C" stroke-width="1.1" />
+    <path d="M85 30 C88 22, 82 15, 75 18 C72 25, 80 28, 85 30 Z" fill="#A75D47" stroke="#B8934C" stroke-width="0.7" />
+    <path d="M62 70 C75 75, 84 85, 88 100 C80 95, 70 85, 62 70 Z" fill="#67735F" />
+    
+    <!-- Wave 1: Branch to Left -->
+    <path d="M44 80 C30 85, 18 95, 15 110" stroke="#B8934C" stroke-width="1.1" />
+    <path d="M15 110 C12 118, 18 125, 25 122 C28 115, 20 112, 15 110 Z" fill="#C5A059" stroke="#8F723C" stroke-width="0.7" />
+    <path d="M38 50 C25 45, 16 35, 12 20 C20 25, 30 35, 38 50 Z" fill="#67735F" />
+
+    <!-- Wave 2: Swirling branch to Right -->
+    <path d="M56 180 C70 175, 82 165, 85 150" stroke="#B8934C" stroke-width="1.1" />
+    <path d="M85 150 C88 142, 82 135, 75 138 C72 145, 80 148, 85 150 Z" fill="#C5A059" stroke="#8F723C" stroke-width="0.7" />
+    <path d="M62 190 C75 195, 84 205, 88 220 C80 215, 70 205, 62 190 Z" fill="#67735F" />
+
+    <!-- Wave 2: Branch to Left -->
+    <path d="M44 200 C30 205, 18 215, 15 230" stroke="#B8934C" stroke-width="1.1" />
+    <path d="M15 230 C12 238, 18 245, 25 242 C28 235, 20 232, 15 230 Z" fill="#A75D47" stroke="#B8934C" stroke-width="0.7" />
+    <path d="M38 170 C25 165, 16 155, 12 140 C20 145, 30 155, 38 170 Z" fill="#67735F" />
+
+    <!-- Wave 3: Swirling branch to Right -->
+    <path d="M56 300 C70 295, 82 285, 85 270" stroke="#B8934C" stroke-width="1.1" />
+    <path d="M85 270 C88 262, 82 255, 75 258 C72 265, 80 268, 85 270 Z" fill="#A75D47" stroke="#B8934C" stroke-width="0.7" />
+    <path d="M62 310 C75 315, 84 325, 88 340 C80 335, 70 325, 62 310 Z" fill="#67735F" />
+
+    <!-- Wave 3: Branch to Left -->
+    <path d="M44 320 C30 325, 18 335, 15 350" stroke="#B8934C" stroke-width="1.1" />
+    <path d="M15 350 C12 358, 18 365, 25 362 C28 355, 20 352, 15 350 Z" fill="#C5A059" stroke="#8F723C" stroke-width="0.7" />
+    <path d="M38 290 C25 285, 16 275, 12 260 C20 265, 30 275, 38 290 Z" fill="#67735F" />
+
+    <!-- Tiny decorative buds along the stem -->
+    <circle cx="50" cy="120" r="2.2" fill="#B8934C" />
+    <circle cx="50" cy="240" r="2.2" fill="#B8934C" />
+    <circle cx="50" cy="360" r="2.2" fill="#B8934C" />
+  </g>
+</svg>
+

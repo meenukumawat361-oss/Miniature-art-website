@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 340" width="200" height="340" fill="none">
+  <!-- Classic Imperial Mughal Flowering Plant (Buta) -->
+  <g id="mughal-buta" opacity="0.85">
+    <!-- Mound / Base tuft of grass (Chauki) -->
+    <path d="M70 325 C85 320, 115 320, 130 325 C120 318, 80 318, 70 325 Z" fill="#7A8B72" />
+    <path d="M60 328 C80 324, 120 324, 140 328 C125 322, 75 322, 60 328 Z" fill="#B8934C" />
+    
+    <!-- Central S-curved stem -->
+    <path d="M100 320 C100 280, 115 240, 102 180 C92 135, 108 85, 100 45" stroke="#B8934C" stroke-width="2.2" stroke-linecap="round" />
+    
+    <!-- Lower Leaves (Sinuous, serrated Mughal acanthus) -->
+    <!-- Left lower leaf -->
+    <path d="M102 275 C80 270, 52 250, 40 220 C52 235, 75 248, 102 260" fill="#67735F" />
+    <path d="M102 275 C75 260, 50 235, 40 220 C60 222, 85 240, 102 260" stroke="#B8934C" stroke-width="0.8" />
+    <path d="M50 230 C65 242, 85 252, 102 260" stroke="#7A8B72" stroke-width="0.7" />
+    
+    <!-- Right lower leaf -->
+    <path d="M102 255 C125 250, 150 230, 160 200 C148 215, 125 228, 102 240" fill="#67735F" />
+    <path d="M102 255 C128 240, 152 215, 160 200 C140 202, 118 220, 102 240" stroke="#B8934C" stroke-width="0.8" />
+    <path d="M150 210 C135 222, 118 232, 102 240" stroke="#7A8B72" stroke-width="0.7" />
+    
+    <!-- Mid-stem lateral flowering branch - Left -->
+    <path d="M100 195 C85 185, 65 178, 50 182" stroke="#B8934C" stroke-width="1.4" stroke-linecap="round" />
+    <!-- Small left bud & calyx -->
+    <path d="M50 182 C46 175, 42 165, 45 158 C52 160, 55 170, 50 182 Z" fill="#A75D47" />
+    <path d="M48 180 C44 185, 38 182, 35 178 C42 176, 46 177, 48 180 Z" fill="#67735F" />
+    
+    <!-- Mid-stem lateral flowering branch - Right -->
+    <path d="M102 165 C120 155, 142 152, 155 158" stroke="#B8934C" stroke-width="1.4" stroke-linecap="round" />
+    <!-- Small right bud & calyx -->
+    <path d="M155 158 C160 150, 165 142, 162 135 C154 138, 150 148, 155 158 Z" fill="#A75D47" />
+    <path d="M153 156 C158 162, 164 160, 168 156 C160 153, 155 154, 153 156 Z" fill="#67735F" />
+    
+    <!-- Upper Curling Leaves -->
+    <path d="M100 140 C85 125, 75 105, 78 85 C83 100, 92 115, 100 128" fill="#7A8B72" />
+    <path d="M100 140 C85 125, 75 105, 78 85 C83 100, 92 115, 100 128" stroke="#B8934C" stroke-width="0.8" />
+    
+    <path d="M102 115 C118 100, 128 85, 125 65 C120 80, 110 95, 102 105" fill="#7A8B72" />
+    <path d="M102 115 C118 100, 128 85, 125 65 C120 80, 110 95, 102 105" stroke="#B8934C" stroke-width="0.8" />
+    
+    <!-- Main Crown Bloom (Stylized Nodding Blossom / Gul-e-Nargis) -->
+    <!-- Calyx -->
+    <path d="M92 50 C95 40, 105 40, 108 50 C103 54, 97 54, 92 50 Z" fill="#67735F" stroke="#B8934C" stroke-width="0.8" />
+    
+    <!-- Main Petals radiating upward with curved crown -->
+    <!-- Center petal -->
+    <path d="M100 44 C90 28, 92 12, 100 5 C108 12, 110 28, 100 44 Z" fill="#A75D47" stroke="#B8934C" stroke-width="0.9" />
+    <path d="M100 40 L100 12" stroke="#DFB972" stroke-width="0.8" />
+    
+    <!-- Left outer petals -->
+    <path d="M96 46 C80 35, 72 20, 80 10 C88 18, 94 30, 96 46 Z" fill="#C5A059" stroke="#8F723C" stroke-width="0.8" />
+    <path d="M93 48 C72 42, 60 30, 68 20 C78 26, 86 36, 93 48 Z" fill="#A75D47" opacity="0.9" stroke="#B8934C" stroke-width="0.7" />
+    
+    <!-- Right outer petals -->
+    <path d="M104 46 C120 35, 128 20, 120 10 C112 18, 106 30, 104 46 Z" fill="#C5A059" stroke="#8F723C" stroke-width="0.8" />
+    <path d="M107 48 C128 42, 140 30, 132 20 C122 26, 114 36, 107 48 Z" fill="#A75D47" opacity="0.9" stroke="#B8934C" stroke-width="0.7" />
+    
+    <!-- Delicate Stamens / Pistils -->
+    <circle cx="100" cy="5" r="1.6" fill="#B8934C" />
+    <circle cx="80" cy="10" r="1.4" fill="#B8934C" />
+    <circle cx="120" cy="10" r="1.4" fill="#B8934C" />
+    <circle cx="68" cy="20" r="1.2" fill="#B8934C" />
+    <circle cx="132" cy="20" r="1.2" fill="#B8934C" />
+  </g>
+</svg>
+

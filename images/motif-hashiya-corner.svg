@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <!-- Traditional Indian Miniature Folio Corner Bracket (Hashiya Kona) -->
+  <g id="hashiya-corner" opacity="0.85">
+    <!-- Outer Corner Framing Hairlines -->
+    <path d="M4 116 L4 4 L116 4" stroke="#B8934C" stroke-width="1.4" stroke-linecap="square" />
+    <path d="M10 116 L10 10 L116 10" stroke="#B8934C" stroke-width="0.8" stroke-dasharray="2 3" />
+    <path d="M16 116 L16 16 L116 16" stroke="#C5A059" stroke-width="0.9" />
+
+    <!-- Corner Rosette at (10, 10) -->
+    <circle cx="10" cy="10" r="3.5" fill="#B8934C" />
+    <circle cx="10" cy="10" r="1.5" fill="#FAF6EE" />
+
+    <!-- Corner Inward Floral Palmette / Arabesque (pointing towards center 120, 120) -->
+    <g transform="translate(16, 16)">
+      <!-- Main diagonal stem -->
+      <path d="M0 0 Q25 25 45 45" stroke="#B8934C" stroke-width="1.2" stroke-linecap="round" />
+      
+      <!-- Central four-petal floret -->
+      <path d="M45 45 C40 38, 38 30, 44 26 C48 32, 48 38, 45 45 Z" fill="#A75D47" stroke="#B8934C" stroke-width="0.6" />
+      <path d="M45 45 C38 40, 30 38, 26 44 C32 48, 38 48, 45 45 Z" fill="#A75D47" stroke="#B8934C" stroke-width="0.6" />
+      <path d="M45 45 C52 40, 60 38, 64 44 C58 48, 52 48, 45 45 Z" fill="#C5A059" stroke="#8F723C" stroke-width="0.6" />
+      <path d="M45 45 C40 52, 38 60, 44 64 C48 58, 48 52, 45 45 Z" fill="#C5A059" stroke="#8F723C" stroke-width="0.6" />
+      <circle cx="45" cy="45" r="2.5" fill="#FAF6EE" stroke="#B8934C" stroke-width="0.8" />
+
+      <!-- Flanking graceful scrolling tendrils -->
+      <path d="M20 20 C10 32, 8 48, 16 54 C22 46, 20 32, 20 20 Z" fill="#67735F" opacity="0.85" />
+      <path d="M20 20 C32 10, 48 8, 54 16 C46 22, 32 20, 20 20 Z" fill="#67735F" opacity="0.85" />
+      
+      <!-- Micro finial beads -->
+      <circle cx="16" cy="54" r="1.5" fill="#B8934C" />
+      <circle cx="54" cy="16" r="1.5" fill="#B8934C" />
+      <circle cx="44" cy="26" r="1.2" fill="#B8934C" />
+      <circle cx="26" cy="44" r="1.2" fill="#B8934C" />
+    </g>
+
+    <!-- Side leaf accents along the border -->
+    <path d="M16 65 Q24 62 20 75 Q16 70 16 65 Z" fill="#7A8B72" />
+    <path d="M65 16 Q62 24 75 20 Q70 16 65 16 Z" fill="#7A8B72" />
+  </g>
+</svg>
+
