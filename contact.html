@@ -4,6 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#151c17">
+  <!-- Official Favicons (Extracted Central OP Monogram Crest) -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <!-- Open Graph & Social Preview Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OP &amp; PRIYANKA KUMAWAT Miniature Art">
+  <meta property="og:image" content="images/op-og-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OP &amp; PRIYANKA KUMAWAT — Royal Indian Miniature Art Atelier Official Logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="images/op-og-share.jpg">
   <title>Contact Us — Jaipur Atelier &amp; Inquiries | OP &amp; PRIYANKA KUMAWAT</title>
   <meta name="description" content="Contact OP & PRIYANKA KUMAWAT Miniature Art Atelier. Connect directly via WhatsApp, Instagram, or schedule a private studio viewing in Jaipur with Master Om Prakash Kumawat.">
 
@@ -20,7 +35,7 @@
     "email": "kumawato347@gmail.com",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Plot No. 17, Gomati Vihar, Sirsi Road, Sinwar, Bindayaka",
+      "streetAddress": "Plot No. 17, Gomati Vihar, Sirsi Road, Bindayaka",
       "addressLocality": "Jaipur",
       "addressRegion": "Rajasthan",
       "postalCode": "302012",
@@ -268,9 +283,9 @@
       display: inline-flex;
       align-items: center;
       gap: 0.45rem;
-      padding: 0.48rem 1rem;
+      padding: 0.52rem 1.05rem;
       background: rgba(191, 163, 106, 0.1);
-      border: 1px solid rgba(191, 163, 106, 0.35);
+      border: 1px solid rgba(191, 163, 106, 0.4);
       border-radius: var(--radius-pill);
       font-family: var(--font-sans);
       font-size: 0.83rem;
@@ -279,14 +294,43 @@
       text-decoration: none;
       transition: all 0.22s ease;
       white-space: nowrap;
+      cursor: pointer;
     }
 
     .topic-pill-btn:hover {
-      background: #25D366;
-      color: #ffffff;
-      border-color: #25D366;
+      background: rgba(191, 163, 106, 0.22);
+      border-color: #8c6d2d;
+      color: #2b1f14;
       transform: translateY(-2px);
-      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.28);
+    }
+
+    .topic-pill-btn.is-selected {
+      background: #2b1f14;
+      color: #f7f2ea;
+      border-color: #c5a059;
+      box-shadow: 0 6px 18px rgba(43, 31, 20, 0.18);
+    }
+
+    .topic-pill-btn.is-selected .topic-mark {
+      color: #dfc38a;
+    }
+
+    .topic-preview-note {
+      margin-top: 0.3rem;
+      font-size: 0.8rem;
+      color: #6a5742;
+      background: rgba(244, 236, 224, 0.65);
+      border: 1px solid rgba(197, 160, 89, 0.28);
+      border-radius: var(--radius-xs);
+      padding: 0.45rem 0.9rem;
+      max-width: 620px;
+      line-height: 1.5;
+      transition: all 0.25s ease;
+    }
+
+    .topic-preview-note strong {
+      color: #2b1f14;
+      font-weight: 600;
     }
 
     .topic-pill-btn svg {
@@ -360,48 +404,41 @@
 
     /* Visual Map Card Styling */
     .studio-map-visual-card {
-      width: 370px;
-      max-width: 100%;
+      width: 100%;
       border-radius: var(--radius-sm);
-      border: 1px solid rgba(197, 160, 89, 0.5);
-      background: rgba(255, 253, 248, 0.96);
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      background: rgba(255, 253, 248, 0.98);
+      padding: 6px;
       box-shadow: 0 8px 24px rgba(78, 64, 45, 0.08);
       overflow: hidden;
-      flex-shrink: 0;
       display: flex;
       flex-direction: column;
       position: relative;
     }
 
-    .studio-map-visual-card::before {
-      content: "";
-      position: absolute;
-      inset: 4px;
-      border: 1px solid rgba(197, 160, 89, 0.35);
-      border-radius: calc(var(--radius-sm) - 2px);
-      pointer-events: none;
-      z-index: 3;
-    }
-
     .studio-map-frame {
       width: 100%;
-      height: 200px;
-      border: 0;
-      filter: sepia(22%) contrast(105%) saturate(88%);
+      height: 235px;
+      border: 1px solid rgba(197, 160, 89, 0.25);
+      border-radius: calc(var(--radius-sm) - 3px);
+      filter: sepia(16%) contrast(103%) saturate(92%);
       display: block;
+      transition: filter 0.3s ease;
+    }
+
+    .studio-map-visual-card:hover .studio-map-frame {
+      filter: none;
     }
 
     .studio-map-caption {
-      padding: 0.75rem 1rem;
-      background: rgba(247, 242, 234, 0.95);
-      border-top: 1px solid rgba(197, 160, 89, 0.35);
+      padding: 0.72rem 0.65rem 0.45rem;
+      background: transparent;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 0.5rem;
-      font-size: 0.78rem;
+      font-size: 0.79rem;
       color: #5c4a38;
-      z-index: 4;
     }
 
     .studio-map-caption strong {
@@ -462,8 +499,8 @@
     /* Secondary Heritage Channels Grid (Phone, Instagram, Email) */
     .heritage-channels-grid {
       display: grid;
-      grid-template-columns: 1.25fr 1fr 1fr;
-      gap: 1.4rem;
+      grid-template-columns: 1.35fr 1fr 1fr;
+      gap: 1.35rem;
       align-items: stretch;
     }
 
@@ -638,16 +675,16 @@
     /* Studio Location Showcase Card: "Visit Our Studio" */
     .studio-location-card {
       background: rgba(255, 253, 248, 0.95);
-      border: 1px solid rgba(197, 160, 89, 0.45);
+      border: 1px solid rgba(197, 160, 89, 0.42);
       border-radius: var(--radius-md);
-      padding: clamp(2rem, 4vw, 2.8rem);
-      box-shadow: 0 14px 40px rgba(78, 64, 45, 0.07), inset 0 0 50px rgba(244, 236, 224, 0.5);
+      padding: clamp(1.8rem, 3.6vw, 2.6rem);
+      box-shadow: 0 14px 40px rgba(78, 64, 45, 0.06), inset 0 0 48px rgba(244, 236, 224, 0.45);
       position: relative;
       margin-top: 2rem;
-      display: flex;
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(290px, 380px);
       align-items: center;
-      justify-content: space-between;
-      gap: 2.2rem;
+      gap: clamp(1.8rem, 3.5vw, 2.6rem);
       overflow: hidden;
     }
 
@@ -655,7 +692,7 @@
       content: "";
       position: absolute;
       inset: 8px;
-      border: 1px solid rgba(197, 160, 89, 0.3);
+      border: 1px solid rgba(197, 160, 89, 0.28);
       border-radius: calc(var(--radius-md) - 4px);
       pointer-events: none;
     }
@@ -663,8 +700,8 @@
     .location-details-wrap {
       display: flex;
       align-items: flex-start;
-      gap: 1.4rem;
-      max-width: 650px;
+      gap: 1.25rem;
+      min-width: 0;
     }
 
     .location-gold-pin {
@@ -711,19 +748,19 @@
       border-color: #dfc38a;
     }
 
-    @media (max-width: 900px) {
-      .collector-assurance-strip {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.9rem;
-      }
+    @media (max-width: 1080px) {
       .heritage-channels-grid {
-        grid-template-columns: 1fr;
-        gap: 1.2rem;
+        grid-template-columns: 1fr 1fr;
       }
+      .heritage-channels-grid .telephone-card {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 900px) {
       .studio-location-card {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 2rem 1.4rem;
+        grid-template-columns: 1fr;
+        padding: 1.85rem 1.4rem;
         gap: 1.5rem;
       }
       .location-details-wrap {
@@ -753,10 +790,17 @@
       }
     }
 
-    @media (max-width: 540px) {
-      .collector-assurance-strip {
+    @media (max-width: 640px) {
+      .heritage-channels-grid {
         grid-template-columns: 1fr;
+        gap: 1.2rem;
       }
+      .heritage-channels-grid .telephone-card {
+        grid-column: auto;
+      }
+    }
+
+    @media (max-width: 540px) {
       .topics-pills-row {
         flex-direction: column;
         width: 100%;
@@ -1026,16 +1070,7 @@
     <div class="site-header-inner">
       <a href="index.html" class="site-brand" aria-label="OP & PRIYANKA KUMAWAT Home">
         <div class="brand-emblem-wrap">
-          <svg class="brand-emblem-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <circle cx="50" cy="50" r="46" stroke="#c5a059" stroke-width="1.2" stroke-opacity="0.45" stroke-dasharray="2 2" />
-            <circle cx="50" cy="50" r="42" stroke="#c5a059" stroke-width="0.8" stroke-opacity="0.75" />
-            <path d="M50 4 Q50 8 48 9 Q50 10 50 14 Q50 10 52 9 Q50 8 50 4Z" fill="#c5a059" />
-            <path d="M50 86 Q50 90 48 91 Q50 92 50 96 Q50 92 52 91 Q50 90 50 86Z" fill="#c5a059" />
-            <path d="M14 45 Q17 48 18 50 Q17 52 14 55 Q16 52 18 50 Q16 48 14 45Z" fill="#c5a059" />
-            <path d="M86 45 Q83 48 82 50 Q83 52 86 55 Q84 52 82 50 Q84 48 86 45Z" fill="#c5a059" />
-            <path d="M48 20 C32 20 23 32 23 50 C23 68 32 80 48 80 C64 80 73 68 73 50 C73 32 64 20 48 20 Z M48 24.5 C60.5 24.5 67 34.5 67 50 C67 65.5 60.5 75.5 48 75.5 C35.5 75.5 29 65.5 29 50 C29 34.5 35.5 24.5 48 24.5 Z" fill="#b89b64" />
-            <path d="M38 28 H58 C68 28 74 34 74 43 C74 52 67 58 57 58 H46 V72 H49 C50.5 72 52 73 52 74.5 C52 76 50.5 77 49 77 H35 C33.5 77 32 76 32 74.5 C32 73 33.5 72 35 72 H38 V33 H35 C33.5 33 32 32 32 30.5 C32 29 33.5 28 35 28 Z M46 33 V53 H56 C63 53 67.5 49 67.5 43 C67.5 37 63 33 56 33 Z" fill="#8f723c" />
-          </svg>
+          <img src="images/op-logo-emblem.png" alt="OP &amp; PRIYANKA KUMAWAT Miniature Art Logo" class="brand-emblem-img">
         </div>
         <div class="brand-title-wrap">
           <span class="brand-name">OP <span class="amp">&amp;</span> PRIYANKA KUMAWAT</span>
@@ -1079,18 +1114,19 @@
       
       <!-- Section Hero Header: Editorial Gallery Aesthetic -->
       <div class="contact-hero-header">
+        <img src="images/op-logo-emblem.png" alt="OP &amp; PRIYANKA KUMAWAT Miniature Art Official Emblem" class="editorial-crest-logo">
         <div class="contact-kicker">
           <span class="kicker-line"></span>
-          ATELIER ENQUIRIES &amp; PRIVATE SITTINGS
+          JAIPUR ATELIER &amp; DIRECT ENQUIRIES
           <span class="kicker-line"></span>
         </div>
         <h1 class="contact-main-title">A Conversation with the <em>Artists</em></h1>
         <p class="contact-sub-text">
-          We welcome dialogue with private collectors, museum curators, and connoisseurs of traditional Indian miniature painting. Connect directly with Master Artist Om Prakash Kumawat and Artist Priyanka Kumawat for acquisitions, commissions, and private atelier visits in Jaipur.
+          We welcome collectors, curators, and lovers of traditional Indian miniature art. Reach out directly to Master Artist Om Prakash Kumawat and Artist Priyanka Kumawat for available paintings, custom commissions, or a studio visit in Jaipur.
         </p>
       </div>
 
-      <!-- Primary Feature: WhatsApp Direct Concierge Card -->
+      <!-- Primary Feature: WhatsApp Direct Consultation Card -->
       <div class="whatsapp-primary-card">
         <!-- Traditional Miniature Frame Corner Brackets -->
         <div class="card-hasheeya-corner top-left" aria-hidden="true"></div>
@@ -1103,50 +1139,63 @@
             <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/>
           </svg>
         </div>
-        <div class="whatsapp-primary-badge">Instant Curatorial Direct Access</div>
+        <div class="whatsapp-primary-badge">Direct with the Artists</div>
         <h2 class="whatsapp-primary-title">Direct WhatsApp Consultation</h2>
         <p class="whatsapp-primary-desc">
-          Connect immediately with the artists for real-time artwork previews, high-resolution close-ups of single-squirrel-hair brushwork, provenance documentation, and bespoke inquiries. No registration or login required.
+          Message the artists directly on WhatsApp for available artwork previews, high-resolution close-ups of fine brushwork, and custom commission details. No registration or login required.
         </p>
 
-        <!-- Primary WhatsApp CTA Button -->
+        <!-- Primary WhatsApp CTA Button (updated dynamically when a topic chip is selected) -->
         <div>
           <a href="https://wa.me/918239933613?text=Hello%2C%20I%20am%20interested%20in%20your%20miniature%20artworks.%20Please%20share%20more%20details." 
              target="_blank" 
              rel="noopener noreferrer" 
+             id="primary-whatsapp-cta"
              class="btn-contact-whatsapp">
             <svg class="icon-whatsapp-svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
               <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/>
             </svg>
-            <span>Contact Us on WhatsApp</span>
+            <span id="primary-whatsapp-label">Contact Us on WhatsApp</span>
           </a>
         </div>
 
-        <!-- Quick Inquiry Options (Pre-filled collector topics) -->
-        <div class="whatsapp-quick-topics">
-          <span class="topics-lead-label">Or Select a Specific Inquiry Topic:</span>
+        <!-- Quick Inquiry Topics (Select a topic to pre-fill the WhatsApp & Email message) -->
+        <div class="whatsapp-quick-topics" role="group" aria-label="Select inquiry topic">
+          <span class="topics-lead-label">Choose a Topic to Pre-Fill Your Message:</span>
           <div class="topics-pills-row">
-            <a href="https://wa.me/918239933613?text=Hello%2C%20I%20am%20interested%20in%20acquiring%20an%20original%20miniature%20painting.%20Please%20share%20the%20available%20catalogue%20and%20pricing." 
-               target="_blank" rel="noopener noreferrer" class="topic-pill-btn">
-              <span>✦</span> Original Artwork Acquisition
-            </a>
-            <a href="https://wa.me/918239933613?text=Hello%2C%20I%20would%20like%20to%20discuss%20a%20custom%20bespoke%20miniature%20artwork%20commission%20with%20Om%20Prakash%20%26%20Priyanka%20Kumawat." 
-               target="_blank" rel="noopener noreferrer" class="topic-pill-btn">
-              <span>✦</span> Bespoke Commission
-            </a>
-            <a href="https://wa.me/918239933613?text=Hello%2C%20I%20would%20like%20to%20schedule%20a%20private%20studio%20visit%20at%20your%20Jaipur%20atelier." 
-               target="_blank" rel="noopener noreferrer" class="topic-pill-btn">
-              <span>✦</span> Schedule Jaipur Studio Visit
-            </a>
+            <button type="button"
+                    class="topic-pill-btn"
+                    aria-pressed="false"
+                    data-topic="Original Artwork Acquisition"
+                    data-wa-message="Hello OP &amp; Priyanka Kumawat, I am interested in acquiring an original miniature painting. Please share the available works and pricing.">
+              <span class="topic-mark" aria-hidden="true">✦</span> Original Artwork Acquisition
+            </button>
+            <button type="button"
+                    class="topic-pill-btn"
+                    aria-pressed="false"
+                    data-topic="Bespoke Commission"
+                    data-wa-message="Hello OP &amp; Priyanka Kumawat, I would like to discuss a custom miniature painting commission with your atelier.">
+              <span class="topic-mark" aria-hidden="true">✦</span> Bespoke Commission
+            </button>
+            <button type="button"
+                    class="topic-pill-btn"
+                    aria-pressed="false"
+                    data-topic="Schedule Jaipur Studio Visit"
+                    data-wa-message="Hello OP &amp; Priyanka Kumawat, I would like to schedule a private studio visit at your Jaipur atelier.">
+              <span class="topic-mark" aria-hidden="true">✦</span> Schedule Jaipur Studio Visit
+            </button>
+          </div>
+          <div class="topic-preview-note" id="topic-preview-note" aria-live="polite">
+            <strong>Ready to send:</strong> &ldquo;Hello, I am interested in your miniature artworks. Please share more details.&rdquo;
           </div>
         </div>
 
         <div class="whatsapp-meta-note">
-          <span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Atelier Calling: Mon–Sat: 10:30 AM – 7:30 PM IST | Sunday by Appointment</span>
+          <span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Calling Hours: Mon–Sat, 10:30 AM – 7:30 PM IST | Sunday by Appointment</span>
           <span>&bull;</span>
           <span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> WhatsApp Chat: 7 Days a Week</span>
           <span>&bull;</span>
-          <span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Worldwide Direct Dialogue</span>
+          <span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Worldwide Collector Support</span>
         </div>
       </div>
 
@@ -1167,7 +1216,7 @@
               <span>Mon–Sat: 10:30 AM – 7:30 PM IST | Sun by Appt.</span>
             </div>
             <h4>Studio Telephone</h4>
-            <p>Direct atelier lines to Om Prakash &amp; Priyanka Kumawat for collectors and acquisitions.</p>
+            <p>Speak directly with Priyanka or Om Prakash Kumawat regarding artworks and studio visits.</p>
             <div class="phone-numbers-group">
               <div style="display: flex; align-items: center; gap: 0.35rem;">
                 <a href="tel:+918239933613" class="phone-link-row" style="flex: 1;" title="Call Artist Priyanka Kumawat (Primary / WhatsApp)">
@@ -1202,7 +1251,7 @@
           </div>
           <div class="channel-info">
             <h4>Official Instagram</h4>
-            <p>Behind-the-brush videos, stone grinding, 24K gold burnishing and artwork updates.</p>
+            <p>Behind-the-brush videos, stone grinding, 22K gold burnishing, and new studio works.</p>
             <div style="margin-top: 0.6rem; display: flex; flex-direction: column; gap: 0.35rem;">
               <a href="https://www.instagram.com/op_kumawat_art" target="_blank" rel="noopener noreferrer" class="channel-link-highlight instagram-link-highlight">
                 <svg class="icon-instagram-svg" viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
@@ -1226,9 +1275,9 @@
           </div>
           <div class="channel-info">
             <h4>Email Atelier</h4>
-            <p>For formal museum inquiries, gallery exhibitions, press, and curatorial correspondence.</p>
+            <p>For exhibition invitations, gallery collaborations, press features, and formal enquiries.</p>
             <div style="display: flex; align-items: center; gap: 0.35rem; margin-top: 0.4rem;">
-              <a href="mailto:kumawato347@gmail.com" class="channel-link-highlight" style="margin-top: 0;">
+              <a href="mailto:kumawato347@gmail.com" id="atelier-email-link" class="channel-link-highlight" style="margin-top: 0;">
                 <span>kumawato347@gmail.com</span> &rarr;
               </a>
               <button type="button" class="copy-action-btn" onclick="copyContactDetail(event, 'kumawato347@gmail.com')" title="Copy Email Address" aria-label="Copy atelier email address">
@@ -1260,10 +1309,10 @@
             <div style="font-family: var(--font-display); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #8c6d2d; margin-bottom: 0.35rem;">HERITAGE ATELIER &bull; JAIPUR, RAJASTHAN</div>
             <h3 style="font-family: var(--font-serif); font-size: clamp(1.45rem, 2.5vw, 1.95rem); color: #2b1f14; font-weight: 500; margin-bottom: 0.45rem;">Visit Our Studio in Jaipur</h3>
             <p style="font-family: var(--font-sans); font-size: 1.02rem; color: #3a2b1d; line-height: 1.65; font-weight: 600; margin-bottom: 0.45rem;">
-              Plot No. 17, Gomati Vihar, Sirsi Road, Sinwar, Bindayaka, Jaipur, Rajasthan – 302012, India.
+              Plot No. 17, Gomati Vihar, Sirsi Road, Bindayaka, Jaipur, Rajasthan – 302012, India.
             </p>
             <p style="font-size: 0.83rem; color: #6a5742; line-height: 1.5; margin-bottom: 0.45rem;">
-              <span style="color: #8c6d2d;">✦</span> Located in the historic cultural heartland of Jaipur miniature painting heritage.
+              <span style="color: #8c6d2d;">✦</span> In the heritage city of Jaipur, Rajasthan.
             </p>
             <div class="studio-timing-badge">
               <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
@@ -1272,11 +1321,11 @@
 
             <div class="studio-appointment-notice">
               <span class="appointment-icon">✦</span>
-              <span><strong>Private Sittings Policy:</strong> To ensure dedicated hospitality and an undisturbed meditative conversation with the artists, all Jaipur atelier visits are strictly by prior appointment.</span>
+              <span><strong>Visits by Appointment:</strong> To give every guest our full time and preserve the quiet focus of the studio, please schedule your Jaipur visit in advance.</span>
             </div>
             
             <div style="margin-top: 1.1rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
-              <a href="https://www.google.com/maps/search/?api=1&query=Plot+No.+17%2C+Gomati+Vihar%2C+Sirsi+Road%2C+Sinwar%2C+Bindayaka%2C+Jaipur%2C+Rajasthan+302012%2C+India" 
+              <a href="https://www.google.com/maps/search/?api=1&query=Plot+No.+17%2C+Gomati+Vihar%2C+Sirsi+Road%2C+Bindayaka%2C+Jaipur%2C+Rajasthan+302012%2C+India" 
                  target="_blank" 
                  rel="noopener noreferrer" 
                  class="btn-get-directions">
@@ -1285,7 +1334,7 @@
                 </svg>
                 <span>Get Directions</span>
               </a>
-              <a href="https://wa.me/918239933613?text=Hello%2C%20I%20would%20like%20to%20schedule%20a%20private%20studio%20visit%20at%20your%20Jaipur%20atelier." 
+              <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat%2C%20I%20would%20like%20to%20schedule%20a%20private%20studio%20visit%20at%20your%20Jaipur%20atelier." 
                  target="_blank" 
                  rel="noopener noreferrer" 
                  class="btn-studio-whatsapp">
@@ -1301,55 +1350,55 @@
         <!-- Visual Studio Map Card -->
         <div class="studio-map-visual-card">
           <iframe class="studio-map-frame" 
-                  src="https://maps.google.com/maps?q=Plot+No.+17,+Gomati+Vihar,+Sirsi+Road,+Sinwar,+Bindayaka,+Jaipur,+Rajasthan+302012&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+                  src="https://maps.google.com/maps?q=Plot+No.+17,+Gomati+Vihar,+Sirsi+Road,+Bindayaka,+Jaipur,+Rajasthan+302012&t=&z=14&ie=UTF8&iwloc=&output=embed" 
                   allowfullscreen="" 
                   loading="lazy" 
                   referrerpolicy="no-referrer-when-downgrade" 
                   title="OP &amp; Priyanka Kumawat Miniature Art Studio Location in Jaipur"></iframe>
           <div class="studio-map-caption">
             <span><strong>Studio Atelier:</strong> Sirsi Rd, Jaipur 302012</span>
-            <a href="https://www.google.com/maps/search/?api=1&query=Plot+No.+17%2C+Gomati+Vihar%2C+Sirsi+Road%2C+Sinwar%2C+Bindayaka%2C+Jaipur%2C+Rajasthan+302012%2C+India" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.google.com/maps/search/?api=1&query=Plot+No.+17%2C+Gomati+Vihar%2C+Sirsi+Road%2C+Bindayaka%2C+Jaipur%2C+Rajasthan+302012%2C+India" target="_blank" rel="noopener noreferrer">
               <span>Google Maps</span> ↗
             </a>
           </div>
         </div>
       </div>
 
-      <!-- Curatorial Inquiries FAQ (Collapsible Editorial Accordion) -->
+      <!-- Frequently Asked Questions (Collapsible Accordion) -->
       <div class="collector-faq-section">
         <div class="collector-faq-header">
-          <span class="faq-kicker">CURATORIAL ASSISTANCE</span>
-          <h3 class="faq-main-title">Frequently Considered Inquiries</h3>
+          <span class="faq-kicker">VISITOR &amp; COLLECTOR GUIDE</span>
+          <h3 class="faq-main-title">Frequently Asked Questions</h3>
         </div>
         
         <div class="faq-accordion-wrap">
           <details class="faq-item">
             <summary class="faq-question">
-              <span>How do bespoke court durbar or portrait commissions work?</span>
+              <span>How do custom durbar or portrait commissions work?</span>
               <span class="faq-toggle-icon" aria-hidden="true">+</span>
             </summary>
             <div class="faq-answer">
-              <p>Commissioned artworks are created directly with Master Artist Om Prakash Kumawat and Artist Priyanka Kumawat. We begin with a personal dialogue via WhatsApp or telephone to discuss traditional themes (Mughal durbar, Rajasthani royal court, or personalized heirloom compositions), dimensions, and Wasli preparation. You receive progress glimpses of initial brush drawings and 24K gold burnishing.</p>
+              <p>Every commission is painted directly by Master Artist Om Prakash Kumawat and Artist Priyanka Kumawat. We start with a personal conversation on WhatsApp or phone to discuss your subject (such as a Mughal durbar, Rajasthani court scene, or family heirloom portrait), size, and Wasli paper preparation. As work progresses, we share updates from the initial drawing to the final 22K gold burnishing.</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary class="faq-question">
-              <span>Can original artworks be previewed via private video consultation?</span>
+              <span>Can I preview an artwork on video call?</span>
               <span class="faq-toggle-icon" aria-hidden="true">+</span>
             </summary>
             <div class="faq-answer">
-              <p>Yes. For patrons residing outside Jaipur or internationally, we arrange private high-definition video walkthroughs via WhatsApp, capturing single-squirrel-hair detailing, natural mineral pigments under daylight, and gold leaf reflectance from every angle.</p>
+              <p>Yes. If you are outside Jaipur or abroad, we are happy to arrange a private video call on WhatsApp to show you the brushwork, natural stone pigments in daylight, and the finish of the 22K gold detailing up close.</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary class="faq-question">
-              <span>How far in advance should a Jaipur atelier visit be scheduled?</span>
+              <span>Should I book my Jaipur studio visit in advance?</span>
               <span class="faq-toggle-icon" aria-hidden="true">+</span>
             </summary>
             <div class="faq-answer">
-              <p>Because creating miniature paintings demands prolonged periods of unbroken meditative focus, we request that atelier visits be arranged at least 24 to 48 hours in advance via WhatsApp or phone call. This guarantees our undivided hospitality and direct access to current works in progress.</p>
+              <p>Yes — please message us on WhatsApp or call at least 24 to 48 hours before visiting. Miniature painting takes long hours of quiet focus, so scheduling ahead lets us welcome you properly and share our current works in progress.</p>
             </div>
           </details>
         </div>
@@ -1358,7 +1407,7 @@
       <!-- Curatorial Closing Note -->
       <div class="curator-visit-note">
         <p>
-          &ldquo;Complete dedication of eye and mind: each miniature painting is a solitary meditation. We invite collectors, curators, and connoisseurs to connect with our atelier directly.&rdquo;
+          &ldquo;Complete dedication of eye and mind — every miniature painting is crafted with quiet patience. We welcome you to connect with our Jaipur atelier directly.&rdquo;
         </p>
       </div>
 
@@ -1388,6 +1437,7 @@
     <div class="section-container">
       <div class="footer-grid">
         <div class="footer-brand-col">
+          <img src="images/op-logo-emblem.png" alt="OP &amp; PRIYANKA KUMAWAT Miniature Art Logo" class="footer-brand-logo">
           <a href="index.html" class="site-brand" style="margin-bottom: 0.5rem;">
             <div class="brand-title-wrap">
               <span class="brand-name" style="font-size: 1.3rem;">OP <span class="amp">&amp;</span> PRIYANKA KUMAWAT</span>
@@ -1516,7 +1566,10 @@
   <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop" aria-hidden="true">
     <div class="mobile-drawer">
       <div class="mobile-drawer-header">
-        <span style="font-family: var(--font-display); font-size: 0.95rem; font-weight: 600;">OP &amp; PRIYANKA KUMAWAT</span>
+        <a href="index.html" class="mobile-drawer-brand">
+          <img src="images/op-logo-emblem.png" alt="OP &amp; PRIYANKA KUMAWAT Logo" class="mobile-drawer-logo">
+          <span style="font-family: var(--font-display); font-size: 0.95rem; font-weight: 600;">OP &amp; PRIYANKA KUMAWAT</span>
+        </a>
         <button type="button" class="mobile-drawer-close" id="mobile-drawer-close">&times;</button>
       </div>
       <div class="mobile-drawer-body">
@@ -1576,6 +1629,66 @@
         document.body.removeChild(ta);
       }
     }
+
+    /* Interactive Inquiry Topic Chips: Pre-fill WhatsApp CTA & Email Atelier link */
+    (function () {
+      const waBase = 'https://wa.me/918239933613';
+      const defaultTopic = '';
+      const defaultMessage = 'Hello, I am interested in your miniature artworks. Please share more details.';
+      const primaryBtn = document.getElementById('primary-whatsapp-cta');
+      const primaryLabel = document.getElementById('primary-whatsapp-label');
+      const previewNote = document.getElementById('topic-preview-note');
+      const emailLink = document.getElementById('atelier-email-link');
+      const chips = Array.from(document.querySelectorAll('.topic-pill-btn[data-wa-message]'));
+
+      if (!primaryBtn || !chips.length) return;
+
+      const applySelection = (chip) => {
+        const isAlreadyActive = chip && chip.classList.contains('is-selected');
+        chips.forEach((btn) => {
+          btn.classList.remove('is-selected');
+          btn.setAttribute('aria-pressed', 'false');
+          const mark = btn.querySelector('.topic-mark');
+          if (mark) mark.textContent = '✦';
+        });
+
+        let activeTopic = defaultTopic;
+        let activeMessage = defaultMessage;
+
+        if (chip && !isAlreadyActive) {
+          chip.classList.add('is-selected');
+          chip.setAttribute('aria-pressed', 'true');
+          const mark = chip.querySelector('.topic-mark');
+          if (mark) mark.textContent = '✓';
+          activeTopic = chip.getAttribute('data-topic') || '';
+          activeMessage = chip.getAttribute('data-wa-message') || defaultMessage;
+        }
+
+        primaryBtn.href = `${waBase}?text=${encodeURIComponent(activeMessage)}`;
+        if (primaryLabel) {
+          primaryLabel.textContent = activeTopic
+            ? `WhatsApp: ${activeTopic}`
+            : 'Contact Us on WhatsApp';
+        }
+        if (previewNote) {
+          previewNote.innerHTML = '';
+          const strong = document.createElement('strong');
+          strong.textContent = activeTopic ? `Attached (${activeTopic}): ` : 'Ready to send: ';
+          previewNote.appendChild(strong);
+          previewNote.appendChild(document.createTextNode(`\u201C${activeMessage}\u201D`));
+        }
+        if (emailLink) {
+          const subject = activeTopic
+            ? `${activeTopic} — OP & Priyanka Kumawat`
+            : 'Enquiry — OP & Priyanka Kumawat Miniature Art';
+          emailLink.href = `mailto:kumawato347@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(activeMessage)}`;
+        }
+      };
+
+      chips.forEach((btn) => {
+        btn.addEventListener('click', () => applySelection(btn));
+      });
+    })();
   </script>
 </body>
 </html>

@@ -313,24 +313,52 @@ ul, ol {
 
 .brand-emblem-wrap {
   position: relative;
-  width: clamp(2.35rem, 2.6vw, 2.85rem);
-  height: clamp(2.35rem, 2.6vw, 2.85rem);
+  width: clamp(46px, 3.8vw, 56px);
+  height: clamp(46px, 3.8vw, 56px);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
 }
 
-.brand-emblem-svg {
+.brand-emblem-svg,
+.brand-emblem-img {
   width: 100%;
   height: 100%;
+  object-fit: contain;
   display: block;
-  filter: drop-shadow(0 2px 4px rgba(197, 160, 89, 0.25));
+  filter: drop-shadow(0 2px 5px rgba(78, 52, 22, 0.22));
   transition: transform 0.3s ease;
 }
 
-.site-brand:hover .brand-emblem-svg {
-  transform: scale(1.04);
+.site-brand:hover .brand-emblem-svg,
+.site-brand:hover .brand-emblem-img {
+  transform: scale(1.05);
+}
+
+/* Official Logo in Footer (80–100px height) */
+.footer-brand-logo {
+  height: 88px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  margin-bottom: 0.75rem;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.4));
+  transition: transform 0.3s ease;
+}
+
+.footer-brand-col .site-brand:hover .footer-brand-logo {
+  transform: scale(1.03);
+}
+
+/* Editorial Crest Seal for Contact / About Sections */
+.editorial-crest-logo {
+  height: 76px;
+  width: auto;
+  display: block;
+  margin: 0 auto 1.15rem;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 12px rgba(78, 52, 22, 0.16));
 }
 
 .brand-title-wrap {
@@ -2287,12 +2315,29 @@ ul, ol {
 }
 
 .mobile-drawer-header {
-  padding: 1.25rem 1.4rem;
+  padding: 1rem 1.25rem;
   border-bottom: 1px solid var(--line);
   background: var(--bg-paper);
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.mobile-drawer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.mobile-drawer-logo {
+  height: 40px;
+  width: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 4px rgba(78, 52, 22, 0.2));
 }
 
 .mobile-drawer-close {
@@ -2964,8 +3009,12 @@ ul, ol {
   }
 
   .brand-emblem-wrap {
-    width: 1.9rem;
-    height: 1.9rem;
+    width: 40px;
+    height: 40px;
+  }
+
+  .footer-brand-logo {
+    height: 80px;
   }
 
   .brand-name {
