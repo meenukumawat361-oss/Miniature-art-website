@@ -32,7 +32,7 @@
     "url": "https://omandpriyankaart.com/contact.html",
     "description": "Authentic Indian Miniature Painting Atelier led by Senior Artist Om Prakash Kumawat and Artist Priyanka Kumawat in Jaipur, Rajasthan.",
     "telephone": ["+918239933613", "+918209399076"],
-    "email": "kumawato347@gmail.com",
+    "email": "priyankakumawat8091@gmail.com",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Plot No. 17, Gomati Vihar, Sirsi Road, Bindayaka",
@@ -155,6 +155,13 @@
       border: 1px solid rgba(197, 160, 89, 0.3);
       border-radius: calc(var(--radius-md) - 4px);
       pointer-events: none;
+      z-index: 1;
+    }
+
+    .whatsapp-primary-card > :not(.card-hasheeya-corner),
+    .studio-location-card > :not(.card-hasheeya-corner) {
+      position: relative;
+      z-index: 3;
     }
 
     .whatsapp-icon-halo {
@@ -362,8 +369,8 @@
       background-size: contain;
       background-repeat: no-repeat;
       pointer-events: none;
-      opacity: 0.6;
-      z-index: 2;
+      opacity: 0.5;
+      z-index: 1;
     }
     .card-hasheeya-corner.top-left { top: 8px; left: 8px; }
     .card-hasheeya-corner.top-right { top: 8px; right: 8px; transform: scaleX(-1); }
@@ -460,15 +467,6 @@
       color: #2b1f14;
     }
 
-    .location-actions-group {
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      align-items: stretch;
-      flex-shrink: 0;
-      min-width: 200px;
-    }
-
     .btn-studio-whatsapp {
       display: inline-flex;
       align-items: center;
@@ -499,7 +497,7 @@
     /* Secondary Heritage Channels Grid (Phone, Instagram, Email) */
     .heritage-channels-grid {
       display: grid;
-      grid-template-columns: 1.35fr 1fr 1fr;
+      grid-template-columns: 1.18fr 0.96fr 1.18fr;
       gap: 1.35rem;
       align-items: stretch;
     }
@@ -580,8 +578,8 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.4rem;
-      padding: 0.52rem 0.75rem;
+      gap: 0.6rem;
+      padding: 0.55rem 0.8rem;
       background: rgba(191, 163, 106, 0.08);
       border: 1px solid rgba(191, 163, 106, 0.28);
       border-radius: var(--radius-xs);
@@ -590,9 +588,17 @@
       font-size: 0.86rem;
       font-weight: 600;
       text-decoration: none;
-      white-space: nowrap;
+      min-width: 0;
       transition: all 0.25s ease;
       cursor: pointer;
+    }
+
+    .phone-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.1rem;
+      min-width: 0;
     }
 
     .phone-link-row .phone-num {
@@ -600,15 +606,16 @@
       font-weight: 700;
       letter-spacing: 0.02em;
       color: #2b1f14;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
+      line-height: 1.2;
     }
 
     .phone-link-row .phone-tag {
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       color: #8c713b;
       font-weight: 500;
-      white-space: nowrap;
-      padding-left: 0.2rem;
+      line-height: 1.25;
+      white-space: normal;
     }
 
     .phone-link-row .phone-arrow {
@@ -635,14 +642,19 @@
     }
 
     .channel-link-highlight {
-      font-size: 0.9rem;
+      font-size: 0.84rem;
       font-weight: 600;
       color: #8c713b;
       margin-top: 0.4rem;
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-      white-space: nowrap;
+      min-width: 0;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      white-space: normal;
+      line-height: 1.35;
       transition: all 0.2s ease;
     }
 
@@ -767,9 +779,6 @@
         flex-direction: column;
         gap: 1rem;
       }
-      .location-actions-group {
-        width: 100%;
-      }
       .studio-map-visual-card {
         width: 100%;
       }
@@ -797,6 +806,13 @@
       }
       .heritage-channels-grid .telephone-card {
         grid-column: auto;
+      }
+      .whatsapp-meta-note {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      .whatsapp-meta-note .meta-dot {
+        display: none;
       }
     }
 
@@ -875,8 +891,8 @@
     .copy-toast-tooltip {
       position: absolute;
       bottom: calc(100% + 6px);
-      left: 50%;
-      transform: translateX(-50%);
+      right: 0;
+      transform: translateY(2px);
       background: #2b1f14;
       color: #f7f2ea;
       font-size: 0.68rem;
@@ -895,7 +911,7 @@
     .copy-toast-tooltip.show {
       opacity: 1;
       visibility: visible;
-      transform: translateX(-50%) translateY(-2px);
+      transform: translateY(-2px);
     }
 
     /* Studio Visit by Prior Appointment Notice */
@@ -1042,7 +1058,7 @@
           Worldwide Shipping
         </span>
         <span class="top-bar-separator">|</span>
-        <a href="mailto:kumawato347@gmail.com" style="color: var(--gold-light);">✉ kumawato347@gmail.com</a>
+        <a href="mailto:priyankakumawat8091@gmail.com" style="color: var(--gold-light);">✉ priyankakumawat8091@gmail.com</a>
         <span class="top-bar-separator">|</span>
         <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer" style="color: #25D366; font-weight: 600; display: inline-flex; align-items: center; gap: 0.35rem;">
           <svg class="icon-whatsapp-svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/></svg>
@@ -1110,7 +1126,7 @@
 
   <!-- Contact Us Heritage Parchment Section -->
   <main class="contact-page-wrap">
-    <div class="section-container" style="max-width: 980px;">
+    <div class="section-container" style="max-width: 1080px;">
       
       <!-- Section Hero Header: Editorial Gallery Aesthetic -->
       <div class="contact-hero-header">
@@ -1192,9 +1208,9 @@
 
         <div class="whatsapp-meta-note">
           <span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Calling Hours: Mon–Sat, 10:30 AM – 7:30 PM IST | Sunday by Appointment</span>
-          <span>&bull;</span>
+          <span class="meta-dot" aria-hidden="true">&bull;</span>
           <span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> WhatsApp Chat: 7 Days a Week</span>
-          <span>&bull;</span>
+          <span class="meta-dot" aria-hidden="true">&bull;</span>
           <span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Worldwide Collector Support</span>
         </div>
       </div>
@@ -1220,8 +1236,10 @@
             <div class="phone-numbers-group">
               <div style="display: flex; align-items: center; gap: 0.35rem;">
                 <a href="tel:+918239933613" class="phone-link-row" style="flex: 1;" title="Call Artist Priyanka Kumawat (Primary / WhatsApp)">
-                  <span class="phone-num">+91 82399 33613</span>
-                  <span class="phone-tag">Artist Priyanka (Primary)</span>
+                  <span class="phone-meta">
+                    <span class="phone-num">+91 82399 33613</span>
+                    <span class="phone-tag">Artist Priyanka &bull; Primary &amp; WhatsApp</span>
+                  </span>
                   <svg class="phone-arrow" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                 </a>
                 <button type="button" class="copy-action-btn" onclick="copyContactDetail(event, '+918239933613')" title="Copy Phone Number" aria-label="Copy Artist Priyanka phone number">
@@ -1231,8 +1249,10 @@
               </div>
               <div style="display: flex; align-items: center; gap: 0.35rem;">
                 <a href="tel:+918209399076" class="phone-link-row" style="flex: 1;" title="Call Senior Artist Om Prakash Kumawat (Secondary)">
-                  <span class="phone-num">+91 82093 99076</span>
-                  <span class="phone-tag">Master Om Prakash</span>
+                  <span class="phone-meta">
+                    <span class="phone-num">+91 82093 99076</span>
+                    <span class="phone-tag">Master Om Prakash &bull; Secondary</span>
+                  </span>
                   <svg class="phone-arrow" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                 </a>
                 <button type="button" class="copy-action-btn" onclick="copyContactDetail(event, '+918209399076')" title="Copy Phone Number" aria-label="Copy Master Om Prakash phone number">
@@ -1277,10 +1297,10 @@
             <h4>Email Atelier</h4>
             <p>For exhibition invitations, gallery collaborations, press features, and formal enquiries.</p>
             <div style="display: flex; align-items: center; gap: 0.35rem; margin-top: 0.4rem;">
-              <a href="mailto:kumawato347@gmail.com" id="atelier-email-link" class="channel-link-highlight" style="margin-top: 0;">
-                <span>kumawato347@gmail.com</span> &rarr;
+              <a href="mailto:priyankakumawat8091@gmail.com" id="atelier-email-link" class="channel-link-highlight" style="margin-top: 0;">
+                <span>priyankakumawat8091@gmail.com</span> &rarr;
               </a>
-              <button type="button" class="copy-action-btn" onclick="copyContactDetail(event, 'kumawato347@gmail.com')" title="Copy Email Address" aria-label="Copy atelier email address">
+              <button type="button" class="copy-action-btn" onclick="copyContactDetail(event, 'priyankakumawat8091@gmail.com')" title="Copy Email Address" aria-label="Copy atelier email address">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
                 <span class="copy-toast-tooltip">Copied!</span>
               </button>
@@ -1448,8 +1468,8 @@
             An internationally renowned atelier honoring India's classical miniature painting traditions. Hand-painted on antique Wasli paper with pure 22K Hilkari gold and gemstone pigments.
           </p>
           <div style="margin-top: 1.4rem; display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.84rem;">
-            <a href="mailto:kumawato347@gmail.com" style="color: var(--gold-light); display: inline-flex; align-items: center; gap: 0.45rem;">
-              <span>✉</span> kumawato347@gmail.com
+            <a href="mailto:priyankakumawat8091@gmail.com" style="color: var(--gold-light); display: inline-flex; align-items: center; gap: 0.45rem;">
+              <span>✉</span> priyankakumawat8091@gmail.com
             </a>
             <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; align-items: center;">
               <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer" style="color: #25D366; font-weight: 600; display: inline-flex; align-items: center; gap: 0.35rem;">
@@ -1522,7 +1542,7 @@
     <div class="collector-drawer">
       <div class="drawer-header">
         <h3>Collector Bag &bull; Inquiries</h3>
-        <button type="button" class="drawer-close-btn" id="drawer-close-btn">&times;</button>
+        <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close collector bag">&times;</button>
       </div>
       <div class="drawer-body"><div id="drawer-items-list"></div></div>
       <div class="drawer-footer">
@@ -1540,7 +1560,7 @@
 
   <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
     <div class="modal-box search-modal-box">
-      <button type="button" class="modal-close-btn">&times;</button>
+      <button type="button" class="modal-close-btn" aria-label="Close search">&times;</button>
       <h3>Search Atelier Masterpieces &amp; Heritage</h3>
       <div class="search-input-wrap">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
@@ -1552,7 +1572,7 @@
 
   <div class="modal-backdrop" id="user-modal-backdrop" aria-hidden="true">
     <div class="modal-box">
-      <button type="button" class="modal-close-btn">&times;</button>
+      <button type="button" class="modal-close-btn" aria-label="Close modal">&times;</button>
       <h3>Collector Circle Portal</h3>
       <form id="user-form">
         <div class="form-group"><label>Email</label><input type="email" class="form-control" required></div>
@@ -1564,13 +1584,13 @@
 
   <!-- Mobile Drawer -->
   <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop" aria-hidden="true">
-    <div class="mobile-drawer">
+    <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Navigation menu">
       <div class="mobile-drawer-header">
         <a href="index.html" class="mobile-drawer-brand">
           <img src="images/op-logo-emblem.png" alt="OP &amp; PRIYANKA KUMAWAT Logo" class="mobile-drawer-logo">
           <span style="font-family: var(--font-display); font-size: 0.95rem; font-weight: 600;">OP &amp; PRIYANKA KUMAWAT</span>
         </a>
-        <button type="button" class="mobile-drawer-close" id="mobile-drawer-close">&times;</button>
+        <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close navigation">&times;</button>
       </div>
       <div class="mobile-drawer-body">
         <a href="index.html" class="mobile-drawer-link"><span>Home</span><span class="badge-num">01</span></a>
@@ -1580,6 +1600,15 @@
         <a href="workshops.html" class="mobile-drawer-link"><span>Workshops &amp; Classes</span><span class="badge-num">05</span></a>
         <a href="shop.html" class="mobile-drawer-link"><span>Shop / Enquire</span><span class="badge-num">06</span></a>
         <a href="contact.html" class="mobile-drawer-link active"><span>Contact Us</span><span class="badge-num">07</span></a>
+      </div>
+      <div class="mobile-drawer-footer">
+        <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer" class="mobile-drawer-contact-btn"
+          style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+          <svg class="icon-whatsapp-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/>
+          </svg>
+          <span>WhatsApp Atelier (+91 82399 33613)</span>
+        </a>
       </div>
     </div>
   </div>
@@ -1681,7 +1710,7 @@
           const subject = activeTopic
             ? `${activeTopic} — OP & Priyanka Kumawat`
             : 'Enquiry — OP & Priyanka Kumawat Miniature Art';
-          emailLink.href = `mailto:kumawato347@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(activeMessage)}`;
+          emailLink.href = `mailto:priyankakumawat8091@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(activeMessage)}`;
         }
       };
 
