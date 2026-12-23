@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#151c17">
-  <title>Workshops &amp; Classes — Traditional Miniature Art Masterclasses | OP &amp; PRIYANKA</title>
+  <title>Workshops &amp; Classes — Traditional Miniature Art Masterclasses | OP &amp; PRIYANKA KUMAWAT</title>
   <meta name="description"
     content="Learn traditional Indian miniature painting from Senior Artist Om Prakash Kumawat. In-person Jaipur atelier masterclasses and online global courses in Wasli, natural pigments and 22K gold.">
 
@@ -106,9 +106,97 @@
       margin-top: 0.2rem;
     }
 
+    .workshops-main {
+      padding: clamp(2.5rem, 5vw, 4.5rem) 0;
+    }
+
+    .workshop-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .workshop-gallery-item {
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--gold-border);
+      background: var(--bg-card);
+    }
+
+    .workshop-gallery-item img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Tablet (641px – 1024px) */
+    @media (max-width: 1024px) {
+      .workshop-tier-grid {
+        gap: 1.75rem;
+        margin-bottom: 3rem;
+      }
+
+      .tier-header,
+      .tier-body {
+        padding: 1.75rem;
+      }
+
+      .workshop-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+      }
+
+      .workshop-gallery-item:last-child {
+        grid-column: 1 / -1;
+      }
+
+      .workshop-gallery-item:last-child img {
+        height: 280px;
+      }
+    }
+
     @media (max-width: 860px) {
       .workshop-tier-grid {
         grid-template-columns: 1fr;
+      }
+    }
+
+    /* Phone (≤ 640px) */
+    @media (max-width: 640px) {
+      .workshop-tier-grid {
+        gap: 1.4rem;
+        margin-bottom: 2.2rem;
+      }
+
+      .tier-header,
+      .tier-body {
+        padding: 1.4rem 1.25rem;
+      }
+
+      .tier-header h3 {
+        font-size: 1.5rem;
+        line-height: 1.22;
+      }
+
+      .tier-price {
+        font-size: 1.18rem;
+      }
+
+      .workshop-gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-top: 1.5rem;
+      }
+
+      .workshop-gallery-item:last-child {
+        grid-column: auto;
+      }
+
+      .workshop-gallery-item img,
+      .workshop-gallery-item:last-child img {
+        height: 220px;
       }
     }
   </style>
@@ -169,7 +257,7 @@
   <!-- Main Navigation Header -->
   <header class="site-header" id="master-header">
     <div class="site-header-inner">
-      <a href="index.html" class="site-brand" aria-label="OP & PRIYANKA Home">
+      <a href="index.html" class="site-brand" aria-label="OP & PRIYANKA KUMAWAT Home">
         <div class="brand-emblem-wrap">
           <svg class="brand-emblem-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
             aria-hidden="true">
@@ -189,7 +277,7 @@
           </svg>
         </div>
         <div class="brand-title-wrap">
-          <span class="brand-name">OP <span class="amp">&amp;</span> PRIYANKA</span>
+          <span class="brand-name">OP <span class="amp">&amp;</span> PRIYANKA KUMAWAT</span>
           <span class="brand-subline">MINIATURE ART</span>
         </div>
       </a>
@@ -254,7 +342,7 @@
     </div>
   </header>
 
-  <main style="padding: 4.5rem 0;">
+  <main class="workshops-main">
     <div class="section-container">
       <!-- 2 Main Course Tiers -->
       <div class="workshop-tier-grid">
@@ -369,18 +457,15 @@
       </div>
 
       <!-- Workshop Gallery & Atmosphere -->
-      <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem; margin-top: 2rem;">
-        <div style="border-radius: 8px; overflow: hidden; border: 1px solid var(--gold-border);">
-          <img src="images/image2.jpeg" alt="Master Om Prakash painting with single squirrel hair" loading="lazy"
-            style="width: 100%; height: 260px; object-fit: cover;">
+      <div class="workshop-gallery-grid">
+        <div class="workshop-gallery-item">
+          <img src="images/image2.jpeg" alt="Master Om Prakash painting with single squirrel hair" loading="lazy">
         </div>
-        <div style="border-radius: 8px; overflow: hidden; border: 1px solid var(--gold-border);">
-          <img src="images/image5.jpeg" alt="Natural pigments in seashells" loading="lazy"
-            style="width: 100%; height: 260px; object-fit: cover;">
+        <div class="workshop-gallery-item">
+          <img src="images/image5.jpeg" alt="Natural pigments in seashells" loading="lazy">
         </div>
-        <div style="border-radius: 8px; overflow: hidden; border: 1px solid var(--gold-border);">
-          <img src="images/image1.jpeg" alt="Studio space in Jaipur" loading="lazy"
-            style="width: 100%; height: 260px; object-fit: cover;">
+        <div class="workshop-gallery-item">
+          <img src="images/image1.jpeg" alt="Studio space in Jaipur" loading="lazy">
         </div>
       </div>
     </div>
@@ -414,7 +499,7 @@
         <div class="footer-brand-col">
           <a href="index.html" class="site-brand" style="margin-bottom: 0.5rem;">
             <div class="brand-title-wrap">
-              <span class="brand-name" style="font-size: 1.3rem;">OP <span class="amp">&amp;</span> PRIYANKA</span>
+              <span class="brand-name" style="font-size: 1.3rem;">OP <span class="amp">&amp;</span> PRIYANKA KUMAWAT</span>
               <span class="brand-subline">MINIATURE ART ATELIER</span>
             </div>
           </a>
@@ -498,7 +583,7 @@
         </div>
       </div>
       <div class="footer-bottom-row">
-        <div>&copy; 2026 OP &amp; PRIYANKA Miniature Art Atelier. All rights reserved.</div>
+        <div>&copy; 2026 OP &amp; PRIYANKA KUMAWAT Miniature Art Atelier. All rights reserved.</div>
         <div style="display: flex; gap: 1.5rem;">
           <a href="story.html" style="color: inherit;">Heritage Lineage</a>
           <a href="contact.html" style="color: inherit;">Jaipur Atelier</a>
@@ -590,7 +675,7 @@
   <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop" aria-hidden="true">
     <div class="mobile-drawer">
       <div class="mobile-drawer-header">
-        <span style="font-family: var(--font-display); font-size: 0.95rem; font-weight: 600;">OP &amp; PRIYANKA</span>
+        <span style="font-family: var(--font-display); font-size: 0.95rem; font-weight: 600;">OP &amp; PRIYANKA KUMAWAT</span>
         <button type="button" class="mobile-drawer-close" id="mobile-drawer-close">&times;</button>
       </div>
       <div class="mobile-drawer-body">
