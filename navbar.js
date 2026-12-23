@@ -1,5 +1,5 @@
 /**
- * OM & PRIYANKA — ROYAL INDIAN MINIATURE ART ATELIER
+ * OP & PRIYANKA — ROYAL INDIAN MINIATURE ART ATELIER
  * Master Interactive Controller
  * Exact Reference Match:
  * - Top curator bar currency switcher
@@ -504,7 +504,7 @@
     const formConfigs = [
       { id: 'commission-form', modalId: 'commission-modal-backdrop', msg: 'Thank you for your bespoke royal commission inquiry. Senior Artist Om Prakash Kumawat’s atelier will contact you with initial sketches and portfolio details.' },
       { id: 'workshop-form', modalId: 'workshop-modal-backdrop', msg: 'Thank you for enrolling in the Traditional Atelier Masterclass. Our curator will send the full syllabus and schedule to your email.' },
-      { id: 'user-form', modalId: 'user-modal-backdrop', msg: 'Welcome to the OM & PRIYANKA Collector Circle. Your profile has been created.' },
+      { id: 'user-form', modalId: 'user-modal-backdrop', msg: 'Welcome to the OP & PRIYANKA Collector Circle. Your profile has been created.' },
       { id: 'contact-form', modalId: 'contact-modal-backdrop', msg: 'Thank you for reaching out. Our atelier concierge will respond within 24 hours.' }
     ];
 
