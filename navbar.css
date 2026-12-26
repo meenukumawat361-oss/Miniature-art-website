@@ -780,12 +780,13 @@ ul, ol {
 .hero-section {
   position: relative;
   width: 100%;
-  min-height: min(780px, calc(100vh - 8rem));
-  height: clamp(620px, 86vh, 840px);
-  background-color: #141c17;
+  min-height: min(680px, calc(100vh - 7.5rem));
+  height: clamp(560px, 78vh, 780px);
+  background-color: #f3e8d2;
   overflow: hidden;
   display: flex;
   align-items: center;
+  border-bottom: 1px solid rgba(191, 163, 106, 0.35);
 }
 
 .hero-slide {
@@ -794,11 +795,12 @@ ul, ol {
   width: 100%;
   height: 100%;
   background-size: cover;
-  background-position: center right;
+  background-position: right center;
+  background-repeat: no-repeat;
   opacity: 0;
   visibility: hidden;
   z-index: 1;
-  transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.8s;
+  transition: opacity 0.85s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.85s;
   display: flex;
   align-items: center;
 }
@@ -809,17 +811,15 @@ ul, ol {
   z-index: 2;
 }
 
-/* Dark gradient overlay on the left to ensure high contrast for typography */
+/* Soft warm parchment veil only on far left for crisp editorial contrast; right painting stays vivid */
 .hero-backdrop-overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(
     to right,
-    rgba(16, 24, 19, 0.94) 0%,
-    rgba(16, 24, 19, 0.88) 28%,
-    rgba(16, 24, 19, 0.55) 52%,
-    rgba(16, 24, 19, 0.15) 75%,
-    rgba(16, 24, 19, 0) 100%
+    rgba(247, 239, 224, 0.72) 0%,
+    rgba(247, 239, 224, 0.42) 24%,
+    rgba(247, 239, 224, 0.0) 42%
   );
   pointer-events: none;
 }
@@ -830,84 +830,87 @@ ul, ol {
   width: 100%;
   max-width: var(--container);
   margin: 0 auto;
-  padding: 4.5rem var(--page-gutter);
+  padding: 4rem var(--page-gutter);
 }
 
 .hero-content {
-  max-width: 34rem;
-  color: #ffffff;
+  max-width: 30rem;
+  color: #2b1f14;
 }
 
-/* Kicker: MINIATURE ART —— */
+/* Kicker: ROYAL DURBAR HERITAGE —— */
 .hero-kicker {
   display: inline-flex;
   align-items: center;
   gap: 0.8rem;
   font-family: var(--font-sans);
-  font-size: 0.72rem;
-  font-weight: 600;
+  font-size: 0.74rem;
+  font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--gold-light);
-  margin-bottom: 1.5rem;
+  color: #8c6d2d;
+  margin-bottom: 1.25rem;
 }
 
 .hero-kicker .kicker-line {
   width: 2.2rem;
   height: 1px;
-  background: var(--gold-light);
-  opacity: 0.8;
+  background: #8c6d2d;
+  opacity: 0.75;
 }
 
 /* Headline: Timeless Masterpieces */
 .hero-headline {
   font-family: var(--font-serif);
-  font-size: clamp(3.6rem, 6.2vw, 5.8rem);
-  font-weight: 400;
+  font-size: clamp(3.1rem, 5.6vw, 5.2rem);
+  font-weight: 500;
   line-height: 1.04;
   letter-spacing: -0.02em;
-  color: #ffffff;
-  margin-bottom: 1.4rem;
+  color: #2b1f14;
+  margin-bottom: 1.2rem;
+  text-shadow: 0 1px 0 rgba(255, 252, 245, 0.65);
 }
 
 /* Summary paragraph */
 .hero-summary {
   font-family: var(--font-sans);
-  font-size: clamp(0.95rem, 1.25vw, 1.1rem);
+  font-size: clamp(0.95rem, 1.2vw, 1.08rem);
   line-height: 1.7;
-  color: #e4dfd5;
-  font-weight: 300;
-  max-width: 27rem;
-  margin-bottom: 2.4rem;
+  color: #4f3d2b;
+  font-weight: 400;
+  max-width: 26rem;
+  margin-bottom: 2.2rem;
 }
 
 /* Explore Collection Button */
 .hero-cta-row {
-  margin-bottom: 3.2rem;
+  margin-bottom: 2.8rem;
 }
 
 .btn-hero-explore {
   display: inline-flex;
   align-items: center;
   gap: 0.65rem;
-  background: var(--gold-light);
-  color: #17211b;
+  background: #2b1f14;
+  color: #f7f2ea;
   font-family: var(--font-sans);
   font-size: 0.88rem;
   font-weight: 600;
   letter-spacing: 0.04em;
-  padding: 0.88rem 1.85rem;
+  padding: 0.9rem 1.9rem;
   border-radius: var(--radius-sm);
+  border: 1px solid #c5a059;
   text-decoration: none;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 6px 20px rgba(43, 31, 20, 0.22);
   transition: var(--transition);
 }
 
 .btn-hero-explore:hover {
-  background: #e8d09e;
+  background: #8c6d2d;
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(223, 195, 138, 0.35);
-  color: #0d1410;
+  box-shadow: 0 10px 26px rgba(140, 109, 45, 0.32);
+  color: #ffffff;
+  border-color: #dfc38a;
 }
 
 .btn-hero-explore svg {
@@ -920,14 +923,14 @@ ul, ol {
   transform: translateX(3px);
 }
 
-/* Slider Controls: 01 02 03 < > */
+/* Slider Controls: 01 02 < > */
 .hero-slider-nav {
   display: flex;
   align-items: center;
   gap: 2.2rem;
-  color: #a8a59e;
+  color: #7d674d;
   font-family: var(--font-sans);
-  font-size: 0.82rem;
+  font-size: 0.84rem;
 }
 
 .slider-numbers {
@@ -946,12 +949,12 @@ ul, ol {
 }
 
 .slide-num:hover {
-  color: #ffffff;
+  color: #2b1f14;
 }
 
 .slide-num.active {
-  color: #ffffff;
-  font-weight: 600;
+  color: #2b1f14;
+  font-weight: 700;
 }
 
 .slide-num.active::after {
@@ -961,7 +964,7 @@ ul, ol {
   left: 0;
   right: 0;
   height: 2px;
-  background: var(--gold-light);
+  background: #8c6d2d;
   border-radius: 1px;
 }
 
@@ -972,19 +975,24 @@ ul, ol {
 }
 
 .slide-arrow {
-  width: 1.85rem;
-  height: 1.85rem;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 50%;
+  border: 1px solid rgba(140, 109, 45, 0.35);
+  background: rgba(255, 252, 245, 0.55);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #a8a59e;
+  color: #4f3d2b;
   cursor: pointer;
-  transition: color 0.2s ease, transform 0.2s ease;
+  transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
 
 .slide-arrow:hover {
-  color: #ffffff;
-  transform: scale(1.15);
+  background: #2b1f14;
+  border-color: #c5a059;
+  color: #f7f2ea;
+  transform: scale(1.08);
 }
 
 .slide-arrow svg {
@@ -997,14 +1005,20 @@ ul, ol {
    -------------------------------------------------------------------------- */
 .hero-vertical-tag {
   position: absolute;
-  right: clamp(1.2rem, 3.5vw, 3.5rem);
+  right: clamp(0.9rem, 2.2vw, 2.4rem);
   top: 50%;
   transform: translateY(-50%);
   z-index: 3;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1.2rem;
+  gap: 1rem;
+  padding: 1rem 0.45rem;
+  border-radius: 999px;
+  background: rgba(21, 28, 23, 0.58);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(223, 195, 138, 0.35);
   pointer-events: none;
 }
 
@@ -2241,6 +2255,24 @@ ul, ol {
   
   .hero-vertical-tag {
     display: none;
+  }
+
+  .hero-section {
+    height: auto;
+    min-height: 520px;
+  }
+
+  .hero-slide {
+    background-position: 72% center;
+  }
+
+  .hero-backdrop-overlay {
+    background: linear-gradient(
+      to right,
+      rgba(247, 239, 224, 0.94) 0%,
+      rgba(247, 239, 224, 0.86) 58%,
+      rgba(247, 239, 224, 0.52) 100%
+    );
   }
   
   .heritage-grid,

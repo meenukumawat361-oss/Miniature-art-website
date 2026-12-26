@@ -75,28 +75,21 @@
     }
   };
 
-  // --- Hero Slides Data (Featuring User Uploaded Images) ---
+  // --- Hero Slides Data (2 Custom 16:9 Panoramic Heritage Posters) ---
   const HERO_SLIDES = [
     {
       index: 1,
-      kicker: 'MINIATURE ART',
+      kicker: 'ROYAL DURBAR HERITAGE',
       headline: 'Timeless<br>Masterpieces',
-      summary: 'Explore the world of miniature art — a celebration of culture, detail and stories that live forever.',
-      image: 'images/image7.jpeg'
+      summary: 'Explore the world of traditional Indian miniature art — a celebration of royal heritage, single-hair detail, and stories that live forever.',
+      image: 'images/hero-durbar-banner.jpg'
     },
     {
       index: 2,
-      kicker: 'ROYAL DURBAR HERITAGE',
-      headline: 'The Grand<br>Royal Courts',
-      summary: 'Centuries of regal legacy brought alive in single-hair squirrel brushwork and 22K pure gold illumination.',
-      image: 'images/image4.jpeg'
-    },
-    {
-      index: 3,
-      kicker: 'SACRED DEVOTION & POETRY',
-      headline: 'Lyrical Songs<br>of the Hills',
-      summary: 'Pahari poetics, monsoon romance, and sacred epics hand-painted with patience on antique Wasli paper.',
-      image: 'images/image6.jpeg'
+      kicker: 'SACRED DEVOTION & EPIC',
+      headline: 'Eternal Devotion<br>in Pigment',
+      summary: 'Lord Ram, Lakshman, and Shabari hand-painted with natural mineral pigments and fine traditional brushwork on handmade Wasli.',
+      image: 'images/hero-ram-shabari-banner.jpg'
     }
   ];
   let currentHeroSlide = 1;
