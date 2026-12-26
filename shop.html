@@ -14,6 +14,8 @@
   <!-- Open Graph & Social Preview Tags -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OP &amp; PRIYANKA KUMAWAT Miniature Art">
+  <meta property="og:title" content="Shop &amp; Enquire — Original Indian Miniature Artworks | OP &amp; PRIYANKA KUMAWAT">
+  <meta property="og:description" content="Acquire original Indian miniature paintings on antique Wasli with 22K pure gold, or commission a bespoke family heirloom from Master Om Prakash Kumawat.">
   <meta property="og:image" content="images/op-og-share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -199,7 +201,7 @@
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <path d="M16 10a4 4 0 0 1-8 0"></path>
           </svg>
-          <span class="bag-counter-badge">2</span>
+          <span class="bag-counter-badge">0</span>
         </button>
         <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open mobile menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -221,7 +223,7 @@
         <span>&bull;</span>
         <span>Shop / Enquire</span>
       </nav>
-      <h1 class="page-hero-title">Atelier Shop &amp; Bespoke Commissions</h1>
+      <h1 class="page-hero-title">Original Works &amp; Custom Commissions</h1>
       <p class="page-hero-subtitle">
         Acquire museum-grade original miniature paintings hand-crafted on antique Wasli with 22K Hilkari gold leaf, or
         commission a one-of-a-kind bespoke heirloom for your residence or gallery.
@@ -405,8 +407,7 @@
             one in classical miniature style, Master Om Prakash Kumawat will paint a personalized masterpiece.
           </p>
 
-          <form id="commission-form"
-            onsubmit="event.preventDefault(); alert('Thank you for your custom commission request. Senior Artist Om Prakash Kumawat’s atelier will contact you.'); this.reset();">
+          <form id="commission-form">
             <div class="form-group">
               <label>Your Full Name</label>
               <input type="text" class="form-control" required placeholder="Collector Name">
@@ -549,8 +550,7 @@
           <h4>Collector Circle</h4>
           <p>Receive private catalog previews of new heirloom miniature artworks and upcoming Jaipur atelier
             masterclasses.</p>
-          <form class="newsletter-form"
-            onsubmit="event.preventDefault(); alert('Thank you for subscribing.'); this.reset();">
+          <form class="newsletter-form">
             <input type="email" class="newsletter-input" placeholder="Your email" required>
             <button type="submit" class="newsletter-btn">Join</button>
           </form>
@@ -572,7 +572,7 @@
     <div class="collector-drawer">
       <div class="drawer-header">
         <h3>Collector Bag &bull; Inquiries</h3>
-        <button type="button" class="drawer-close-btn" id="drawer-close-btn">&times;</button>
+        <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close collector bag">&times;</button>
       </div>
       <div class="drawer-body">
         <div id="drawer-items-list"></div>
@@ -598,7 +598,7 @@
 
   <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
     <div class="modal-box search-modal-box">
-      <button type="button" class="modal-close-btn">&times;</button>
+      <button type="button" class="modal-close-btn" aria-label="Close modal">&times;</button>
       <h3>Search Atelier Masterpieces &amp; Heritage</h3>
       <div class="search-input-wrap">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -613,12 +613,13 @@
 
   <div class="modal-backdrop" id="user-modal-backdrop" aria-hidden="true">
     <div class="modal-box">
-      <button type="button" class="modal-close-btn">&times;</button>
-      <h3>Collector Circle Portal</h3>
+      <button type="button" class="modal-close-btn" aria-label="Close Collector Circle modal">&times;</button>
+      <h3>Join the Collector Circle</h3>
+      <p class="modal-sub">No password or registration required — receive private previews of new miniature paintings and workshops via WhatsApp.</p>
       <form id="user-form">
-        <div class="form-group"><label>Email</label><input type="email" class="form-control" required></div>
-        <div class="form-group"><label>Password</label><input type="password" class="form-control" required></div>
-        <button type="submit" class="btn-modal-submit">Access Collector Circle</button>
+        <div class="form-group"><label>Your Name</label><input type="text" class="form-control" required placeholder="Full Name"></div>
+        <div class="form-group"><label>Email Address</label><input type="email" class="form-control" required placeholder="name@domain.com"></div>
+        <button type="submit" class="btn-modal-submit">Connect on WhatsApp</button>
       </form>
     </div>
   </div>
@@ -632,7 +633,7 @@
           <span style="font-family: var(--font-display); font-size: 0.95rem; font-weight: 600;">OP &amp; PRIYANKA
             KUMAWAT</span>
         </a>
-        <button type="button" class="mobile-drawer-close" id="mobile-drawer-close">&times;</button>
+        <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
       </div>
       <div class="mobile-drawer-body">
         <a href="index.html" class="mobile-drawer-link"><span>Home</span><span class="badge-num">01</span></a>

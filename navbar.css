@@ -780,8 +780,8 @@ ul, ol {
 .hero-section {
   position: relative;
   width: 100%;
-  min-height: min(680px, calc(100vh - 7.5rem));
-  height: clamp(560px, 78vh, 780px);
+  min-height: min(640px, calc(100vh - 7.5rem));
+  height: clamp(500px, 52vw, 760px);
   background-color: #f3e8d2;
   overflow: hidden;
   display: flex;
@@ -2230,6 +2230,15 @@ ul, ol {
   .primary-nav {
     display: none !important;
   }
+
+  .hero-section {
+    height: clamp(460px, 56vw, 600px);
+    min-height: 460px;
+  }
+
+  .hero-content {
+    max-width: 24rem;
+  }
   
   .mobile-menu-toggle {
     display: flex !important;
@@ -2257,22 +2266,35 @@ ul, ol {
     display: none;
   }
 
+  /* Tablet (641px – 860px): keep side-by-side panoramic balance */
   .hero-section {
-    height: auto;
-    min-height: 520px;
+    height: clamp(430px, 56vw, 520px);
+    min-height: 420px;
+  }
+
+  .hero-container {
+    padding: 2.5rem var(--page-gutter);
+  }
+
+  .hero-content {
+    max-width: 20rem;
   }
 
   .hero-slide {
-    background-position: 72% center;
+    background-position: 86% center;
   }
 
   .hero-backdrop-overlay {
     background: linear-gradient(
       to right,
-      rgba(247, 239, 224, 0.94) 0%,
-      rgba(247, 239, 224, 0.86) 58%,
-      rgba(247, 239, 224, 0.52) 100%
+      rgba(247, 239, 224, 0.92) 0%,
+      rgba(247, 239, 224, 0.78) 38%,
+      rgba(247, 239, 224, 0.08) 65%
     );
+  }
+
+  .hero-cta-row {
+    margin-bottom: 1.8rem;
   }
   
   .heritage-grid,
@@ -3008,8 +3030,66 @@ ul, ol {
     display: none;
   }
 
+  /* Phone Hero: show vibrant miniature painting cleanly on top, parchment typography below */
+  .hero-section {
+    height: 600px;
+    min-height: 580px;
+    align-items: flex-end;
+  }
+
+  .hero-slide {
+    background-size: auto 56%;
+    background-position: right top;
+    align-items: flex-end;
+  }
+
+  .hero-backdrop-overlay {
+    background: linear-gradient(
+      to bottom,
+      rgba(247, 239, 224, 0.0) 0%,
+      rgba(247, 239, 224, 0.0) 34%,
+      rgba(247, 239, 224, 0.88) 49%,
+      rgba(247, 239, 224, 0.98) 60%,
+      rgba(247, 239, 224, 1) 100%
+    );
+  }
+
+  .hero-container {
+    padding: 1.4rem 1.2rem 2rem;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-kicker {
+    margin-bottom: 0.7rem;
+    font-size: 0.68rem;
+  }
+
   .hero-headline {
-    font-size: clamp(2.15rem, 9vw, 3rem);
+    font-size: clamp(2.15rem, 9.2vw, 2.9rem);
+    margin-bottom: 0.75rem;
+  }
+
+  .hero-summary {
+    font-size: 0.9rem;
+    line-height: 1.55;
+    margin-bottom: 1.35rem;
+    max-width: 100%;
+  }
+
+  .hero-cta-row {
+    margin-bottom: 1.3rem;
+  }
+
+  .btn-hero-explore {
+    padding: 0.78rem 1.5rem;
+    font-size: 0.84rem;
+  }
+
+  .hero-slider-nav {
+    gap: 1.4rem;
   }
 
   .master-footer {

@@ -4,7 +4,7 @@
  * Exact Reference Match:
  * - Top curator bar currency switcher
  * - Dynamic "Art Forms" dropdown with live school previews & quotes
- * - Hero carousel slider (01, 02, 03, <, >)
+ * - Hero carousel slider (01, 02, <, >)
  * - "Explore by Art Form" interactive card navigation
  * - Gallery filtering & full-screen lightbox inspection
  * - Collector Bag (Inquiry Cart) with currency conversion (INR, USD, EUR, GBP)
@@ -23,25 +23,26 @@
   };
   let currentCurrency = 'INR';
 
-  // --- Collector Bag Items (Inquiry List) ---
-  const collectorBag = [
-    {
-      id: 'art-01',
-      title: 'Princess with Pink Lotus',
-      school: 'Kishangarh & Mewar School',
-      details: 'Hand-painted on antique Wasli with 22K pure Hilkari gold & emerald green pigments',
-      priceINR: 195000,
-      image: 'images/dropdown_art.jpg'
-    },
-    {
-      id: 'art-02',
-      title: 'The Court of Maharaja Ranjit Singh',
-      school: 'Sikh Durbar Heritage',
-      details: 'Monumental royal darbar with 22K Hilkari gold & natural mineral colors',
-      priceINR: 320000,
-      image: 'images/image7.jpeg'
+  const WA_BASE = 'https://wa.me/918239933613';
+  const BAG_STORAGE_KEY = 'op_priyanka_collector_bag';
+
+  // --- Collector Bag Items (Inquiry List, persisted in localStorage) ---
+  function loadBag() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(BAG_STORAGE_KEY) || '[]');
+      return Array.isArray(saved) ? saved : [];
+    } catch {
+      return [];
     }
-  ];
+  }
+  function saveBag() {
+    try {
+      localStorage.setItem(BAG_STORAGE_KEY, JSON.stringify(collectorBag));
+    } catch {
+      /* ignore storage quota errors */
+    }
+  }
+  const collectorBag = loadBag();
 
   // --- Art Forms Dropdown Preview Content Map ---
   const SCHOOL_PREVIEWS = {
@@ -331,6 +332,7 @@
             priceINR: price,
             image: img
           });
+          saveBag();
         }
         renderCollectorBag();
         bagBackdrop?.classList.add('is-open');
@@ -342,10 +344,21 @@
     const listContainer = document.getElementById('drawer-items-list');
     const bagBadges = document.querySelectorAll('.bag-counter-badge');
     const totalEl = document.getElementById('drawer-subtotal-price');
+    const drawerWaBtn = document.querySelector('.btn-drawer-whatsapp');
 
     bagBadges.forEach((badge) => {
       badge.textContent = collectorBag.length;
     });
+
+    if (drawerWaBtn) {
+      if (collectorBag.length === 0) {
+        drawerWaBtn.href = `${WA_BASE}?text=${encodeURIComponent('Hello OP & Priyanka Kumawat, I would like to enquire about available original miniature paintings.')}`;
+      } else {
+        const lines = collectorBag.map((it, idx) => `${idx + 1}. ${it.title} (${formatPrice(it.priceINR)})`).join('\n');
+        const msg = `Hello OP & Priyanka Kumawat, I am interested in enquiring about:\n${lines}\n\nPlease share availability and details.`;
+        drawerWaBtn.href = `${WA_BASE}?text=${encodeURIComponent(msg)}`;
+      }
+    }
 
     if (!listContainer) return;
 
@@ -354,8 +367,8 @@
         <div style="text-align: center; padding: 3rem 1rem; color: var(--ink-soft);">
           <div style="font-size: 2.2rem; color: var(--gold); margin-bottom: 0.5rem;">◈</div>
           <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--ink-rich);">Your Collector Bag is Empty</h4>
-          <p style="font-size: 0.78rem; margin: 0.5rem 0 1.2rem;">Explore the six classical schools or request a bespoke commission.</p>
-          <a href="#art-forms" class="btn-hero-explore" style="display: inline-flex;" onclick="document.getElementById('collector-drawer-backdrop').classList.remove('is-open')">Browse Art Forms</a>
+          <p style="font-size: 0.78rem; margin: 0.5rem 0 1.2rem;">Explore our miniature paintings or request a custom commission.</p>
+          <a href="collections.html" class="btn-hero-explore" style="display: inline-flex;" onclick="document.getElementById('collector-drawer-backdrop').classList.remove('is-open')">Browse Collections</a>
         </div>
       `;
       if (totalEl) totalEl.textContent = formatPrice(0);
@@ -389,6 +402,7 @@
       btn.addEventListener('click', (e) => {
         const idx = parseInt(e.currentTarget.getAttribute('data-remove-index'), 10);
         collectorBag.splice(idx, 1);
+        saveBag();
         renderCollectorBag();
       });
     });
@@ -486,6 +500,45 @@
     }
   }
 
+  // --- Build human-readable WhatsApp summary from any form ---
+  function buildFormSummary(formEl, heading) {
+    const lines = [heading];
+    formEl.querySelectorAll('input, select, textarea').forEach((field) => {
+      if (field.type === 'password' || field.type === 'submit' || field.type === 'button') return;
+      const val = (field.value || '').trim();
+      if (!val) return;
+      const group = field.closest('.form-group');
+      const labelEl = group?.querySelector('label');
+      const label = (labelEl?.textContent || field.getAttribute('placeholder') || field.type || 'Field').trim();
+      lines.push(`${label}: ${val}`);
+    });
+    return lines.join('\n');
+  }
+
+  function showInlineNote(formEl, text) {
+    let note = formEl.querySelector('.form-wa-note');
+    if (!note) {
+      note = document.createElement('p');
+      note.className = 'form-wa-note';
+      note.style.cssText = 'margin-top:0.75rem;font-size:0.8rem;color:#2b6e44;background:rgba(37,211,102,0.1);border:1px solid rgba(37,211,102,0.35);padding:0.5rem 0.75rem;border-radius:6px;line-height:1.45;';
+      formEl.appendChild(note);
+    }
+    note.textContent = text;
+    setTimeout(() => note?.remove(), 6000);
+  }
+
+  // Global newsletter handler -> sends directly to WhatsApp (zero fake alert)
+  window.handleNewsletterSubmit = function (event, formEl) {
+    if (event) event.preventDefault();
+    const input = formEl?.querySelector('input[type="email"]');
+    const email = (input?.value || '').trim();
+    if (!email) return;
+    const msg = `Hello OP & Priyanka Kumawat, I would like to join your Collector Circle for updates on new miniature artworks and workshops.\nEmail: ${email}`;
+    window.open(`${WA_BASE}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    formEl.reset();
+    showInlineNote(formEl, 'Opening WhatsApp to confirm your Collector Circle subscription...');
+  };
+
   // --- Modal Helpers & Setup ---
   function initModals() {
     setupModalGeneric('commission-modal-backdrop', '[data-action="open-commission-modal"]');
@@ -493,22 +546,31 @@
     setupModalGeneric('user-modal-backdrop', '[data-action="open-user-modal"]');
     setupModalGeneric('contact-modal-backdrop', '[data-action="open-contact-modal"]');
 
-    // Forms submission feedback
+    // Route all modal/page forms directly to WhatsApp with real user inputs (zero fake alerts)
     const formConfigs = [
-      { id: 'commission-form', modalId: 'commission-modal-backdrop', msg: 'Thank you for your bespoke royal commission inquiry. Senior Artist Om Prakash Kumawat’s atelier will contact you with initial sketches and portfolio details.' },
-      { id: 'workshop-form', modalId: 'workshop-modal-backdrop', msg: 'Thank you for enrolling in the Traditional Atelier Masterclass. Our curator will send the full syllabus and schedule to your email.' },
-      { id: 'user-form', modalId: 'user-modal-backdrop', msg: 'Welcome to the OP & PRIYANKA KUMAWAT Collector Circle. Your profile has been created.' },
-      { id: 'contact-form', modalId: 'contact-modal-backdrop', msg: 'Thank you for reaching out. Our atelier concierge will respond within 24 hours.' }
+      { id: 'commission-form', modalId: 'commission-modal-backdrop', heading: 'Hello OP & Priyanka Kumawat, I would like to request a custom miniature commission:' },
+      { id: 'workshop-form', modalId: 'workshop-modal-backdrop', heading: 'Hello OP & Priyanka Kumawat, I would like to reserve a workshop seat:' },
+      { id: 'user-form', modalId: 'user-modal-backdrop', heading: 'Hello OP & Priyanka Kumawat, I would like to join the Collector Circle:' },
+      { id: 'contact-form', modalId: 'contact-modal-backdrop', heading: 'Hello OP & Priyanka Kumawat, I have an enquiry from your website:' }
     ];
 
     formConfigs.forEach((cfg) => {
       const formEl = document.getElementById(cfg.id);
       formEl?.addEventListener('submit', (e) => {
         e.preventDefault();
-        alert(cfg.msg);
+        const msg = buildFormSummary(formEl, cfg.heading);
+        window.open(`${WA_BASE}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
         formEl.reset();
-        document.getElementById(cfg.modalId)?.classList.remove('is-open');
+        showInlineNote(formEl, 'Opening WhatsApp with your details...');
+        if (cfg.modalId) {
+          setTimeout(() => document.getElementById(cfg.modalId)?.classList.remove('is-open'), 800);
+        }
       });
+    });
+
+    // Bind footer newsletter forms cleanly
+    document.querySelectorAll('.newsletter-form').forEach((formEl) => {
+      formEl.addEventListener('submit', (e) => window.handleNewsletterSubmit(e, formEl));
     });
   }
 

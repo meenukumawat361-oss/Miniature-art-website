@@ -14,6 +14,8 @@
   <!-- Open Graph & Social Preview Tags -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OP &amp; PRIYANKA KUMAWAT Miniature Art">
+  <meta property="og:title" content="Our Story &amp; Lineage — Senior Artist Om Prakash &amp; Artist Priyanka | OP &amp; PRIYANKA KUMAWAT MINIATURE ART">
+  <meta property="og:description" content="Discover the authentic story of OP &amp; PRIYANKA KUMAWAT MINIATURE ART. An artistic legacy across generations: Senior Artist Om Prakash Kumawat (26+ years experience, mastering the diverse artistic traditions of Indian miniature painting) and Artist Priyanka Kumawat (Jaipur-based artist, daughter and artistic successor).">
   <meta property="og:image" content="images/op-og-share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -662,6 +664,19 @@
       object-position: center 20%;
       display: block;
       border-radius: 2px;
+    }
+
+    .artist-portrait-frame img.artist-portrait-full {
+      height: 480px;
+      object-fit: contain;
+      object-position: center center;
+      background: #f7f3eb;
+    }
+
+    @media (max-width: 1024px) {
+      .artist-portrait-frame img.artist-portrait-full {
+        height: 440px;
+      }
     }
 
     /* Editorial Archival Placeholder for Priyanka Kumawat */
@@ -1581,6 +1596,11 @@
       .archival-placeholder-frame {
         height: 360px;
       }
+
+      .artist-portrait-frame img.artist-portrait-full {
+        height: auto;
+        max-height: 440px;
+      }
     }
 
     /* ==========================================================================
@@ -2033,7 +2053,7 @@
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <path d="M16 10a4 4 0 0 1-8 0"></path>
           </svg>
-          <span class="bag-counter-badge">2</span>
+          <span class="bag-counter-badge">0</span>
         </button>
         <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open mobile menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2321,10 +2341,10 @@
             <div class="artist-profile-visual">
                 <div class="artist-portrait-frame">
                   <img src="images/omprakash-artist-portrait.jpg"
+                    class="artist-portrait-full"
                     alt="Senior Artist Om Prakash Kumawat standing beside his framed miniature painting at an exhibition"
                     loading="lazy" data-full-image="images/omprakash-artist-portrait.jpg"
-                    data-image-alt="Senior Artist Om Prakash Kumawat beside his framed miniature painting"
-                    style="height: 480px; object-fit: contain; object-position: center center; background: #f7f3eb;">
+                    data-image-alt="Senior Artist Om Prakash Kumawat beside his framed miniature painting">
                   <div class="hero-zoom-badge" data-full-image="images/omprakash-artist-portrait.jpg"
                     data-image-alt="Senior Artist Om Prakash Kumawat">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -3510,8 +3530,7 @@
           <h4>Collector Circle</h4>
           <p>Receive private catalog previews of new heirloom miniature artworks and upcoming Jaipur atelier
             masterclasses.</p>
-          <form class="newsletter-form"
-            onsubmit="event.preventDefault(); alert('Thank you for subscribing to OP & PRIYANKA KUMAWAT Collector Circle.'); this.reset();">
+          <form class="newsletter-form">
             <input type="email" class="newsletter-input" placeholder="Your email" required>
             <button type="submit" class="newsletter-btn">Join</button>
           </form>
@@ -3536,7 +3555,7 @@
     <div class="collector-drawer">
       <div class="drawer-header">
         <h3>Collector Bag &bull; Inquiries</h3>
-        <button type="button" class="drawer-close-btn" id="drawer-close-btn">&times;</button>
+        <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close collector bag">&times;</button>
       </div>
       <div class="drawer-body">
         <div id="drawer-items-list"></div>
@@ -3558,7 +3577,7 @@
   <!-- Search Modal -->
   <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
     <div class="modal-box search-modal-box">
-      <button type="button" class="modal-close-btn">&times;</button>
+      <button type="button" class="modal-close-btn" aria-label="Close modal">&times;</button>
       <h3>Search Atelier Masterpieces &amp; Heritage</h3>
       <p class="modal-sub">Search by classical school, artist, technique or historical durbar chronicle.</p>
       <div class="search-input-wrap">
@@ -3576,7 +3595,7 @@
   <!-- Bespoke Commission Modal -->
   <div class="modal-backdrop" id="commission-modal-backdrop" aria-hidden="true">
     <div class="modal-box">
-      <button type="button" class="modal-close-btn">&times;</button>
+      <button type="button" class="modal-close-btn" aria-label="Close modal">&times;</button>
       <h3>Bespoke Royal Heritage Commission</h3>
       <p class="modal-sub">Commission an authentic heirloom miniature painting from OP &amp; PRIYANKA KUMAWAT MINIATURE ART.</p>
       <form id="commission-form">
@@ -3615,13 +3634,13 @@
   <!-- User Account Modal -->
   <div class="modal-backdrop" id="user-modal-backdrop" aria-hidden="true">
     <div class="modal-box">
-      <button type="button" class="modal-close-btn">&times;</button>
-      <h3>Collector Circle Portal</h3>
-      <p class="modal-sub">Sign in or register to track commissions and private atelier folios.</p>
+      <button type="button" class="modal-close-btn" aria-label="Close Collector Circle modal">&times;</button>
+      <h3>Join the Collector Circle</h3>
+      <p class="modal-sub">No password or registration required — receive private previews of new miniature paintings and workshops via WhatsApp.</p>
       <form id="user-form">
-        <div class="form-group"><label>Email</label><input type="email" class="form-control" required></div>
-        <div class="form-group"><label>Password</label><input type="password" class="form-control" required></div>
-        <button type="submit" class="btn-modal-submit">Access Collector Circle</button>
+        <div class="form-group"><label>Your Name</label><input type="text" class="form-control" required placeholder="Full Name"></div>
+        <div class="form-group"><label>Email Address</label><input type="email" class="form-control" required placeholder="name@domain.com"></div>
+        <button type="submit" class="btn-modal-submit">Connect on WhatsApp</button>
       </form>
     </div>
   </div>
@@ -3642,7 +3661,7 @@
           <img src="images/op-logo-emblem.png" alt="OP &amp; PRIYANKA KUMAWAT Logo" class="mobile-drawer-logo">
           <span style="font-family: var(--font-display); font-size: 0.95rem; font-weight: 600;">OP &amp; PRIYANKA KUMAWAT</span>
         </a>
-        <button type="button" class="mobile-drawer-close" id="mobile-drawer-close">&times;</button>
+        <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
       </div>
       <div class="mobile-drawer-body">
         <a href="index.html" class="mobile-drawer-link"><span>Home</span><span class="badge-num">01</span></a>
