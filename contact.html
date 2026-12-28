@@ -926,15 +926,6 @@
         padding: 1.25rem 1rem;
         margin-top: 2.2rem;
       }
-
-      .faq-question {
-        padding: 1rem 1rem;
-        font-size: 1rem;
-      }
-
-      .faq-answer {
-        padding: 0.75rem 1rem 1.1rem;
-      }
     }
 
     /* 1-Click Copy Buttons & Toast Tooltips */
@@ -1020,118 +1011,6 @@
     .studio-appointment-notice strong {
       color: #2b1f14;
       font-weight: 700;
-    }
-
-    /* Curatorial Inquiries FAQ Section */
-    .collector-faq-section {
-      margin-top: 3.5rem;
-      padding-top: 2.8rem;
-      border-top: 1px solid rgba(197, 160, 89, 0.35);
-    }
-
-    .collector-faq-header {
-      text-align: center;
-      margin-bottom: 2rem;
-    }
-
-    .faq-kicker {
-      font-family: var(--font-display);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: #8c6d2d;
-      display: block;
-      margin-bottom: 0.4rem;
-    }
-
-    .faq-main-title {
-      font-family: var(--font-serif);
-      font-size: clamp(1.6rem, 2.8vw, 2.2rem);
-      font-weight: 400;
-      color: #2b1f14;
-      letter-spacing: -0.01em;
-    }
-
-    .faq-accordion-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
-      max-width: 100%;
-      margin: 0 auto;
-    }
-
-    .faq-item {
-      background: rgba(255, 253, 248, 0.94);
-      border: 1px solid rgba(191, 163, 106, 0.32);
-      border-radius: var(--radius-sm);
-      overflow: hidden;
-      transition: all 0.25s ease;
-      box-shadow: 0 4px 14px rgba(78, 64, 45, 0.03);
-    }
-
-    .faq-item[open] {
-      border-color: #bfa36a;
-      box-shadow: 0 8px 24px rgba(191, 163, 106, 0.12);
-      background: #ffffff;
-    }
-
-    .faq-question {
-      padding: 1.15rem 1.4rem;
-      font-family: var(--font-serif);
-      font-size: 1.12rem;
-      font-weight: 600;
-      color: #2b1f14;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      list-style: none;
-      user-select: none;
-      transition: color 0.2s ease;
-    }
-
-    .faq-question::-webkit-details-marker {
-      display: none;
-    }
-
-    .faq-question:hover {
-      color: #8c6d2d;
-    }
-
-    .faq-toggle-icon {
-      font-family: var(--font-sans);
-      font-size: 1.3rem;
-      font-weight: 300;
-      color: #8c713b;
-      transition: transform 0.3s ease;
-      flex-shrink: 0;
-      width: 22px;
-      height: 22px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .faq-item[open] .faq-toggle-icon {
-      transform: rotate(45deg);
-      color: #2b1f14;
-    }
-
-    .faq-answer {
-      padding: 0 1.4rem 1.25rem;
-      border-top: 1px dashed rgba(191, 163, 106, 0.25);
-      margin-top: -0.2rem;
-      padding-top: 0.85rem;
-    }
-
-    .faq-answer p {
-      font-family: var(--font-sans);
-      font-size: 0.92rem;
-      color: #5c4a38;
-      line-height: 1.7;
-      margin: 0;
     }
   </style>
 </head>
@@ -1567,53 +1446,6 @@
               <span>Google Maps</span> ↗
             </a>
           </div>
-        </div>
-      </div>
-
-      <!-- Frequently Asked Questions (Collapsible Accordion) -->
-      <div class="collector-faq-section">
-        <div class="collector-faq-header">
-          <span class="faq-kicker">VISITOR &amp; COLLECTOR GUIDE</span>
-          <h3 class="faq-main-title">Frequently Asked Questions</h3>
-        </div>
-
-        <div class="faq-accordion-wrap">
-          <details class="faq-item">
-            <summary class="faq-question">
-              <span>How do custom durbar or portrait commissions work?</span>
-              <span class="faq-toggle-icon" aria-hidden="true">+</span>
-            </summary>
-            <div class="faq-answer">
-              <p>Every commission is painted directly by Master Artist Om Prakash Kumawat and Artist Priyanka Kumawat.
-                We start with a personal conversation on WhatsApp or phone to discuss your subject (such as a Mughal
-                durbar, Rajasthani court scene, or family heirloom portrait), size, and Wasli paper preparation. As work
-                progresses, we share updates from the initial drawing to the final 22K gold burnishing.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              <span>Can I preview an artwork on video call?</span>
-              <span class="faq-toggle-icon" aria-hidden="true">+</span>
-            </summary>
-            <div class="faq-answer">
-              <p>Yes. If you are outside Jaipur or abroad, we are happy to arrange a private video call on WhatsApp to
-                show you the brushwork, natural stone pigments in daylight, and the finish of the 22K gold detailing up
-                close.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              <span>Should I book my Jaipur studio visit in advance?</span>
-              <span class="faq-toggle-icon" aria-hidden="true">+</span>
-            </summary>
-            <div class="faq-answer">
-              <p>Yes — please message us on WhatsApp or call at least 24 to 48 hours before visiting. Miniature painting
-                takes long hours of quiet focus, so scheduling ahead lets us welcome you properly and share our current
-                works in progress.</p>
-            </div>
-          </details>
         </div>
       </div>
 
