@@ -1402,12 +1402,39 @@ ul, ol {
   margin-bottom: 0.35rem;
 }
 
+#art-forms .card-img-box {
+  padding: 0;
+  background: #f6f1e6;
+}
+
+#art-forms .card-img-box img {
+  object-fit: cover;
+  filter: none;
+}
+
+#gallery .gallery-thumb-wrap {
+  aspect-ratio: 920 / 966;
+  padding: 0;
+  background: #f6f1e6;
+}
+
+#gallery .gallery-thumb-wrap img {
+  object-fit: cover;
+  filter: none;
+}
+
 .artwork-title {
   font-family: var(--font-serif);
   font-size: 1.35rem;
   color: var(--ink-rich);
   margin-bottom: 0.35rem;
   font-weight: 500;
+  line-height: 1.28;
+  min-height: 2.56em;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .artwork-spec {
@@ -1421,9 +1448,18 @@ ul, ol {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.55rem;
   padding-top: 0.9rem;
   border-top: 1px solid rgba(0, 0, 0, 0.06);
   margin-top: auto;
+}
+
+.artwork-btn-group {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  flex-wrap: wrap;
 }
 
 .artwork-price-val {
@@ -1431,6 +1467,22 @@ ul, ol {
   font-size: 0.95rem;
   font-weight: 700;
   color: var(--rust-dark);
+  white-space: nowrap;
+}
+
+.artwork-price-request {
+  font-size: 0.88rem;
+  color: #8c6d2d;
+  font-weight: 600;
+}
+
+.bespoke-cta-band {
+  background: linear-gradient(180deg, rgba(244, 236, 224, 0.96) 0%, rgba(235, 222, 200, 0.96) 100%);
+  color: #2b1f14;
+  padding: clamp(3.5rem, 6vw, 5.2rem) 0;
+  border-top: 1px solid rgba(191, 163, 106, 0.45);
+  border-bottom: 1px solid rgba(191, 163, 106, 0.45);
+  position: relative;
 }
 
 .btn-acquire {
@@ -1484,10 +1536,12 @@ ul, ol {
 
 .heritage-frame {
   position: relative;
-  aspect-ratio: 1 / 1.05;
-  max-width: 32rem;
-  border: 1px solid rgba(197, 160, 89, 0.45);
-  padding: 0.8rem;
+  aspect-ratio: 900 / 1336;
+  max-width: 26.5rem;
+  width: 100%;
+  margin: 0 auto;
+  border: 1px solid rgba(197, 160, 89, 0.52);
+  padding: 0.55rem;
   background: rgba(255, 255, 255, 0.03);
   display: flex;
   align-items: center;
@@ -1497,8 +1551,8 @@ ul, ol {
 .heritage-frame img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  object-position: center 20%;
+  object-fit: cover;
+  object-position: center top;
 }
 
 .heritage-badge {

@@ -44,34 +44,34 @@
   }
   const collectorBag = loadBag();
 
-  // --- Art Forms Dropdown Preview Content Map ---
+  // --- Art Forms Dropdown Preview Content Map (100% Authentic Real Artworks) ---
   const SCHOOL_PREVIEWS = {
     rajasthani: {
-      img: 'images/dropdown_art.jpg',
+      img: 'images/home-art-swayamvar.jpg',
       quote: '"Each style tells a different story, all rooted in India’s rich artistic heritage."'
     },
     mughal: {
-      img: 'images/school_mughal.jpg',
+      img: 'images/home-school-mughal.jpg',
       quote: '"Imperial durbar realism, single-hair squirrel brushwork, and 22K gold illumination."'
     },
     pahari: {
-      img: 'images/school_pahari.jpg',
-      quote: '"Radha-Krishna devotion, Kangra poetics, and gentle Himalayan monsoons."'
+      img: 'images/home-school-deccani.jpg',
+      quote: '"Radha-Krishna devotion, Kangra poetics, and lush groves of Vrindavan."'
     },
     deccani: {
-      img: 'images/school_deccani.jpg',
-      quote: '"Opulent lapis lazuli skies, Persian synthesis, and Golconda royal splendor."'
+      img: 'images/home-sale-radha-krishna-grove.jpg',
+      quote: '"Hand-painted floral borders, delicate natural pigments, and timeless romance."'
     },
     sikh: {
       img: 'images/image7.jpeg',
       quote: '"The grand durbar of Maharaja Ranjit Singh, martial dignity and golden canopies."'
     },
     malwa: {
-      img: 'images/image6.jpeg',
-      quote: '"Archaic rhythmic vigor, deep mineral ochres, and sacred epic narratives."'
+      img: 'images/home-sale-matsya-avatar.jpg',
+      quote: '"Sacred epic narratives hand-painted with natural mineral colours on handmade paper."'
     },
     all: {
-      img: 'images/dropdown_art.jpg',
+      img: 'images/home-sale-radha-krishna-grove.jpg',
       quote: '"Each style tells a different story, all rooted in India’s rich artistic heritage."'
     }
   };
@@ -448,11 +448,13 @@
       }
 
       const searchableArt = [
-        { title: 'Princess with Pink Lotus (Kishangarh)', type: 'Original Painting', desc: 'Hand-painted Wasli with pure 22K Hilkari gold & emerald green pigments', link: '#gallery' },
-        { title: 'The Court of Maharaja Ranjit Singh', type: 'Durbar Heritage', desc: 'Monumental Sikh durbar featuring gold canopies and historic courtiers', link: '#gallery' },
-        { title: 'Mughal Durbar Realism', type: 'Imperial Court Art', desc: 'Shah Jahan era assembly with single squirrel-hair realism', link: '#gallery' },
-        { title: 'Radha Krishna in Monsoons (Kangra)', type: 'Pahari Poetics', desc: 'Lyrical devotional scene in lush Himalayan landscape', link: '#gallery' },
-        { title: 'Prince on Royal Steed (Deccani)', type: 'Golconda Splendor', desc: 'Persian synthesis and luminous lapis lazuli starlight', link: '#gallery' },
+        { title: 'Radha-Krishna in the Flowering Grove', type: 'Available for Sale', desc: 'Original hand-painted miniature framed with floral border — Price on Request', link: '#gallery' },
+        { title: 'Radha-Krishna Beneath the Trees', type: 'Available for Sale', desc: 'Indigo floral & rose-speckled border miniature — Price & size on Request', link: '#gallery' },
+        { title: 'Vishnu Rising from the Matsya Avatar', type: 'Available for Sale • ₹60,000', desc: '15.5 × 11.5 in, Handmade Paper & Natural Pigments by Om Prakash Kumawat', link: '#gallery' },
+        { title: 'Radha-Krishna Holi Miniature', type: 'Artist Priyanka Kumawat', desc: 'Hand-painted devotional miniature celebrating the festive colours of Holi on Wasli', link: '#gallery' },
+        { title: 'Sita Swayamvar — Lord Rama', type: 'Signed Original', desc: 'Lord Rama lifting Shiva’s bow before King Janak and royal assembly', link: '#gallery' },
+        { title: 'Ram, Lakshman & Shabari', type: 'Sacred Ramayana', desc: 'Devotional lotus lake miniature signed by Master Om Prakash Kumawat', link: '#gallery' },
+        { title: 'The Court of Maharaja Ranjit Singh', type: 'Royal Durbar Heritage', desc: 'Monumental Sikh durbar featuring white marble pavilions and historic courtiers', link: 'collections.html?filter=durbar' },
         { title: 'Bespoke Royal Heritage Commission', type: 'Custom Atelier Work', desc: 'Custom family or heritage portraiture on antique Wasli', link: '#', action: 'open-commission-modal' },
         { title: 'Jaipur Atelier Masterclass 2026', type: 'Workshops & Mentorship', desc: 'Traditional Guru-Shishya training in Jaipur with Master Om Prakash Kumawat', link: '#', action: 'open-workshop-modal' }
       ];
