@@ -319,7 +319,7 @@
         const id = btn.getAttribute('data-art-id');
         const title = btn.getAttribute('data-art-title');
         const school = btn.getAttribute('data-art-school');
-        const price = parseFloat(btn.getAttribute('data-art-price')) || 180000;
+        const price = parseFloat(btn.getAttribute('data-art-price')) || 0;
         const img = btn.getAttribute('data-art-img');
 
         // Check if exists
@@ -354,8 +354,8 @@
       if (collectorBag.length === 0) {
         drawerWaBtn.href = `${WA_BASE}?text=${encodeURIComponent('Hello OP & Priyanka Kumawat, I would like to enquire about available original miniature paintings.')}`;
       } else {
-        const lines = collectorBag.map((it, idx) => `${idx + 1}. ${it.title} (${formatPrice(it.priceINR)})`).join('\n');
-        const msg = `Hello OP & Priyanka Kumawat, I am interested in enquiring about:\n${lines}\n\nPlease share availability and details.`;
+        const lines = collectorBag.map((it, idx) => `${idx + 1}. ${it.title}${it.priceINR > 0 ? ` (${formatPrice(it.priceINR)})` : ' (Price on Request)'}`).join('\n');
+        const msg = `Hello OP & Priyanka Kumawat, I am interested in enquiring about:\n${lines}\n\nPlease share availability, price and details.`;
         drawerWaBtn.href = `${WA_BASE}?text=${encodeURIComponent(msg)}`;
       }
     }
@@ -371,7 +371,7 @@
           <a href="collections.html" class="btn-hero-explore" style="display: inline-flex;" onclick="document.getElementById('collector-drawer-backdrop').classList.remove('is-open')">Browse Collections</a>
         </div>
       `;
-      if (totalEl) totalEl.textContent = formatPrice(0);
+      if (totalEl) totalEl.textContent = 'Shared on WhatsApp';
       return;
     }
 
@@ -379,7 +379,8 @@
     let html = '';
 
     collectorBag.forEach((item, index) => {
-      subtotal += item.priceINR;
+      subtotal += item.priceINR > 0 ? item.priceINR : 0;
+      const priceLabel = item.priceINR > 0 ? formatPrice(item.priceINR) : 'Price on Request';
       html += `
         <div class="inquiry-art-card">
           <div class="inquiry-art-thumb">
@@ -388,7 +389,7 @@
           <div class="inquiry-art-meta">
             <h4>${item.title}</h4>
             <p>${item.school}</p>
-            <div class="inquiry-price">${formatPrice(item.priceINR)}</div>
+            <div class="inquiry-price">${priceLabel}</div>
           </div>
           <button type="button" aria-label="Remove item" data-remove-index="${index}" style="position: absolute; top: 8px; right: 8px; font-size: 1.2rem; color: var(--ink-muted); cursor: pointer;">&times;</button>
         </div>
@@ -396,7 +397,7 @@
     });
 
     listContainer.innerHTML = html;
-    if (totalEl) totalEl.textContent = formatPrice(subtotal);
+    if (totalEl) totalEl.textContent = subtotal > 0 ? formatPrice(subtotal) : 'Shared on WhatsApp';
 
     listContainer.querySelectorAll('[data-remove-index]').forEach((btn) => {
       btn.addEventListener('click', (e) => {
@@ -450,7 +451,7 @@
       const searchableArt = [
         { title: 'Radha-Krishna in the Flowering Grove', type: 'Available for Sale', desc: 'Original hand-painted miniature framed with floral border — Price on Request', link: '#gallery' },
         { title: 'Radha-Krishna Beneath the Trees', type: 'Available for Sale', desc: 'Indigo floral & rose-speckled border miniature — Price & size on Request', link: '#gallery' },
-        { title: 'Vishnu Rising from the Matsya Avatar', type: 'Available for Sale • ₹60,000', desc: '15.5 × 11.5 in, Handmade Paper & Natural Pigments by Om Prakash Kumawat', link: '#gallery' },
+        { title: 'Vishnu Rising from the Matsya Avatar', type: 'Available for Sale', desc: '15.5 × 11.5 in, Handmade Paper & Natural Pigments by Om Prakash Kumawat — Price on Request', link: '#gallery' },
         { title: 'Radha-Krishna Holi Miniature', type: 'Artist Priyanka Kumawat', desc: 'Hand-painted devotional miniature celebrating the festive colours of Holi on Wasli', link: '#gallery' },
         { title: 'Sita Swayamvar — Lord Rama', type: 'Signed Original', desc: 'Lord Rama lifting Shiva’s bow before King Janak and royal assembly', link: '#gallery' },
         { title: 'Ram, Lakshman & Shabari', type: 'Sacred Ramayana', desc: 'Devotional lotus lake miniature signed by Master Om Prakash Kumawat', link: '#gallery' },

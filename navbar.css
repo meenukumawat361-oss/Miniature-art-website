@@ -2761,31 +2761,33 @@ ul, ol {
   }
 }
 
-/* Card Instant WhatsApp Inquiry Button */
+/* Card Instant WhatsApp Inquiry Button (Primary Direct-to-Artist CTA) */
 .btn-card-whatsapp {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.35rem;
-  background: rgba(37, 211, 102, 0.1);
-  border: 1px solid rgba(37, 211, 102, 0.4);
-  color: #128C7E;
+  gap: 0.4rem;
+  background: #1f8a4c;
+  border: 1px solid #1f8a4c;
+  color: #ffffff;
   font-family: var(--font-sans);
   font-size: 0.72rem;
   font-weight: 600;
-  padding: 0.45rem 0.75rem;
+  letter-spacing: 0.02em;
+  padding: 0.5rem 0.9rem;
   border-radius: var(--radius-xs);
   text-decoration: none;
   transition: all 0.25s ease;
   white-space: nowrap;
+  cursor: pointer;
 }
 
 .btn-card-whatsapp:hover {
-  background: #25D366;
+  background: #166c3a;
   color: #ffffff;
-  border-color: #25D366;
+  border-color: #166c3a;
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+  box-shadow: 0 5px 14px rgba(31, 138, 76, 0.28);
 }
 
 .btn-card-whatsapp svg {
