@@ -150,7 +150,7 @@
 
     /* Primary WhatsApp Concierge Showcase Card (Hero Feature) */
     .whatsapp-primary-card {
-      background: rgba(255, 253, 248, 0.95);
+      background: #fdf8ee;
       border: 1px solid rgba(197, 160, 89, 0.45);
       border-radius: var(--radius-md);
       padding: clamp(2.5rem, 5vw, 3.8rem);
@@ -447,7 +447,7 @@
       width: 100%;
       border-radius: var(--radius-sm);
       border: 1px solid rgba(197, 160, 89, 0.45);
-      background: rgba(255, 253, 248, 0.98);
+      background: #fdf8ee;
       padding: 6px;
       box-shadow: 0 8px 24px rgba(78, 64, 45, 0.08);
       overflow: hidden;
@@ -530,20 +530,21 @@
     /* Secondary Heritage Channels Grid (Phone, Instagram, Email) */
     .heritage-channels-grid {
       display: grid;
-      grid-template-columns: 1.18fr 0.96fr 1.18fr;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr) minmax(0, 1.1fr);
       gap: 1.35rem;
       align-items: stretch;
     }
 
     .channel-card {
-      background: rgba(255, 253, 248, 0.94);
-      border: 1px solid rgba(191, 163, 106, 0.32);
+      background: #fdf8ee;
+      border: 1px solid rgba(191, 163, 106, 0.36);
       border-radius: var(--radius-sm);
       padding: 1.6rem 1.4rem;
       box-shadow: 0 6px 20px rgba(78, 64, 45, 0.04);
       display: flex;
       align-items: flex-start;
       gap: 1.15rem;
+      min-width: 0;
       text-decoration: none;
       color: inherit;
       transition: var(--transition);
@@ -554,7 +555,7 @@
       transform: translateY(-4px);
       box-shadow: 0 12px 30px rgba(191, 163, 106, 0.18);
       border-color: #bfa36a;
-      background: #ffffff;
+      background: #fbf4e4;
     }
 
     .channel-icon-box {
@@ -583,11 +584,12 @@
       min-width: 0;
     }
 
+    .channel-info h3,
     .channel-info h4 {
       font-family: var(--font-serif);
       font-size: 1.25rem;
       color: #2b1f14;
-      margin-bottom: 0.35rem;
+      margin: 0 0 0.35rem;
       font-weight: 600;
       white-space: nowrap;
       letter-spacing: -0.01em;
@@ -719,7 +721,7 @@
 
     /* Studio Location Showcase Card: "Visit Our Studio" */
     .studio-location-card {
-      background: rgba(255, 253, 248, 0.95);
+      background: #fdf8ee;
       border: 1px solid rgba(197, 160, 89, 0.42);
       border-radius: var(--radius-md);
       padding: clamp(1.8rem, 3.6vw, 2.6rem);
@@ -897,6 +899,7 @@
         gap: 0.85rem;
       }
 
+      .channel-info h3,
       .channel-info h4 {
         white-space: normal;
       }
@@ -1055,15 +1058,6 @@
         <a href="story.html">Our Story</a>
         <span class="top-bar-separator">|</span>
         <a href="contact.html" style="color: #ffffff; font-weight: 600;">Contact</a>
-        <span class="top-bar-separator">|</span>
-        <div class="currency-lang-wrap">
-          <select id="currency-selector" class="currency-dropdown-select" aria-label="Select currency">
-            <option value="INR" selected>INR (₹)</option>
-            <option value="USD">USD ($)</option>
-            <option value="EUR">EUR (€)</option>
-            <option value="GBP">GBP (£)</option>
-          </select>
-        </div>
       </div>
     </div>
   </div>
@@ -1187,13 +1181,13 @@
         <div class="whatsapp-quick-topics" role="group" aria-label="Select inquiry topic">
           <span class="topics-lead-label">Choose a Topic to Pre-Fill Your Message:</span>
           <div class="topics-pills-row">
-            <button type="button" class="topic-pill-btn" aria-pressed="false" data-topic="Original Artwork Acquisition"
-              data-wa-message="Hello OP &amp; Priyanka Kumawat, I am interested in acquiring an original miniature painting. Please share the available works and pricing.">
-              <span class="topic-mark" aria-hidden="true">✦</span> Original Artwork Acquisition
+            <button type="button" class="topic-pill-btn" aria-pressed="false" data-topic="Available Hand-Painted Works"
+              data-wa-message="Hello OP &amp; Priyanka Kumawat, I am interested in your available hand-painted miniature works. Please share details and availability.">
+              <span class="topic-mark" aria-hidden="true">✦</span> Available Hand-Painted Works
             </button>
-            <button type="button" class="topic-pill-btn" aria-pressed="false" data-topic="Bespoke Commission"
-              data-wa-message="Hello OP &amp; Priyanka Kumawat, I would like to discuss a custom miniature painting commission with your atelier.">
-              <span class="topic-mark" aria-hidden="true">✦</span> Bespoke Commission
+            <button type="button" class="topic-pill-btn" aria-pressed="false" data-topic="Custom Commission (Made to Order)"
+              data-wa-message="Hello OP &amp; Priyanka Kumawat, I would like to discuss a custom made-to-order miniature painting commission with your atelier.">
+              <span class="topic-mark" aria-hidden="true">✦</span> Custom Commission (Made to Order)
             </button>
             <button type="button" class="topic-pill-btn" aria-pressed="false" data-topic="Schedule Jaipur Studio Visit"
               data-wa-message="Hello OP &amp; Priyanka Kumawat, I would like to schedule a private studio visit at your Jaipur atelier.">
@@ -1207,11 +1201,6 @@
         </div>
 
         <div class="whatsapp-meta-note">
-          <span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="12" cy="12" r="10"></circle>
-              <polyline points="12 6 12 12 16 14"></polyline>
-            </svg> Calling Hours: Mon–Sat, 10:30 AM – 7:30 PM IST | Sunday by Appointment</span>
-          <span class="meta-dot" aria-hidden="true">&bull;</span>
           <span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
               <polyline points="20 6 9 17 4 12"></polyline>
             </svg> WhatsApp Chat: 7 Days a Week</span>
@@ -1239,14 +1228,7 @@
             </svg>
           </div>
           <div class="channel-info">
-            <div class="phone-timing-badge">
-              <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="12" cy="12" r="10"></circle>
-                <polyline points="12 6 12 12 16 14"></polyline>
-              </svg>
-              <span>Mon–Sat: 10:30 AM – 7:30 PM IST | Sun by Appt.</span>
-            </div>
-            <h4>Studio Telephone</h4>
+            <h3>Studio Telephone</h3>
             <p>Speak directly with Priyanka or Om Prakash Kumawat regarding artworks and studio visits.</p>
             <div class="phone-numbers-group">
               <div style="display: flex; align-items: center; gap: 0.35rem;">
@@ -1309,7 +1291,7 @@
             </svg>
           </div>
           <div class="channel-info">
-            <h4>Official Instagram</h4>
+            <h3>Official Instagram</h3>
             <p>Behind-the-brush videos, stone grinding, 22K gold burnishing, and new studio works.</p>
             <div style="margin-top: 0.6rem; display: flex; flex-direction: column; gap: 0.35rem;">
               <a href="https://www.instagram.com/op_kumawat_art" target="_blank" rel="noopener noreferrer"
@@ -1344,11 +1326,11 @@
             </svg>
           </div>
           <div class="channel-info">
-            <h4>Email Atelier</h4>
+            <h3>Email Atelier</h3>
             <p>For exhibition invitations, gallery collaborations, press features, and formal enquiries.</p>
-            <div style="display: flex; align-items: center; gap: 0.35rem; margin-top: 0.4rem;">
+            <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.55rem;">
               <a href="mailto:priyankakumawat8091@gmail.com" id="atelier-email-link" class="channel-link-highlight"
-                style="margin-top: 0;">
+                style="margin-top: 0; overflow-wrap: anywhere;">
                 <span>priyankakumawat8091@gmail.com</span> &rarr;
               </a>
               <button type="button" class="copy-action-btn"
@@ -1362,6 +1344,9 @@
                 <span class="copy-toast-tooltip">Copied!</span>
               </button>
             </div>
+            <p style="font-size: 0.76rem; color: #7a6852; margin: 0.7rem 0 0; line-height: 1.45;">
+              Formal replies within 24–48 hours.
+            </p>
           </div>
         </div>
 
@@ -1391,11 +1376,8 @@
               style="font-family: var(--font-serif); font-size: clamp(1.45rem, 2.5vw, 1.95rem); color: #2b1f14; font-weight: 500; margin-bottom: 0.45rem;">
               Visit Our Studio in Jaipur</h3>
             <p
-              style="font-family: var(--font-sans); font-size: 1.02rem; color: #3a2b1d; line-height: 1.65; font-weight: 600; margin-bottom: 0.45rem;">
+              style="font-family: var(--font-sans); font-size: 1.02rem; color: #3a2b1d; line-height: 1.65; font-weight: 600; margin-bottom: 0.65rem;">
               Plot No. 17, Gomati Vihar, Sirsi Road, Bindayaka, Jaipur, Rajasthan – 302012, India.
-            </p>
-            <p style="font-size: 0.83rem; color: #6a5742; line-height: 1.5; margin-bottom: 0.45rem;">
-              <span style="color: #8c6d2d;">✦</span> In the heritage city of Jaipur, Rajasthan.
             </p>
             <div class="studio-timing-badge">
               <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2">
@@ -1559,7 +1541,7 @@
             <li><a href="story.html">Our Story &amp; Lineage</a></li>
             <li><a href="achievements.html">National Achievements</a></li>
             <li><a href="workshops.html">Workshops &amp; Classes</a></li>
-            <li><a href="shop.html">Shop Original Paintings</a></li>
+            <li><a href="shop.html">Shop Hand-Painted Works</a></li>
             <li><a href="contact.html">Contact &amp; Studio Visits</a></li>
           </ul>
         </div>
