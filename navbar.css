@@ -156,28 +156,28 @@ ul, ol {
    TOP ANNOUNCEMENT & CURATOR BAR (Exact reference: Dark bar with star accents)
    -------------------------------------------------------------------------- */
 .auspicious-ribbon {
-  background: #0e1410;
-  color: #dfc38a;
+  background: #4d1818;
+  color: #f3dc9e;
   font-family: 'Noto Serif Devanagari', 'Nirmala UI', 'Mangal', Georgia, serif;
-  font-size: clamp(0.76rem, 1.05vw, 0.88rem);
+  font-size: clamp(0.8rem, 1.08vw, 0.92rem);
   font-weight: 500;
   letter-spacing: 0.14em;
   text-align: center;
-  padding: 0.34rem 0.85rem;
+  padding: 0.36rem 0.85rem 0.28rem;
   line-height: 1.35;
-  border-bottom: 1px solid rgba(197, 160, 89, 0.24);
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  border-bottom: 1px solid rgba(226, 193, 122, 0.24);
+  text-shadow: 0 1px 2px rgba(24, 6, 6, 0.35);
   position: relative;
   z-index: 103;
 }
 
 .top-curator-bar {
-  background: var(--bg-dark);
-  color: #ded9cd;
+  background: #4d1818;
+  color: #f1e6d2;
   font-family: var(--font-sans);
   font-size: 0.73rem;
   letter-spacing: 0.06em;
-  border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+  border-bottom: 1px solid rgba(226, 193, 122, 0.45);
   position: relative;
   z-index: 102;
 }
@@ -185,7 +185,7 @@ ul, ol {
 .top-bar-inner {
   max-width: var(--container);
   margin: 0 auto;
-  padding: 0.5rem var(--page-gutter);
+  padding: 0.48rem var(--page-gutter);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -201,9 +201,9 @@ ul, ol {
 }
 
 .top-bar-left .star-bullet {
-  color: var(--gold-light);
+  color: #e6c67c;
   font-size: 0.7rem;
-  opacity: 0.85;
+  opacity: 0.9;
 }
 
 .top-bar-right {
@@ -215,11 +215,15 @@ ul, ol {
 }
 
 .top-bar-right a {
-  color: #ded9cd;
+  color: #f1e6d2;
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
   transition: color 0.2s ease;
+}
+
+.top-bar-right a[href*="wa.me"] {
+  color: #9df0b8 !important;
 }
 
 .top-bar-right a:hover {
