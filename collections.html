@@ -34,12 +34,14 @@
     href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="navbar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="navbar.css">
 </head>
 
 <body>
 
   <!-- Top Announcement Bar -->
+  <div class="auspicious-ribbon" lang="hi" aria-label="Auspicious Invocation">॥ ॐ गणेशाय नमः ॥</div>
   <div class="top-curator-bar" role="region" aria-label="Announcement">
     <div class="top-bar-inner">
       <div class="top-bar-left">
@@ -77,15 +79,6 @@
         <a href="story.html">Our Story</a>
         <span class="top-bar-separator">|</span>
         <a href="contact.html">Contact</a>
-        <span class="top-bar-separator">|</span>
-        <div class="currency-lang-wrap">
-          <select id="currency-selector" class="currency-dropdown-select" aria-label="Select currency">
-            <option value="INR" selected>INR (₹)</option>
-            <option value="USD">USD ($)</option>
-            <option value="EUR">EUR (€)</option>
-            <option value="GBP">GBP (£)</option>
-          </select>
-        </div>
       </div>
     </div>
   </div>
@@ -168,28 +161,50 @@
     <div class="section-container">
       <div class="trust-pillars-grid">
         <div class="trust-pillar-item">
-          <div class="trust-pillar-icon-box"><span>🖌️</span></div>
+          <div class="trust-pillar-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9.06 11.9l8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"></path>
+              <path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z"></path>
+            </svg>
+          </div>
           <div class="trust-pillar-content">
             <h4>100% Hand-Painted Wasli</h4>
             <p>Single squirrel-hair brushwork. Zero digital prints or replicas.</p>
           </div>
         </div>
         <div class="trust-pillar-item">
-          <div class="trust-pillar-icon-box"><span>✨</span></div>
+          <div class="trust-pillar-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"></path>
+            </svg>
+          </div>
           <div class="trust-pillar-content">
             <h4>Pure 22K Gold &amp; Gemstones</h4>
-            <p>Real lapis lazuli, malachite, conch shell white and Hilkari gold leaf.</p>
+            <p>Real lapis lazuli, malachite and Hilkari gold leaf.</p>
           </div>
         </div>
         <div class="trust-pillar-item">
-          <div class="trust-pillar-icon-box"><span>📜</span></div>
+          <div class="trust-pillar-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="8" y1="13" x2="16" y2="13"></line>
+              <line x1="8" y1="17" x2="13" y2="17"></line>
+            </svg>
+          </div>
           <div class="trust-pillar-content">
             <h4>Certificate of Provenance</h4>
             <p>Every artwork is accompanied by a signed Certificate of Authenticity.</p>
           </div>
         </div>
         <div class="trust-pillar-item">
-          <div class="trust-pillar-icon-box"><span>✈️</span></div>
+          <div class="trust-pillar-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </div>
           <div class="trust-pillar-content">
             <h4>Insured Express Shipping</h4>
             <p>Secure museum-grade reinforced packing dispatched worldwide.</p>
@@ -348,7 +363,7 @@
             <li><a href="story.html">Our Story &amp; Lineage</a></li>
             <li><a href="achievements.html">National Achievements</a></li>
             <li><a href="workshops.html">Workshops &amp; Classes</a></li>
-            <li><a href="shop.html">Shop Original Paintings</a></li>
+            <li><a href="shop.html">Shop Hand-Painted Works</a></li>
             <li><a href="contact.html">Contact &amp; Studio Visits</a></li>
           </ul>
         </div>
