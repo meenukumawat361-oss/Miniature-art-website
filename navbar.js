@@ -463,6 +463,7 @@
         { title: 'Flower (Pink & Orange)', type: 'Available in Shop', desc: '8 × 11 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'Radha-Krishna in the Flowering Grove', type: 'Available in Shop', desc: '10.5 × 14.6 inches, Kangra School, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'Radha-Krishna Beneath the Trees', type: 'Available in Shop', desc: 'Indigo floral & rose-speckled border miniature — Price & size on Request', link: 'shop.html' },
+        { title: 'Sakhi Persuades Radha to Meet Krishna', type: 'Available in Shop', desc: '10.6 × 12 inches, Kangra School of Miniature Painting, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'Radha Krishna in the Palace Courtyard', type: 'Available in Shop', desc: '18 × 13 inches, Bikaner School of Miniature Painting, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'Elephant', type: 'Available in Shop', desc: '9.2 × 6.9 inches, Handmade Paper, Natural Pigments & Original 22-Carat Gold by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'Vishnu Rising from the Matsya Avatar', type: 'Available in Shop', desc: '15.5 × 11.5 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
