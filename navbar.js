@@ -55,11 +55,11 @@
       quote: '"Imperial durbar realism, single-hair squirrel brushwork, and 22K gold illumination."'
     },
     pahari: {
-      img: 'images/home-school-deccani.jpg',
+      img: 'images/home-art-priyanka-holi.jpg',
       quote: '"Radha-Krishna devotion, Kangra poetics, and lush groves of Vrindavan."'
     },
     deccani: {
-      img: 'images/home-sale-radha-krishna-grove.jpg',
+      img: 'images/home-school-deccani.jpg',
       quote: '"Hand-painted floral borders, delicate natural pigments, and timeless romance."'
     },
     sikh: {
@@ -67,11 +67,11 @@
       quote: '"The grand durbar of Maharaja Ranjit Singh, martial dignity and golden canopies."'
     },
     malwa: {
-      img: 'images/home-sale-matsya-avatar.jpg',
+      img: 'images/home-art-shabari.jpg',
       quote: '"Sacred epic narratives hand-painted with natural mineral colours on handmade paper."'
     },
     all: {
-      img: 'images/home-sale-radha-krishna-grove.jpg',
+      img: 'images/home-art-swayamvar.jpg',
       quote: '"Each style tells a different story, all rooted in India’s rich artistic heritage."'
     }
   };
@@ -449,9 +449,14 @@
       }
 
       const searchableArt = [
-        { title: 'Radha-Krishna in the Flowering Grove', type: 'Available for Sale', desc: 'Original hand-painted miniature framed with floral border — Price on Request', link: '#gallery' },
-        { title: 'Radha-Krishna Beneath the Trees', type: 'Available for Sale', desc: 'Indigo floral & rose-speckled border miniature — Price & size on Request', link: '#gallery' },
-        { title: 'Vishnu Rising from the Matsya Avatar', type: 'Available for Sale', desc: '15.5 × 11.5 in, Handmade Paper & Natural Pigments by Om Prakash Kumawat — Price on Request', link: '#gallery' },
+        { title: 'Flower (Blue)', type: 'Available in Shop', desc: '8 × 11 Inches, Handmade Paper and Natural Pigments by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Flower (Yellow)', type: 'Available in Shop', desc: '8 × 11 Inches, Handmade Paper and Natural Pigments by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Flower (Red)', type: 'Available in Shop', desc: '8 × 11 Inches, Handmade Paper and Natural Pigments by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Flower (Orange)', type: 'Available in Shop', desc: '8 × 11 Inches, Handmade Paper and Natural Pigments by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Flower (Pink & Orange)', type: 'Available in Shop', desc: '8 × 11 Inches, Handmade Paper and Natural Pigments by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Radha-Krishna in the Flowering Grove', type: 'Available in Shop', desc: 'Hand-painted miniature framed with floral border — Price & size on Request', link: 'shop.html' },
+        { title: 'Radha-Krishna Beneath the Trees', type: 'Available in Shop', desc: 'Indigo floral & rose-speckled border miniature — Price & size on Request', link: 'shop.html' },
+        { title: 'Vishnu Rising from the Matsya Avatar', type: 'Available in Shop', desc: '15.5 × 11.5 in, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'Radha-Krishna Holi Miniature', type: 'Artist Priyanka Kumawat', desc: 'Hand-painted devotional miniature celebrating the festive colours of Holi on Wasli', link: '#gallery' },
         { title: 'Sita Swayamvar — Lord Rama', type: 'Signed Original', desc: 'Lord Rama lifting Shiva’s bow before King Janak and royal assembly', link: '#gallery' },
         { title: 'Ram, Lakshman & Shabari', type: 'Sacred Ramayana', desc: 'Devotional lotus lake miniature signed by Master Om Prakash Kumawat', link: '#gallery' },
