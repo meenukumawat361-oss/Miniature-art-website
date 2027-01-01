@@ -284,7 +284,7 @@
 
     closeBtn?.addEventListener('click', () => lightbox?.close());
     lightbox?.addEventListener('click', (e) => {
-      if (e.target === lightbox) lightbox.close();
+      if (e.target === lightbox || e.target.classList.contains('lightbox-inner')) lightbox.close();
     });
   }
 
