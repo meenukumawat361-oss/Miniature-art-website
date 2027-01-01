@@ -449,19 +449,26 @@
       }
 
       const searchableArt = [
-        { title: 'Flower (Blue)', type: 'Available in Shop', desc: '8 × 11 Inches, Handmade Paper and Natural Pigments by Om Prakash Kumawat', link: 'shop.html' },
-        { title: 'Flower (Yellow)', type: 'Available in Shop', desc: '8 × 11 Inches, Handmade Paper and Natural Pigments by Om Prakash Kumawat', link: 'shop.html' },
-        { title: 'Flower (Red)', type: 'Available in Shop', desc: '8 × 11 Inches, Handmade Paper and Natural Pigments by Om Prakash Kumawat', link: 'shop.html' },
-        { title: 'Flower (Orange)', type: 'Available in Shop', desc: '8 × 11 Inches, Handmade Paper and Natural Pigments by Om Prakash Kumawat', link: 'shop.html' },
-        { title: 'Flower (Pink & Orange)', type: 'Available in Shop', desc: '8 × 11 Inches, Handmade Paper and Natural Pigments by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Couple on a Terrace During Monsoon', type: 'Available in Shop', desc: '14.3 × 19.4 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Eternal Love Beneath the Kadamba Tree', type: 'Available in Shop', desc: '12.4 × 10.5 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Krishna Milking Cow', type: 'Available in Shop', desc: '15 × 11.9 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Radha Krishna', type: 'Available in Shop', desc: '11.6 × 7.6 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'A Royal Lady with a Hookah', type: 'Available in Shop', desc: '8.2 × 11.1 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'The Nayika Adorning Herself by Moonlight', type: 'Available in Shop', desc: '8.2 × 11.1 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'A Royal Lady in a Moonlit Chamber', type: 'Available in Shop', desc: '8.2 × 11.1 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Flower (Blue)', type: 'Available in Shop', desc: '8 × 11 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Flower (Yellow)', type: 'Available in Shop', desc: '8 × 11 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Flower (Red)', type: 'Available in Shop', desc: '8 × 11 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Flower (Orange)', type: 'Available in Shop', desc: '8 × 11 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Flower (Pink & Orange)', type: 'Available in Shop', desc: '8 × 11 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'Radha-Krishna in the Flowering Grove', type: 'Available in Shop', desc: 'Hand-painted miniature framed with floral border — Price & size on Request', link: 'shop.html' },
         { title: 'Radha-Krishna Beneath the Trees', type: 'Available in Shop', desc: 'Indigo floral & rose-speckled border miniature — Price & size on Request', link: 'shop.html' },
-        { title: 'Vishnu Rising from the Matsya Avatar', type: 'Available in Shop', desc: '15.5 × 11.5 in, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Vishnu Rising from the Matsya Avatar', type: 'Available in Shop', desc: '15.5 × 11.5 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'Radha-Krishna Holi Miniature', type: 'Artist Priyanka Kumawat', desc: 'Hand-painted devotional miniature celebrating the festive colours of Holi on Wasli', link: '#gallery' },
         { title: 'Sita Swayamvar — Lord Rama', type: 'Signed Original', desc: 'Lord Rama lifting Shiva’s bow before King Janak and royal assembly', link: '#gallery' },
         { title: 'Ram, Lakshman & Shabari', type: 'Sacred Ramayana', desc: 'Devotional lotus lake miniature signed by Master Om Prakash Kumawat', link: '#gallery' },
         { title: 'The Court of Maharaja Ranjit Singh', type: 'Royal Durbar Heritage', desc: 'Monumental Sikh durbar featuring white marble pavilions and historic courtiers', link: 'collections.html?filter=durbar' },
-        { title: 'Bespoke Royal Heritage Commission', type: 'Custom Atelier Work', desc: 'Custom family or heritage portraiture on antique Wasli', link: '#', action: 'open-commission-modal' },
+        { title: 'Bespoke Royal Heritage Commission', type: 'Custom Atelier Work', desc: 'Custom family or heritage portraiture on antique Wasli', link: 'shop.html#custom-commission-panel', action: 'open-commission-modal' },
         { title: 'Jaipur Atelier Masterclass 2026', type: 'Workshops & Mentorship', desc: 'Traditional Guru-Shishya training in Jaipur with Master Om Prakash Kumawat', link: '#', action: 'open-workshop-modal' }
       ];
 
@@ -501,7 +508,13 @@
           e.preventDefault();
           searchModal?.classList.remove('is-open');
           const act = el.getAttribute('data-action');
-          if (act === 'open-commission-modal') document.getElementById('commission-modal-backdrop')?.classList.add('is-open');
+          if (act === 'open-commission-modal') {
+            const modal = document.getElementById('commission-modal-backdrop');
+            const panel = document.getElementById('custom-commission-panel');
+            if (modal) modal.classList.add('is-open');
+            else if (panel) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            else window.location.href = 'shop.html#custom-commission-panel';
+          }
           if (act === 'open-workshop-modal') document.getElementById('workshop-modal-backdrop')?.classList.add('is-open');
         });
       });

@@ -15,18 +15,18 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OP &amp; PRIYANKA KUMAWAT Miniature Art">
   <meta property="og:title"
-    content="Shop &amp; Enquire — Original Indian Miniature Artworks | OP &amp; PRIYANKA KUMAWAT">
+    content="Shop &amp; Enquire — Hand-Painted Works &amp; Custom Commissions | OP &amp; PRIYANKA KUMAWAT">
   <meta property="og:description"
-    content="Acquire original Indian miniature paintings on antique Wasli with 22K pure gold, or commission a bespoke family heirloom from Master Om Prakash Kumawat.">
+    content="Acquire hand-painted Indian miniature works on handmade paper with natural pigments and 22K gold leaf, or commission a bespoke heirloom from Master Om Prakash Kumawat.">
   <meta property="og:image" content="images/op-og-share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="OP &amp; PRIYANKA KUMAWAT — Royal Indian Miniature Art Atelier Official Logo">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="images/op-og-share.jpg">
-  <title>Shop &amp; Enquire — Original Indian Miniature Artworks | OP &amp; PRIYANKA KUMAWAT</title>
+  <title>Shop &amp; Enquire — Hand-Painted Works &amp; Custom Commissions | OP &amp; PRIYANKA KUMAWAT</title>
   <meta name="description"
-    content="Acquire original Indian miniature paintings on antique Wasli with 22K pure gold, or commission a bespoke family heirloom from Master Om Prakash Kumawat.">
+    content="Acquire hand-painted Indian miniature works on handmade paper with natural pigments and 22K gold leaf, or commission a bespoke heirloom from Master Om Prakash Kumawat.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,33 +37,76 @@
   <link rel="stylesheet" href="navbar.css">
   <style>
     .shop-main {
-      padding: clamp(2rem, 4.5vw, 4rem) 0;
+      padding: clamp(2.2rem, 4.5vw, 4rem) 0;
     }
 
     .shop-main .section-container {
-      padding: 0 clamp(0.85rem, 2.8vw, 2.5rem);
+      padding: 0 clamp(0.95rem, 2.8vw, 2.5rem);
     }
 
-    .shop-layout-grid {
+    .shop-section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 1rem 1.8rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .shop-jump-commission-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.62rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid #9f7c37;
+      background: rgba(246, 241, 230, 0.92);
+      color: #5b4319;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .shop-jump-commission-btn:hover {
+      background: #8c6d2d;
+      border-color: #8c6d2d;
+      color: #fff;
+    }
+
+    .shop-works-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.38fr) minmax(340px, 440px);
-      gap: clamp(2rem, 3.5vw, 3.2rem);
-      align-items: start;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(1.25rem, 2vw, 1.85rem);
+      align-items: stretch;
     }
 
     .shop-work-card {
       display: flex;
-      gap: 1.5rem;
+      flex-direction: column;
+      gap: 1rem;
       background: var(--bg-card);
-      padding: 1.35rem;
+      padding: 1.15rem;
       border: 1px solid var(--gold-border);
       border-radius: 8px;
-      align-items: stretch;
+      height: 100%;
+      box-shadow: 0 2px 10px rgba(43, 31, 20, 0.04);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .shop-work-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(43, 31, 20, 0.09);
+      border-color: rgba(166, 128, 52, 0.65);
     }
 
     .shop-work-thumb {
-      width: 210px;
-      height: 240px;
+      width: 100%;
+      aspect-ratio: 1 / 1.05;
       flex-shrink: 0;
       cursor: pointer;
       border-radius: 4px;
@@ -74,6 +117,7 @@
       align-items: center;
       justify-content: center;
       position: relative;
+      padding: 0.45rem;
     }
 
     .shop-work-thumb img {
@@ -87,18 +131,27 @@
       opacity: 1;
     }
 
+    .shop-work-title {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 500;
+      color: var(--ink-rich);
+      line-height: 1.24;
+      margin: 0.2rem 0 0;
+    }
+
     .shop-work-specs {
       display: grid;
       grid-template-columns: auto 1fr;
-      gap: 0.25rem 0.7rem;
-      font-size: 0.8rem;
+      gap: 0.28rem 0.65rem;
+      font-size: 0.78rem;
       color: var(--ink-soft);
-      margin: 0.45rem 0 1rem;
-      padding: 0.65rem 0.85rem;
-      background: rgba(246, 241, 230, 0.75);
+      margin: 0.6rem 0 0.95rem;
+      padding: 0.65rem 0.78rem;
+      background: rgba(246, 241, 230, 0.78);
       border: 1px solid rgba(191, 163, 106, 0.28);
       border-radius: 4px;
-      line-height: 1.45;
+      line-height: 1.42;
     }
 
     .shop-work-specs strong {
@@ -115,76 +168,95 @@
       color: #4a3820;
       background: rgba(246, 241, 230, 0.88);
       border-left: 3px solid #8c6d2d;
-      padding: 0.65rem 0.95rem;
+      padding: 0.7rem 1rem;
       border-radius: 0 4px 4px 0;
-      margin: -0.9rem 0 1.6rem;
+      margin: 0 0 1.9rem;
       line-height: 1.5;
+    }
+
+    .shop-commission-section {
+      margin-top: clamp(2.8rem, 5vw, 4.2rem);
+      padding-top: clamp(2.2rem, 4vw, 3.2rem);
+      border-top: 1px solid rgba(191, 163, 106, 0.35);
+      scroll-margin-top: 6rem;
     }
 
     .shop-commission-card {
       background: var(--bg-card);
-      padding: 2rem;
+      padding: clamp(1.6rem, 3.2vw, 2.5rem);
       border-radius: var(--radius-md);
       border: 1px solid var(--gold-border);
       box-shadow: var(--shadow-sm);
-      position: sticky;
-      top: 6rem;
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr);
+      gap: clamp(1.6rem, 3.5vw, 3rem);
+      align-items: start;
     }
 
-    /* Laptop (≤ 1200px) */
-    @media (max-width: 1200px) {
-      .shop-layout-grid {
-        grid-template-columns: minmax(0, 1.3fr) minmax(310px, 380px);
-        gap: 2rem;
-      }
-
-      .shop-work-thumb {
-        width: 185px;
-        height: 215px;
-      }
+    .shop-commission-form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 1rem;
     }
 
-    /* Tablet (≤ 980px) */
-    @media (max-width: 980px) {
-      .shop-layout-grid {
+    .shop-commission-form-grid .form-group-full {
+      grid-column: 1 / -1;
+    }
+
+    .shop-commission-highlights {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin-top: 1.1rem;
+      padding: 0;
+      list-style: none;
+      font-size: 0.83rem;
+      color: var(--ink-soft);
+    }
+
+    .shop-commission-highlights li {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .shop-commission-highlights svg {
+      width: 15px;
+      height: 15px;
+      color: #8c6d2d;
+      flex-shrink: 0;
+    }
+
+    /* Tablet (≤ 1024px) */
+    @media (max-width: 1024px) {
+      .shop-works-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.35rem;
+      }
+
+      .shop-commission-card {
         grid-template-columns: 1fr;
-        gap: 2.5rem;
-      }
-
-      .shop-commission-card {
-        position: static;
-        padding: 1.8rem;
-      }
-
-      .shop-work-thumb {
-        width: 200px;
-        height: 230px;
+        gap: 1.6rem;
       }
     }
 
-    /* Phone (≤ 600px) */
-    @media (max-width: 600px) {
+    /* Phone (≤ 620px) */
+    @media (max-width: 620px) {
+      .shop-works-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+      }
+
       .shop-work-card {
-        flex-direction: column;
-        gap: 1rem;
-        padding: 1.1rem;
+        padding: 1.05rem;
       }
 
-      .shop-work-thumb {
-        width: 100%;
-        height: auto;
-        aspect-ratio: 1 / 1.05;
-        max-width: 100%;
-        margin: 0 auto;
-      }
-
-      .shop-work-specs {
-        padding: 0.6rem 0.75rem;
-        font-size: 0.78rem;
+      .shop-commission-form-grid {
+        grid-template-columns: 1fr;
       }
 
       .shop-commission-card {
-        padding: 1.4rem 1.1rem;
+        padding: 1.4rem 1.15rem;
       }
     }
 
@@ -244,15 +316,6 @@
         <a href="story.html">Our Story</a>
         <span class="top-bar-separator">|</span>
         <a href="contact.html">Contact</a>
-        <span class="top-bar-separator">|</span>
-        <div class="currency-lang-wrap">
-          <select id="currency-selector" class="currency-dropdown-select" aria-label="Select currency">
-            <option value="INR" selected>INR (₹)</option>
-            <option value="USD">USD ($)</option>
-            <option value="EUR">EUR (€)</option>
-            <option value="GBP">GBP (£)</option>
-          </select>
-        </div>
       </div>
     </div>
   </div>
@@ -335,28 +398,50 @@
     <div class="section-container">
       <div class="trust-pillars-grid">
         <div class="trust-pillar-item">
-          <div class="trust-pillar-icon-box"><span>🖌️</span></div>
+          <div class="trust-pillar-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9.06 11.9l8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"></path>
+              <path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z"></path>
+            </svg>
+          </div>
           <div class="trust-pillar-content">
             <h4>100% Hand-Painted Wasli</h4>
             <p>Single squirrel-hair brushwork. Zero digital prints or replicas.</p>
           </div>
         </div>
         <div class="trust-pillar-item">
-          <div class="trust-pillar-icon-box"><span>✨</span></div>
+          <div class="trust-pillar-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"></path>
+            </svg>
+          </div>
           <div class="trust-pillar-content">
             <h4>Pure 22K Gold &amp; Gemstones</h4>
             <p>Real lapis lazuli, malachite and Hilkari gold leaf.</p>
           </div>
         </div>
         <div class="trust-pillar-item">
-          <div class="trust-pillar-icon-box"><span>📜</span></div>
+          <div class="trust-pillar-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="8" y1="13" x2="16" y2="13"></line>
+              <line x1="8" y1="17" x2="13" y2="17"></line>
+            </svg>
+          </div>
           <div class="trust-pillar-content">
             <h4>Certificate of Provenance</h4>
             <p>Signed Certificate specifying whether each piece is an Original Composition, Classical Study/Reproduction, or Custom Commission.</p>
           </div>
         </div>
         <div class="trust-pillar-item">
-          <div class="trust-pillar-icon-box"><span>✈️</span></div>
+          <div class="trust-pillar-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </div>
           <div class="trust-pillar-content">
             <h4>Insured Express Shipping</h4>
             <p>Secure museum-grade reinforced packing dispatched worldwide.</p>
@@ -389,27 +474,30 @@
 
   <main class="shop-main">
     <div class="section-container">
-      <!-- 2 Columns: Available Works & Bespoke Commissions -->
-      <div class="shop-layout-grid">
-        <!-- Available Artworks List -->
+      <!-- Available Works Header -->
+      <div class="shop-section-header">
         <div>
           <div class="section-kicker">
             <span class="kicker-rule"></span>
             AVAILABLE FROM THE ATELIER
           </div>
-          <h2 class="section-main-title" style="margin-bottom: 1.7rem;">Acquire Hand-Painted Works</h2>
+          <h2 class="section-main-title" style="margin-bottom: 0;">Acquire Hand-Painted Works</h2>
+        </div>
+        <a href="#custom-commission-panel" class="shop-jump-commission-btn">Request Custom Commission &darr;</a>
+      </div>
 
-          <p class="shop-handpainted-note">
-            <span><strong>100% Hand-Painted — Never Prints:</strong> Every piece below is individually hand-painted on handmade paper using natural mineral pigments. No digital prints or mechanical reproductions.</span>
-          </p>
+      <p class="shop-handpainted-note">
+        <span><strong>100% Hand-Painted — Never Prints:</strong> Every piece below is individually hand-painted on handmade paper using natural mineral pigments. No digital prints or mechanical reproductions.</span>
+      </p>
 
-          <div style="display: flex; flex-direction: column; gap: 1.8rem;">
+      <!-- Balanced 3-Column Gallery Grid (15 Works = 5 Equal Rows on Desktop) -->
+      <div class="shop-works-grid">
             <!-- Shop Exclusive Work 1: Couple on a Terrace During Monsoon -->
             <div class="shop-work-card">
               <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-monsoon-terrace.jpg"
-                data-image-alt="Couple on a Terrace During Monsoon — Hand-Painted Miniature by Om Prakash Kumawat">
+                data-image-alt="Couple on a Terrace During Monsoon — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <img src="images/shop-monsoon-terrace.jpg"
-                  alt="Couple on a Terrace During Monsoon — Hand-Painted Miniature by Om Prakash Kumawat">
+                  alt="Couple on a Terrace During Monsoon — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <div class="gallery-zoom-overlay">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     style="width:1.15rem;height:1.15rem;" aria-hidden="true">
@@ -423,9 +511,7 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  Couple on a Terrace During Monsoon</h4>
+                <h3 class="shop-work-title">Couple on a Terrace During Monsoon</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
                   <strong>Size:</strong><span>14.3 &times; 19.4 inches</span>
@@ -468,12 +554,10 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  Eternal Love Beneath the Kadamba Tree</h4>
+                <h3 class="shop-work-title">Eternal Love Beneath the Kadamba Tree</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
-                  <strong>Size:</strong><span>12.4 &times; 10.5 Inches</span>
+                  <strong>Size:</strong><span>12.4 &times; 10.5 inches</span>
                   <strong>Medium:</strong><span>Natural Pigments on Handmade Paper</span>
                   <strong>Art Style:</strong><span>Traditional Indian Miniature Painting</span>
                 </div>
@@ -481,7 +565,7 @@
                   style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; padding-top: 0.85rem; border-top: 1px solid rgba(0, 0, 0, 0.06);">
                   <span class="artwork-price-val artwork-price-request">Price on Request</span>
                   <div class="artwork-btn-group">
-                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Eternal%20Love%20Beneath%20the%20Kadamba%20Tree'%20(12.4%20%C3%97%2010.5%20Inches,%20Natural%20Pigments%20on%20Handmade%20Paper,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
+                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Eternal%20Love%20Beneath%20the%20Kadamba%20Tree'%20(12.4%20%C3%97%2010.5%20inches,%20Natural%20Pigments%20on%20Handmade%20Paper,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
                       target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp"><svg class="icon-whatsapp-svg"
                         viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
                         <path
@@ -513,12 +597,10 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  Krishna Milking Cow</h4>
+                <h3 class="shop-work-title">Krishna Milking Cow</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
-                  <strong>Size:</strong><span>15 &times; 11.9 Inches</span>
+                  <strong>Size:</strong><span>15 &times; 11.9 inches</span>
                   <strong>Medium:</strong><span>Natural Pigments on Handmade Paper</span>
                   <strong>Art Style:</strong><span>Traditional Indian Miniature Painting</span>
                 </div>
@@ -526,7 +608,7 @@
                   style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; padding-top: 0.85rem; border-top: 1px solid rgba(0, 0, 0, 0.06);">
                   <span class="artwork-price-val artwork-price-request">Price on Request</span>
                   <div class="artwork-btn-group">
-                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Krishna%20Milking%20Cow'%20(15%20%C3%97%2011.9%20Inches,%20Natural%20Pigments%20on%20Handmade%20Paper,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
+                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Krishna%20Milking%20Cow'%20(15%20%C3%97%2011.9%20inches,%20Natural%20Pigments%20on%20Handmade%20Paper,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
                       target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp"><svg class="icon-whatsapp-svg"
                         viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
                         <path
@@ -558,12 +640,10 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  Radha Krishna</h4>
+                <h3 class="shop-work-title">Radha Krishna</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
-                  <strong>Size:</strong><span>11.6 &times; 7.6 Inches</span>
+                  <strong>Size:</strong><span>11.6 &times; 7.6 inches</span>
                   <strong>Medium:</strong><span>Natural Pigments on Handmade Paper</span>
                   <strong>Art Style:</strong><span>Traditional Indian Miniature Painting</span>
                 </div>
@@ -571,7 +651,7 @@
                   style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; padding-top: 0.85rem; border-top: 1px solid rgba(0, 0, 0, 0.06);">
                   <span class="artwork-price-val artwork-price-request">Price on Request</span>
                   <div class="artwork-btn-group">
-                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Radha%20Krishna'%20(11.6%20%C3%97%207.6%20Inches,%20Natural%20Pigments%20on%20Handmade%20Paper,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
+                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Radha%20Krishna'%20(11.6%20%C3%97%207.6%20inches,%20Natural%20Pigments%20on%20Handmade%20Paper,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
                       target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp"><svg class="icon-whatsapp-svg"
                         viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
                         <path
@@ -587,9 +667,9 @@
             <!-- Shop Exclusive Work 5: A Royal Lady with a Hookah -->
             <div class="shop-work-card">
               <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-royal-lady-hookah.jpg"
-                data-image-alt="A Royal Lady with a Hookah — Original Miniature Painting by Om Prakash Kumawat">
+                data-image-alt="A Royal Lady with a Hookah — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <img src="images/shop-royal-lady-hookah.jpg"
-                  alt="A Royal Lady with a Hookah — Original Miniature Painting by Om Prakash Kumawat">
+                  alt="A Royal Lady with a Hookah — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <div class="gallery-zoom-overlay">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     style="width:1.15rem;height:1.15rem;" aria-hidden="true">
@@ -603,9 +683,7 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  A Royal Lady with a Hookah</h4>
+                <h3 class="shop-work-title">A Royal Lady with a Hookah</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
                   <strong>Size:</strong><span>8.2 &times; 11.1 inches</span>
@@ -648,9 +726,7 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  The Nayika Adorning Herself by Moonlight</h4>
+                <h3 class="shop-work-title">The Nayika Adorning Herself by Moonlight</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
                   <strong>Size:</strong><span>8.2 &times; 11.1 inches</span>
@@ -693,9 +769,7 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  A Royal Lady in a Moonlit Chamber</h4>
+                <h3 class="shop-work-title">A Royal Lady in a Moonlit Chamber</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
                   <strong>Size:</strong><span>8.2 &times; 11.1 inches</span>
@@ -738,9 +812,7 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  Radha-Krishna in the Flowering Grove</h4>
+                <h3 class="shop-work-title">Radha-Krishna in the Flowering Grove</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
                   <strong>Size:</strong><span>Available on Request</span>
@@ -783,9 +855,7 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  Radha-Krishna Beneath the Trees</h4>
+                <h3 class="shop-work-title">Radha-Krishna Beneath the Trees</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
                   <strong>Size:</strong><span>Available on Request</span>
@@ -828,9 +898,7 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  Vishnu Rising from the Matsya Avatar</h4>
+                <h3 class="shop-work-title">Vishnu Rising from the Matsya Avatar</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
                   <strong>Size:</strong><span>15.5 &times; 11.5 inches</span>
@@ -857,9 +925,9 @@
             <!-- Shop Exclusive Work 11: Flower (Blue) -->
             <div class="shop-work-card">
               <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-flower-blue.jpg"
-                data-image-alt="Flower (Blue) — Traditional Indian Miniature Art by Om Prakash Kumawat">
+                data-image-alt="Flower (Blue) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <img src="images/shop-flower-blue.jpg"
-                  alt="Flower (Blue) — Traditional Indian Miniature Art by Om Prakash Kumawat">
+                  alt="Flower (Blue) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <div class="gallery-zoom-overlay">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     style="width:1.15rem;height:1.15rem;" aria-hidden="true">
@@ -873,20 +941,18 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  Flower (Blue)</h4>
+                <h3 class="shop-work-title">Flower (Blue)</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
-                  <strong>Size:</strong><span>8 &times; 11 Inches</span>
-                  <strong>Medium:</strong><span>Handmade Paper and Natural Pigments</span>
-                  <strong>Art Style:</strong><span>Traditional Indian Miniature Art</span>
+                  <strong>Size:</strong><span>8 &times; 11 inches</span>
+                  <strong>Medium:</strong><span>Natural Pigments on Handmade Paper</span>
+                  <strong>Art Style:</strong><span>Traditional Indian Miniature Painting</span>
                 </div>
                 <div
                   style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; padding-top: 0.85rem; border-top: 1px solid rgba(0, 0, 0, 0.06);">
                   <span class="artwork-price-val artwork-price-request">Price on Request</span>
                   <div class="artwork-btn-group">
-                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Flower%20(Blue)'%20(8%20%C3%97%2011%20Inches,%20Handmade%20Paper%20and%20Natural%20Pigments,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
+                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Flower%20(Blue)'%20(8%20%C3%97%2011%20inches,%20Natural%20Pigments%20on%20Handmade%20Paper,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
                       target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp"><svg class="icon-whatsapp-svg"
                         viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
                         <path
@@ -902,9 +968,9 @@
             <!-- Shop Exclusive Work 12: Flower (Yellow) -->
             <div class="shop-work-card">
               <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-flower-yellow.jpg"
-                data-image-alt="Flower (Yellow) — Traditional Indian Miniature Art by Om Prakash Kumawat">
+                data-image-alt="Flower (Yellow) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <img src="images/shop-flower-yellow.jpg"
-                  alt="Flower (Yellow) — Traditional Indian Miniature Art by Om Prakash Kumawat">
+                  alt="Flower (Yellow) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <div class="gallery-zoom-overlay">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     style="width:1.15rem;height:1.15rem;" aria-hidden="true">
@@ -918,20 +984,18 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  Flower (Yellow)</h4>
+                <h3 class="shop-work-title">Flower (Yellow)</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
-                  <strong>Size:</strong><span>8 &times; 11 Inches</span>
-                  <strong>Medium:</strong><span>Handmade Paper and Natural Pigments</span>
-                  <strong>Art Style:</strong><span>Traditional Indian Miniature Art</span>
+                  <strong>Size:</strong><span>8 &times; 11 inches</span>
+                  <strong>Medium:</strong><span>Natural Pigments on Handmade Paper</span>
+                  <strong>Art Style:</strong><span>Traditional Indian Miniature Painting</span>
                 </div>
                 <div
                   style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; padding-top: 0.85rem; border-top: 1px solid rgba(0, 0, 0, 0.06);">
                   <span class="artwork-price-val artwork-price-request">Price on Request</span>
                   <div class="artwork-btn-group">
-                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Flower%20(Yellow)'%20(8%20%C3%97%2011%20Inches,%20Handmade%20Paper%20and%20Natural%20Pigments,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
+                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Flower%20(Yellow)'%20(8%20%C3%97%2011%20inches,%20Natural%20Pigments%20on%20Handmade%20Paper,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
                       target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp"><svg class="icon-whatsapp-svg"
                         viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
                         <path
@@ -947,9 +1011,9 @@
             <!-- Shop Exclusive Work 13: Flower (Red) -->
             <div class="shop-work-card">
               <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-flower-red.jpg"
-                data-image-alt="Flower (Red) — Traditional Indian Miniature Art by Om Prakash Kumawat">
+                data-image-alt="Flower (Red) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <img src="images/shop-flower-red.jpg"
-                  alt="Flower (Red) — Traditional Indian Miniature Art by Om Prakash Kumawat">
+                  alt="Flower (Red) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <div class="gallery-zoom-overlay">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     style="width:1.15rem;height:1.15rem;" aria-hidden="true">
@@ -963,20 +1027,18 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  Flower (Red)</h4>
+                <h3 class="shop-work-title">Flower (Red)</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
-                  <strong>Size:</strong><span>8 &times; 11 Inches</span>
-                  <strong>Medium:</strong><span>Handmade Paper and Natural Pigments</span>
-                  <strong>Art Style:</strong><span>Traditional Indian Miniature Art</span>
+                  <strong>Size:</strong><span>8 &times; 11 inches</span>
+                  <strong>Medium:</strong><span>Natural Pigments on Handmade Paper</span>
+                  <strong>Art Style:</strong><span>Traditional Indian Miniature Painting</span>
                 </div>
                 <div
                   style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; padding-top: 0.85rem; border-top: 1px solid rgba(0, 0, 0, 0.06);">
                   <span class="artwork-price-val artwork-price-request">Price on Request</span>
                   <div class="artwork-btn-group">
-                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Flower%20(Red)'%20(8%20%C3%97%2011%20Inches,%20Handmade%20Paper%20and%20Natural%20Pigments,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
+                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Flower%20(Red)'%20(8%20%C3%97%2011%20inches,%20Natural%20Pigments%20on%20Handmade%20Paper,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
                       target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp"><svg class="icon-whatsapp-svg"
                         viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
                         <path
@@ -992,9 +1054,9 @@
             <!-- Shop Exclusive Work 14: Flower (Orange) -->
             <div class="shop-work-card">
               <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-flower-orange.jpg"
-                data-image-alt="Flower (Orange) — Traditional Indian Miniature Art by Om Prakash Kumawat">
+                data-image-alt="Flower (Orange) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <img src="images/shop-flower-orange.jpg"
-                  alt="Flower (Orange) — Traditional Indian Miniature Art by Om Prakash Kumawat">
+                  alt="Flower (Orange) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <div class="gallery-zoom-overlay">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     style="width:1.15rem;height:1.15rem;" aria-hidden="true">
@@ -1008,20 +1070,18 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  Flower (Orange)</h4>
+                <h3 class="shop-work-title">Flower (Orange)</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
-                  <strong>Size:</strong><span>8 &times; 11 Inches</span>
-                  <strong>Medium:</strong><span>Handmade Paper and Natural Pigments</span>
-                  <strong>Art Style:</strong><span>Traditional Indian Miniature Art</span>
+                  <strong>Size:</strong><span>8 &times; 11 inches</span>
+                  <strong>Medium:</strong><span>Natural Pigments on Handmade Paper</span>
+                  <strong>Art Style:</strong><span>Traditional Indian Miniature Painting</span>
                 </div>
                 <div
                   style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; padding-top: 0.85rem; border-top: 1px solid rgba(0, 0, 0, 0.06);">
                   <span class="artwork-price-val artwork-price-request">Price on Request</span>
                   <div class="artwork-btn-group">
-                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Flower%20(Orange)'%20(8%20%C3%97%2011%20Inches,%20Handmade%20Paper%20and%20Natural%20Pigments,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
+                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Flower%20(Orange)'%20(8%20%C3%97%2011%20inches,%20Natural%20Pigments%20on%20Handmade%20Paper,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
                       target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp"><svg class="icon-whatsapp-svg"
                         viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
                         <path
@@ -1037,9 +1097,9 @@
             <!-- Shop Exclusive Work 15: Flower (Pink & Orange) -->
             <div class="shop-work-card">
               <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-flower-pink-orange.jpg"
-                data-image-alt="Flower (Pink &amp; Orange) — Traditional Indian Miniature Art by Om Prakash Kumawat">
+                data-image-alt="Flower (Pink &amp; Orange) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <img src="images/shop-flower-pink-orange.jpg"
-                  alt="Flower (Pink &amp; Orange) — Traditional Indian Miniature Art by Om Prakash Kumawat">
+                  alt="Flower (Pink &amp; Orange) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <div class="gallery-zoom-overlay">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     style="width:1.15rem;height:1.15rem;" aria-hidden="true">
@@ -1053,20 +1113,18 @@
               </div>
               <div style="flex: 1; display: flex; flex-direction: column;">
                 <span class="artwork-provenance-tag">Available for Sale &bull; Hand-Painted Miniature</span>
-                <h4
-                  style="font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; color: var(--ink-rich); line-height: 1.25;">
-                  Flower (Pink &amp; Orange)</h4>
+                <h3 class="shop-work-title">Flower (Pink &amp; Orange)</h3>
                 <div class="shop-work-specs">
                   <strong>Artist:</strong><span>Om Prakash Kumawat</span>
-                  <strong>Size:</strong><span>8 &times; 11 Inches</span>
-                  <strong>Medium:</strong><span>Handmade Paper and Natural Pigments</span>
-                  <strong>Art Style:</strong><span>Traditional Indian Miniature Art</span>
+                  <strong>Size:</strong><span>8 &times; 11 inches</span>
+                  <strong>Medium:</strong><span>Natural Pigments on Handmade Paper</span>
+                  <strong>Art Style:</strong><span>Traditional Indian Miniature Painting</span>
                 </div>
                 <div
                   style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; padding-top: 0.85rem; border-top: 1px solid rgba(0, 0, 0, 0.06);">
                   <span class="artwork-price-val artwork-price-request">Price on Request</span>
                   <div class="artwork-btn-group">
-                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Flower%20(Pink%20%26%20Orange)'%20(8%20%C3%97%2011%20Inches,%20Handmade%20Paper%20and%20Natural%20Pigments,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
+                    <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat,%20I%20am%20interested%20in%20acquiring%20'Flower%20(Pink%20%26%20Orange)'%20(8%20%C3%97%2011%20inches,%20Natural%20Pigments%20on%20Handmade%20Paper,%20by%20Om%20Prakash%20Kumawat).%20Please%20share%20the%20price%20and%20availability."
                       target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp"><svg class="icon-whatsapp-svg"
                         viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
                         <path
@@ -1079,57 +1137,82 @@
                 </div>
               </div>
             </div>
-          </div>
-        </div>
+      </div>
 
-        <!-- Bespoke Commission Request Panel -->
-        <div class="shop-commission-card" id="custom-commission-panel">
-          <div class="section-kicker">
-            <span class="kicker-rule"></span>
-            BESPOKE HEIRLOOM WORK
+      <!-- Full-Width Bespoke Commission Request Section -->
+      <section class="shop-commission-section" id="custom-commission-panel" aria-labelledby="commission-heading">
+        <div class="shop-commission-card">
+          <div>
+            <div class="section-kicker">
+              <span class="kicker-rule"></span>
+              BESPOKE HEIRLOOM WORK
+            </div>
+            <h2 id="commission-heading"
+              style="font-family: var(--font-serif); font-size: clamp(1.75rem, 2.8vw, 2.2rem); color: var(--ink-rich); margin-bottom: 0.7rem; line-height: 1.2;">
+              Commission an Heirloom
+            </h2>
+            <p style="font-size: 0.88rem; color: var(--ink-soft); line-height: 1.65; margin-bottom: 1rem;">
+              Whether you wish to commission a hand-painted study of an ancestral royal darbar, request a custom Pichwai,
+              or memorialize a loved one in classical miniature style, Master Om Prakash Kumawat will paint a
+              personalized masterpiece.
+            </p>
+            <ul class="shop-commission-highlights">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Custom dimensions, palette &amp; border styling
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Progress photos shared directly on WhatsApp
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Insured museum-grade packing &amp; worldwide dispatch
+              </li>
+            </ul>
           </div>
-          <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--ink-rich); margin-bottom: 0.6rem;">
-            Commission an Heirloom
-          </h3>
-          <p style="font-size: 0.85rem; color: var(--ink-soft); line-height: 1.6; margin-bottom: 1.8rem;">
-            Whether you wish to commission a hand-painted study of an ancestral royal darbar, request a custom Pichwai,
-            or memorialize a loved one in classical miniature style, Master Om Prakash Kumawat will paint a personalized
-            masterpiece.
-          </p>
 
           <form id="commission-form">
-            <div class="form-group">
-              <label>Your Full Name</label>
-              <input type="text" class="form-control" required placeholder="Collector Name">
-            </div>
-            <div class="form-group">
-              <label>Email Address</label>
-              <input type="email" class="form-control" required placeholder="collector@domain.com">
-            </div>
-            <div class="form-group">
-              <label>WhatsApp / Phone</label>
-              <input type="tel" class="form-control" placeholder="+91 82399 33613 / +91 82093 99076">
-            </div>
-            <div class="form-group">
-              <label>Subject / Style Theme</label>
-              <select class="form-control">
-                <option>Royal Durbar &amp; Imperial Court Scene</option>
-                <option>Sacred Pichwai / Devotional Shrinathji &amp; Krishna</option>
-                <option>Custom Family Royal Portrait in Wasli Gold</option>
-                <option>Architectural Miniature Painting</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label>Preferred Dimensions &amp; Specific Details</label>
-              <textarea class="form-control" rows="3"
-                placeholder="Specify wall dimensions, color palette, or royal story..."></textarea>
+            <div class="shop-commission-form-grid">
+              <div class="form-group">
+                <label for="comm-name">Your Full Name</label>
+                <input type="text" id="comm-name" class="form-control" required placeholder="Collector Name">
+              </div>
+              <div class="form-group">
+                <label for="comm-email">Email Address</label>
+                <input type="email" id="comm-email" class="form-control" required placeholder="collector@domain.com">
+              </div>
+              <div class="form-group">
+                <label for="comm-phone">WhatsApp / Phone</label>
+                <input type="tel" id="comm-phone" class="form-control" placeholder="e.g. +91 98XXX XXXXX">
+              </div>
+              <div class="form-group">
+                <label for="comm-theme">Subject / Style Theme</label>
+                <select id="comm-theme" class="form-control">
+                  <option>Royal Durbar &amp; Imperial Court Scene</option>
+                  <option>Sacred Pichwai / Devotional Shrinathji &amp; Krishna</option>
+                  <option>Custom Family Royal Portrait in Wasli Gold</option>
+                  <option>Architectural Miniature Painting</option>
+                </select>
+              </div>
+              <div class="form-group form-group-full">
+                <label for="comm-details">Preferred Dimensions &amp; Specific Details</label>
+                <textarea id="comm-details" class="form-control" rows="3"
+                  placeholder="Specify wall dimensions, color palette, or royal story..."></textarea>
+              </div>
             </div>
             <button type="submit" class="btn-modal-submit" style="background: var(--gold-dark);">
               Submit Bespoke Commission Inquiry &rarr;
             </button>
           </form>
         </div>
-      </div>
+      </section>
     </div>
   </main>
 
@@ -1232,7 +1315,7 @@
             <li><a href="story.html">Our Story &amp; Lineage</a></li>
             <li><a href="achievements.html">National Achievements</a></li>
             <li><a href="workshops.html">Workshops &amp; Classes</a></li>
-            <li><a href="shop.html">Shop Original Paintings</a></li>
+            <li><a href="shop.html">Shop Hand-Painted Works</a></li>
             <li><a href="contact.html">Contact &amp; Studio Visits</a></li>
           </ul>
         </div>
@@ -1271,8 +1354,6 @@
       <div class="drawer-footer">
         <div
           style="display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem; font-weight: 600;">
-          <span>Estimated Total:</span>
-          <span id="drawer-subtotal-price" style="color: var(--rust-dark); font-size: 1.15rem;">₹ 0</span>
           <span>Pricing:</span>
           <span id="drawer-subtotal-price" style="font-size: 0.95rem; color: #8c6d2d;">Shared on WhatsApp</span>
         </div>
