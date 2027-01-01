@@ -450,8 +450,8 @@
 
       const searchableArt = [
         { title: 'Couple on a Terrace During Monsoon', type: 'Available in Shop', desc: '14.3 × 19.4 inches, Kangra School, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
-        { title: 'Eternal Love Beneath the Kadamba Tree', type: 'Available in Shop', desc: '12.4 × 10.5 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
-        { title: 'Krishna Milking Cow', type: 'Available in Shop', desc: '15 × 11.9 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Eternal Love Beneath the Kadamba Tree', type: 'Original Work • Available in Shop', desc: 'Original Composition, 12.4 × 10.5 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
+        { title: 'Krishna Milking Cow', type: 'Available in Shop', desc: '15 × 11.9 inches, Kangra School, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'Radha Krishna', type: 'Available in Shop', desc: '11.6 × 7.6 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'A Royal Lady with a Hookah', type: 'Available in Shop', desc: '8.2 × 11.1 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'The Nayika Adorning Herself by Moonlight', type: 'Available in Shop', desc: '8.2 × 11.1 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
