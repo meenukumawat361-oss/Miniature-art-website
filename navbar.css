@@ -3234,3 +3234,49 @@ ul, ol {
   }
 }
 
+/* ==========================================================================
+   FINAL CROSS-DEVICE RESPONSIVE POLISH
+   (Phone ≤ 420px, Tablet 768–1024px, Laptop 1024–1440px, Desktop ≥ 1600px)
+   ========================================================================== */
+@media (min-width: 1600px) {
+  :root {
+    --container: 1460px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .section-container {
+    padding: 0 clamp(1.1rem, 3vw, 2rem);
+  }
+}
+
+@media (max-width: 420px) {
+  .section-container {
+    padding: 0 0.85rem;
+  }
+
+  .artwork-card-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .artwork-btn-group {
+    width: 100%;
+  }
+
+  .artwork-btn-group .btn-card-whatsapp,
+  .artwork-btn-group .btn-acquire {
+    flex: 1 1 auto;
+    justify-content: center;
+    min-height: 40px;
+  }
+
+  .gallery-card-body {
+    padding: 1.1rem;
+  }
+
+  .card-meta {
+    padding: 1.15rem;
+  }
+}
+
