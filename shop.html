@@ -40,6 +40,14 @@
       padding: clamp(2.2rem, 4.5vw, 4rem) 0;
     }
 
+    .trust-pillars-bar {
+      background: #f8f2e7;
+      background-image: none;
+      border-top: 1px solid rgba(191, 163, 106, 0.3);
+      border-bottom: 1px solid rgba(191, 163, 106, 0.3);
+      box-shadow: none;
+    }
+
     .shop-main .section-container {
       padding: 0 clamp(0.95rem, 2.8vw, 2.5rem);
     }
@@ -89,9 +97,9 @@
       display: flex;
       flex-direction: column;
       gap: 1rem;
-      background: var(--bg-card);
+      background: #fdf8ee;
       padding: 1.15rem;
-      border: 1px solid var(--gold-border);
+      border: 1px solid rgba(191, 163, 106, 0.42);
       border-radius: 8px;
       height: 100%;
       box-shadow: 0 2px 10px rgba(43, 31, 20, 0.04);
@@ -111,13 +119,13 @@
       cursor: pointer;
       border-radius: 4px;
       overflow: hidden;
-      background: #f6f1e6;
-      border: 1px solid rgba(191, 163, 106, 0.35);
+      background: #f7f0e6;
+      border: 1px solid rgba(191, 163, 106, 0.26);
       display: flex;
       align-items: center;
       justify-content: center;
       position: relative;
-      padding: 0.45rem;
+      padding: 0;
     }
 
     .shop-work-thumb img {
@@ -125,6 +133,16 @@
       height: 100%;
       object-fit: contain;
       display: block;
+    }
+
+    .shop-work-thumb--unmatted {
+      padding: 0.95rem;
+      background: #f7f0e6;
+    }
+
+    .shop-work-thumb--unmatted img {
+      box-shadow: 0 5px 14px rgba(43, 31, 20, 0.16), 0 0 0 1px rgba(166, 128, 52, 0.32);
+      border-radius: 1px;
     }
 
     .shop-work-thumb:hover .gallery-zoom-overlay {
@@ -148,7 +166,7 @@
       color: var(--ink-soft);
       margin: 0.6rem 0 0.95rem;
       padding: 0.65rem 0.78rem;
-      background: rgba(246, 241, 230, 0.78);
+      background: #f6f0e3;
       border: 1px solid rgba(191, 163, 106, 0.28);
       border-radius: 4px;
       line-height: 1.42;
@@ -166,7 +184,8 @@
       font-family: var(--font-sans);
       font-size: 0.82rem;
       color: #4a3820;
-      background: rgba(246, 241, 230, 0.88);
+      background: #f6f0e3;
+      border: 1px solid rgba(191, 163, 106, 0.24);
       border-left: 3px solid #8c6d2d;
       padding: 0.7rem 1rem;
       border-radius: 0 4px 4px 0;
@@ -182,10 +201,10 @@
     }
 
     .shop-commission-card {
-      background: var(--bg-card);
+      background: #fdf8ee;
       padding: clamp(1.6rem, 3.2vw, 2.5rem);
       border-radius: var(--radius-md);
-      border: 1px solid var(--gold-border);
+      border: 1px solid rgba(191, 163, 106, 0.42);
       box-shadow: var(--shadow-sm);
       display: grid;
       grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr);
@@ -228,13 +247,13 @@
     }
 
     .commission-policy-notice {
-      background: #fbf6ea;
-      border: 1px solid rgba(166, 128, 52, 0.42);
+      background: #f6f0e3;
+      border: 1px solid rgba(166, 128, 52, 0.38);
       border-left: 3px solid #8c6d2d;
       border-radius: 5px;
       padding: 0.95rem 1.15rem;
       margin: 0.35rem 0 1.2rem;
-      box-shadow: inset 0 0 0 1px rgba(255, 252, 244, 0.75);
+      box-shadow: none;
     }
 
     .commission-policy-header {
@@ -1006,7 +1025,7 @@
             </div>
             <!-- Shop Exclusive Work 11: Flower (Blue) -->
             <div class="shop-work-card">
-              <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-flower-blue.jpg"
+              <div class="shop-work-thumb shop-work-thumb--unmatted gallery-thumb-wrap" data-full-image="images/shop-flower-blue.jpg"
                 data-image-alt="Flower (Blue) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <img src="images/shop-flower-blue.jpg"
                   alt="Flower (Blue) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
@@ -1050,7 +1069,7 @@
             </div>
             <!-- Shop Exclusive Work 12: Flower (Yellow) -->
             <div class="shop-work-card">
-              <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-flower-yellow.jpg"
+              <div class="shop-work-thumb shop-work-thumb--unmatted gallery-thumb-wrap" data-full-image="images/shop-flower-yellow.jpg"
                 data-image-alt="Flower (Yellow) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <img src="images/shop-flower-yellow.jpg"
                   alt="Flower (Yellow) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
@@ -1094,7 +1113,7 @@
             </div>
             <!-- Shop Exclusive Work 13: Flower (Red) -->
             <div class="shop-work-card">
-              <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-flower-red.jpg"
+              <div class="shop-work-thumb shop-work-thumb--unmatted gallery-thumb-wrap" data-full-image="images/shop-flower-red.jpg"
                 data-image-alt="Flower (Red) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <img src="images/shop-flower-red.jpg"
                   alt="Flower (Red) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
@@ -1138,7 +1157,7 @@
             </div>
             <!-- Shop Exclusive Work 14: Flower (Orange) -->
             <div class="shop-work-card">
-              <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-flower-orange.jpg"
+              <div class="shop-work-thumb shop-work-thumb--unmatted gallery-thumb-wrap" data-full-image="images/shop-flower-orange.jpg"
                 data-image-alt="Flower (Orange) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <img src="images/shop-flower-orange.jpg"
                   alt="Flower (Orange) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
@@ -1182,7 +1201,7 @@
             </div>
             <!-- Shop Exclusive Work 15: Flower (Pink & Orange) -->
             <div class="shop-work-card">
-              <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-flower-pink-orange.jpg"
+              <div class="shop-work-thumb shop-work-thumb--unmatted gallery-thumb-wrap" data-full-image="images/shop-flower-pink-orange.jpg"
                 data-image-alt="Flower (Pink &amp; Orange) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
                 <img src="images/shop-flower-pink-orange.jpg"
                   alt="Flower (Pink &amp; Orange) — Traditional Indian Miniature Painting by Om Prakash Kumawat">
@@ -1226,7 +1245,7 @@
             </div>
             <!-- Shop Exclusive Work 16: Elephant -->
             <div class="shop-work-card">
-              <div class="shop-work-thumb gallery-thumb-wrap" data-full-image="images/shop-elephant-gold.jpg"
+              <div class="shop-work-thumb shop-work-thumb--unmatted gallery-thumb-wrap" data-full-image="images/shop-elephant-gold.jpg"
                 data-image-alt="Elephant — Traditional Indian Miniature Painting with 22-Carat Gold by Om Prakash Kumawat">
                 <img src="images/shop-elephant-gold.jpg"
                   alt="Elephant — Traditional Indian Miniature Painting with 22-Carat Gold by Om Prakash Kumawat">
@@ -1276,14 +1295,14 @@
           <div>
             <div class="section-kicker">
               <span class="kicker-rule"></span>
-              BESPOKE HEIRLOOM WORK
+              MADE TO ORDER
             </div>
             <h2 id="commission-heading"
               style="font-family: var(--font-serif); font-size: clamp(1.75rem, 2.8vw, 2.2rem); color: var(--ink-rich); margin-bottom: 0.7rem; line-height: 1.2;">
               Commission an Heirloom
             </h2>
             <p style="font-size: 0.88rem; color: var(--ink-soft); line-height: 1.65; margin-bottom: 1rem;">
-              Whether you wish to commission a hand-painted study of an ancestral royal darbar, request a custom Pichwai,
+              Whether you wish to commission a hand-painted study of an ancestral royal Durbar, request a custom Pichwai,
               or memorialize a loved one in classical miniature style, Master Om Prakash Kumawat will paint a
               personalized masterpiece.
             </p>
@@ -1355,7 +1374,7 @@
             </div>
 
             <button type="submit" class="btn-modal-submit" style="background: var(--gold-dark);">
-              Submit Bespoke Commission Inquiry &rarr;
+              Submit Custom Commission Inquiry &rarr;
             </button>
           </form>
         </div>
