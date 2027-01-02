@@ -52,7 +52,7 @@
     },
     mughal: {
       img: 'images/home-school-mughal.jpg',
-      quote: '"Imperial durbar realism, single-hair squirrel brushwork, and 22K gold illumination."'
+      quote: '"Imperial Durbar realism, single-hair fine brush work, and 22K gold illumination."'
     },
     pahari: {
       img: 'images/home-art-priyanka-holi.jpg',
