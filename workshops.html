@@ -259,6 +259,46 @@
       color: #4a3820;
     }
 
+    .modal-confirm-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.55rem;
+      margin: 0.55rem 0 1rem;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      color: #3a2c1c;
+      cursor: pointer;
+    }
+    .modal-confirm-check input[type="checkbox"] {
+      margin-top: 0.18rem;
+      accent-color: #8c6d2d;
+      flex-shrink: 0;
+    }
+    /* Quick Student FAQ Grid */
+    .workshop-faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem 1.6rem;
+      margin-top: 0.9rem;
+    }
+    .workshop-faq-item h4 {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: #2b1f14;
+      margin: 0 0 0.2rem;
+    }
+    .workshop-faq-item p {
+      font-size: 0.84rem;
+      color: #5c4a38;
+      line-height: 1.5;
+      margin: 0;
+    }
+    @media (max-width: 760px) {
+      .workshop-faq-grid {
+        grid-template-columns: 1fr;
+      }
+    }
     /* Floating WhatsApp Quick-Chat Button */
     .wa-floating-btn {
       position: fixed;
@@ -742,7 +782,7 @@
           <div class="tier-body">
             <div class="tier-schedule-strip">
               <div><strong>Mode</strong>In-Person (Jaipur Studio)</div>
-              <div><strong>Teaching Language</strong>Hindi Only</div>
+              <div><strong>Language (Compulsory)</strong>Hindi Only</div>
               <div><strong>Attendance Rule</strong>20 Days / 30 Days Compulsory</div>
               <div><strong>Fee &amp; Materials</strong>Advance &bull; Kit ~₹30,000 Extra</div>
             </div>
@@ -800,7 +840,7 @@
           <div class="tier-body">
             <div class="tier-schedule-strip">
               <div><strong>Course Duration</strong>6 Months Compulsory</div>
-              <div><strong>Teaching Language</strong>Hindi Only</div>
+              <div><strong>Language (Compulsory)</strong>Hindi Only</div>
               <div><strong>Weekly Schedule</strong>Fri, Sat &amp; Sun (3 Days/Week)</div>
               <div><strong>Class Timing</strong>4:00 PM &ndash; 6:00 PM (2 Hours)</div>
             </div>
@@ -905,7 +945,7 @@
           <div class="workshop-step-card">
             <span class="workshop-step-num">STEP 02</span>
             <h4>Attend 3-Day Demo Classes</h4>
-            <p>Attend 3 demo sessions (conducted in <strong>Hindi only</strong>) to understand the teaching method, traditional tools, and miniature painting workflow before committing.</p>
+            <p>Attend 3 demo sessions (conducted strictly in <strong>Hindi only — compulsory</strong>) to understand the teaching method, traditional tools, and miniature painting workflow before committing.</p>
           </div>
           <div class="workshop-step-card">
             <span class="workshop-step-num">STEP 03</span>
@@ -920,13 +960,37 @@
         <span class="tier-badge" style="background: #8c6d2d; color: #ffffff; margin-bottom: 0.35rem;">Important Rules</span>
         <h3 id="policy-heading">Class Fee, Attendance &amp; Refund Policy</h3>
         <ul class="workshop-policy-grid">
-          <li><strong>Teaching Language:</strong> All online &amp; offline classes are taught in <strong>Hindi only</strong>.</li>
+          <li><strong>Hindi Language Compulsory:</strong> All online &amp; offline classes are taught in <strong>Hindi only</strong>. Students must be comfortable learning in Hindi.</li>
           <li><strong>Full Advance Payment:</strong> Complete tuition fee must be paid in advance before starting regular classes (official UPI / Bank details shared on WhatsApp).</li>
           <li><strong>No-Refund Policy:</strong> If a student leaves after attending <strong>4 regular classes</strong> following the demo classes, the fee will <strong>not be refunded</strong>.</li>
           <li><strong>Online Course Duration:</strong> Minimum <strong>6 months is compulsory</strong> for online students (Fri, Sat &amp; Sun &bull; 4:00 PM &ndash; 6:00 PM IST, 2 hrs/class).</li>
           <li><strong>Offline Attendance Rule:</strong> Attending at least <strong>20 days out of 30 days</strong> is compulsory for offline regular classes at Jaipur.</li>
           <li><strong>Demo &amp; Separate Materials:</strong> <strong>3-day demo class (₹500 registration fee)</strong>; natural colours, fine-hair brushes &amp; handmade Wasli paper charged separately (<strong>approx. ₹30,000</strong>).</li>
         </ul>
+      </section>
+
+      <!-- Quick Student Guide (Verified Info Only) -->
+      <section class="workshop-steps-panel" aria-labelledby="faq-heading">
+        <span class="tier-badge" style="margin-bottom: 0.35rem;">Good to Know</span>
+        <h3 id="faq-heading">Student Quick Guide</h3>
+        <div class="workshop-faq-grid">
+          <div class="workshop-faq-item">
+            <h4>What is the class language?</h4>
+            <p><strong>Hindi only (compulsory).</strong> All online and offline instruction is delivered in Hindi; there is currently no English-medium batch.</p>
+          </div>
+          <div class="workshop-faq-item">
+            <h4>How do I pay the fees?</h4>
+            <p>Enquire via the form or WhatsApp (<strong>+91 82399 33613</strong>). Official UPI / QR / Bank Transfer details are shared securely on WhatsApp; send your payment screenshot to confirm.</p>
+          </div>
+          <div class="workshop-faq-item">
+            <h4>How will online class links be shared?</h4>
+            <p>After your ₹500 demo registration (or regular fee confirmation), the live class link is shared directly on WhatsApp before your Friday&ndash;Sunday (4&ndash;6 PM) session.</p>
+          </div>
+          <div class="workshop-faq-item">
+            <h4>How do I confirm offline studio timings &amp; batch?</h4>
+            <p>Please confirm your exact daily batch timing and start date on WhatsApp before visiting our Jaipur studio (Plot No. 17, Gomati Vihar, Sirsi Road, Bindayaka).</p>
+          </div>
+        </div>
       </section>
 
       <!-- Featured Past University Workshop: ITM University, Gwalior (Sept–Oct 2025) -->
@@ -958,8 +1022,8 @@
 
       <!-- Workshop Gallery & Atmosphere (Click to Zoom) -->
       <div class="workshop-gallery-grid">
-        <div class="workshop-gallery-item" data-full-image="images/image2.jpeg" data-image-alt="Senior Artist Om Prakash Kumawat working with single-hair fine brush">
-          <img src="images/image2.jpeg" alt="Master Om Prakash painting with single-hair fine brush" loading="lazy">
+        <div class="workshop-gallery-item" data-full-image="images/workshop-op-studio-class.jpg" data-image-alt="Senior Artist Om Prakash Kumawat working with single-hair fine brush">
+          <img src="images/workshop-op-studio-class.jpg" alt="Master Om Prakash painting with single-hair fine brush" loading="lazy">
         </div>
         <div class="workshop-gallery-item" data-full-image="images/mineral-pigments-seashells.jpg" data-image-alt="Natural mineral stone pigments prepared in seashells">
           <img src="images/mineral-pigments-seashells.jpg" alt="Natural mineral pigments in seashells" loading="lazy">
@@ -1122,8 +1186,12 @@
           </select>
         </div>
         <div class="modal-policy-note">
-          <strong>Key Policy:</strong> Classes are taught in <strong>Hindi only</strong>. Official UPI / QR / Bank Transfer details are shared on WhatsApp. Full advance payment is required before regular classes begin; fee is non-refundable if a student leaves after 4 regular classes post-demo. Art materials are charged separately (~₹30,000).
+          <strong>Key Policy:</strong> Classes are taught in <strong>Hindi only (compulsory)</strong>. Official UPI / QR / Bank Transfer details are shared on WhatsApp. Full advance payment is required before regular classes begin; fee is non-refundable if a student leaves after 4 regular classes post-demo. Art materials are charged separately (~₹30,000).
         </div>
+        <label class="modal-confirm-check">
+          <input type="checkbox" required name="Hindi &amp; Policy Confirmation" value="Agreed">
+          <span>I confirm that I am comfortable learning in <strong>Hindi (compulsory)</strong> and agree to the advance payment &amp; no-refund policy.</span>
+        </label>
         <button type="submit" class="btn-modal-submit">Submit Registration Inquiry &rarr;</button>
       </form>
     </div>
