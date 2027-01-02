@@ -206,24 +206,43 @@
       box-shadow: 0 14px 32px rgba(20, 70, 40, 0.36);
       color: #ffffff;
     }
-    .timeline-meta-card {
-      background: #fdf8ee;
-      border: 1px solid rgba(191, 163, 106, 0.45);
-      border-left: 3px solid #8c6d2d;
-      border-radius: 8px;
-      padding: 1.35rem 1.45rem;
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 0.48rem 0.9rem;
-      font-size: 0.85rem;
-      line-height: 1.48;
-      color: var(--ink-soft);
-      box-shadow: var(--shadow-sm);
+    /* Single-Column Vertical Timeline (Zero Duplicate Meta Cards) */
+    .timeline-wrap--single {
+      max-width: 860px;
+      margin: 0 auto;
     }
-    .timeline-meta-card strong {
-      color: #2b1f14;
-      font-weight: 600;
-      white-space: nowrap;
+    .timeline-wrap--single::before {
+      left: 16px;
+      transform: none;
+    }
+    .timeline-wrap--single .timeline-node {
+      grid-template-columns: 1fr;
+      gap: 0;
+      padding-left: 44px;
+      margin-bottom: 1.75rem;
+      direction: ltr !important;
+    }
+    .timeline-wrap--single .timeline-node:last-child {
+      margin-bottom: 0;
+    }
+    .timeline-wrap--single .timeline-dot {
+      left: 16px;
+    }
+    /* Recognition 2-Column Highlight Pair */
+    .timeline-wrap--featured::before {
+      display: none;
+    }
+    .timeline-wrap--featured {
+      padding: 1rem 0 0;
+    }
+    .timeline-wrap--featured .timeline-node {
+      margin-bottom: 0;
+    }
+    .rec-highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.6rem;
+      margin-top: 2rem;
     }
     /* Section Sub-Headers & Jump Nav */
     .ach-jump-nav {
@@ -526,34 +545,34 @@
       .timeline-dot {
         left: 16px;
       }
+      .timeline-wrap--featured .timeline-node {
+        padding-left: 0;
+      }
+      .timeline-wrap--featured .timeline-dot {
+        display: none;
+      }
+      .rec-highlight-grid {
+        grid-template-columns: 1fr;
+      }
     }
     @media (max-width: 600px) {
-      .timeline-wrap::before {
+      .timeline-wrap::before,
+      .timeline-wrap--single::before {
         left: 12px;
       }
-      .timeline-node {
+      .timeline-node,
+      .timeline-wrap--single .timeline-node {
         padding-left: 34px;
-        margin-bottom: 2.2rem;
+        margin-bottom: 1.85rem;
       }
-      .timeline-dot {
+      .timeline-dot,
+      .timeline-wrap--single .timeline-dot {
         left: 12px;
         width: 1.15rem;
         height: 1.15rem;
       }
       .timeline-card {
         padding: 1.25rem 1.15rem;
-      }
-      .timeline-meta-card {
-        grid-template-columns: 1fr;
-        gap: 0.15rem;
-        padding: 1.1rem 1.05rem;
-      }
-      .timeline-meta-card strong {
-        white-space: normal;
-        margin-top: 0.4rem;
-      }
-      .timeline-meta-card strong:first-child {
-        margin-top: 0;
       }
       .pub-feature-banner {
         padding: 1.25rem 1.15rem;
@@ -703,7 +722,7 @@
           <p>Landmark sovereign installations, diplomatic state works, museum-scale acquisitions, and official certificates.</p>
         </div>
 
-        <div class="timeline-wrap" style="padding: 1.5rem 0 1rem;">
+        <div class="timeline-wrap timeline-wrap--featured">
           <!-- Recognition 1: Signature Masterwork (image7.jpeg — Maharaja Ranjit Singh Court Durbar) -->
           <div class="timeline-node">
             <div class="timeline-card">
@@ -719,41 +738,23 @@
               <span class="press-zoom-pill">Zoom Artwork</span>
             </div>
           </div>
+        </div>
 
-          <!-- Recognition 2: Rashtrapati Bhavan -->
-          <div class="timeline-node">
-            <div class="timeline-card">
-              <div class="timeline-year">Permanent Sovereign Collection</div>
-              <h3>Rashtrapati Bhavan Installation &bull; New Delhi</h3>
-              <p>
-                Traditional Indian miniature artworks by Senior Artist <strong>Om Prakash Kumawat</strong> selected for India&rsquo;s supreme sovereign residence (Central Hall &amp; Main Gallery, 2019&ndash;20).
-              </p>
-            </div>
-            <div class="timeline-dot"></div>
-            <div class="timeline-meta-card">
-              <strong>Institution:</strong><span>Rashtrapati Bhavan, New Delhi</span>
-              <strong>Location:</strong><span>Central Hall &amp; Main Gallery</span>
-              <strong>Period:</strong><span>2019 &ndash; 2020</span>
-              <strong>Artist:</strong><span>Om Prakash Kumawat (Senior Artist)</span>
-            </div>
+        <!-- Sovereign & National Institutional Highlights (Balanced 2-Column Row) -->
+        <div class="rec-highlight-grid">
+          <div class="timeline-card">
+            <div class="timeline-year">Permanent Sovereign Collection</div>
+            <h3>Rashtrapati Bhavan Installation &bull; New Delhi</h3>
+            <p>
+              Traditional Indian miniature artworks by Senior Artist <strong>Om Prakash Kumawat</strong> selected for India&rsquo;s supreme sovereign residence (Central Hall &amp; Main Gallery, 2019&ndash;20).
+            </p>
           </div>
-
-          <!-- Recognition 3: Prime Minister's Office (PMO) -->
-          <div class="timeline-node">
-            <div class="timeline-card">
-              <div class="timeline-year">National Institutional Work</div>
-              <h3>Prime Minister&rsquo;s Office (PMO) &bull; New Delhi</h3>
-              <p>
-                Main Gallery Dome artwork (2019) and traditional miniature works crafted with natural stone pigments and pure 22K Hilkari gold, alongside works showcased at <strong>Virasat-e-Khalsa</strong>.
-              </p>
-            </div>
-            <div class="timeline-dot"></div>
-            <div class="timeline-meta-card">
-              <strong>Institution:</strong><span>Prime Minister&rsquo;s Office (PMO), New Delhi</span>
-              <strong>Work:</strong><span>Main Gallery Dome &amp; Miniature Artworks</span>
-              <strong>Period:</strong><span>2019</span>
-              <strong>Also Featured:</strong><span>Virasat-e-Khalsa</span>
-            </div>
+          <div class="timeline-card">
+            <div class="timeline-year">National Institutional Work</div>
+            <h3>Prime Minister&rsquo;s Office (PMO) &bull; New Delhi</h3>
+            <p>
+              Main Gallery Dome artwork (2019) and traditional miniature works crafted with natural stone pigments and pure 22K Hilkari gold, alongside works showcased at <strong>Virasat-e-Khalsa</strong>.
+            </p>
           </div>
         </div>
 
@@ -811,9 +812,10 @@
           <p>Recent solo shows, institutional workshops, national art camps, and live demonstrations across India.</p>
         </div>
 
-        <div class="timeline-wrap" style="padding: 1.5rem 0 0;">
+        <div class="timeline-wrap timeline-wrap--single" style="padding: 1.5rem 0 0;">
           <!-- Exhibition 1: ITM University Gwalior (Sept–Oct 2025) -->
           <div class="timeline-node">
+            <div class="timeline-dot"></div>
             <div class="timeline-card">
               <div class="timeline-year">September&ndash;October 2025 &bull; University Workshop</div>
               <h3>ITM University, Gwalior &amp; Book Cover &ldquo;लोहिया के राम&rdquo;</h3>
@@ -821,37 +823,23 @@
                 Participated as a creative group member in creating traditional miniature painting at <strong>ITM University, Gwalior, M.P.</strong> and received an official Certificate signed by Chancellor <strong>Ruchi Singh</strong>. The <em>Ram, Lakshman &amp; Shabari</em> miniature painted here was published on the cover of <strong>&ldquo;लोहिया के राम&rdquo;</strong>.
               </p>
             </div>
-            <div class="timeline-dot"></div>
-            <div class="timeline-meta-card">
-              <strong>Venue:</strong><span>ITM University, Gwalior, Madhya Pradesh</span>
-              <strong>Period:</strong><span>September &ndash; October 2025</span>
-              <strong>Activity:</strong><span>Miniature Painting Workshop (Creative Group)</span>
-              <strong>Recognition:</strong><span>Certificate signed by Chancellor Ruchi Singh</span>
-              <strong>Publication:</strong><span>Cover of book &ldquo;लोहिया के राम&rdquo;</span>
-            </div>
           </div>
 
           <!-- Exhibition 2: Solo Show — Mandapo, Fort, Mumbai (24 Oct–2 Nov 2025) -->
           <div class="timeline-node">
+            <div class="timeline-dot"></div>
             <div class="timeline-card">
               <div class="timeline-year">24 October&ndash;2 November 2025 &bull; 10 Days</div>
               <h3>&ldquo;The Breath of Lineage&rdquo; &mdash; Solo Exhibition, Mumbai</h3>
               <p>
-                A solo exhibition of traditional miniature works by <strong>Om Prakash Kumawat</strong> curated by eminent artist and art critic <strong>Padma Shri Vijay Sharma</strong>, celebrating India&rsquo;s artistic ancestry.
+                A solo exhibition of traditional miniature works by <strong>Om Prakash Kumawat</strong> at <strong>Mandapo, Fort, Mumbai</strong>, curated by eminent artist and art critic <strong>Padma Shri Vijay Sharma</strong>, celebrating India&rsquo;s artistic ancestry.
               </p>
-            </div>
-            <div class="timeline-dot"></div>
-            <div class="timeline-meta-card">
-              <strong>Venue:</strong><span>Mandapo, Fort, Mumbai</span>
-              <strong>Dates:</strong><span>24 October &ndash; 2 November 2025</span>
-              <strong>Duration:</strong><span>10 Days</span>
-              <strong>Curated By:</strong><span>Padma Shri Vijay Sharma (Artist &amp; Art Critic)</span>
-              <strong>Format:</strong><span>Solo Miniature Art Exhibition</span>
             </div>
           </div>
 
           <!-- Exhibition 3: AIM Gallery, Chandigarh (13–20 May 2026) -->
           <div class="timeline-node">
+            <div class="timeline-dot"></div>
             <div class="timeline-card">
               <div class="timeline-year">13&ndash;20 May 2026 &bull; 8 Days</div>
               <h3>AIM Gallery, Sector-21, Chandigarh</h3>
@@ -859,49 +847,29 @@
                 Featured exhibition <strong>&ldquo;Indian Miniature School of Art Experiential&rdquo;</strong> at <strong>AIM Gallery (Art &bull; Ink &bull; Musings), Sector-21, Chandigarh</strong>, inviting visitors and collectors to experience traditional Indian miniature artistry firsthand.
               </p>
             </div>
-            <div class="timeline-dot"></div>
-            <div class="timeline-meta-card">
-              <strong>Venue:</strong><span>AIM Gallery (Art &bull; Ink &bull; Musings), Sector-21, Chandigarh</span>
-              <strong>Dates:</strong><span>13 &ndash; 20 May 2026</span>
-              <strong>Duration:</strong><span>8 Days</span>
-              <strong>Title:</strong><span>Indian Miniature School of Art Experiential</span>
-            </div>
           </div>
 
           <!-- Exhibition 4: Kala Manthan (Season 4), Dehradun (20–24 June 2026) -->
           <div class="timeline-node">
+            <div class="timeline-dot"></div>
             <div class="timeline-card">
               <div class="timeline-year">20&ndash;24 June 2026 &bull; 5 Days</div>
               <h3>Kala Manthan (Season 4), Dehradun</h3>
               <p>
-                Represented Jaipur at the national visual art exhibition and art camp organized by <strong>Kala Charcha Trust Parivar</strong> and <strong>Chitra International Art Gallery, Dehradun</strong>. Honoured young student painting competition winners on International Yoga Day to encourage emerging talent.
+                Represented Jaipur at the national visual art exhibition and art camp organized by <strong>Kala Charcha Trust Parivar</strong> and <strong>Chitra International Art Gallery, Dehradun, Uttarakhand</strong>. Honoured young student painting competition winners on International Yoga Day to encourage emerging talent.
               </p>
-            </div>
-            <div class="timeline-dot"></div>
-            <div class="timeline-meta-card">
-              <strong>Venue:</strong><span>Dehradun, Uttarakhand</span>
-              <strong>Dates:</strong><span>20 &ndash; 24 June 2026</span>
-              <strong>Duration:</strong><span>5 Days</span>
-              <strong>Organizers:</strong><span>Kala Charcha Trust Parivar &amp; Chitra International Art Gallery</span>
-              <strong>Contribution:</strong><span>Exhibition &amp; awarding young student artists</span>
             </div>
           </div>
 
           <!-- Exhibition 5: The Kunj, Vasant Kunj, New Delhi (December 2026) -->
           <div class="timeline-node">
+            <div class="timeline-dot"></div>
             <div class="timeline-card">
               <div class="timeline-year">December 2026 &bull; 1 Week</div>
               <h3>&ldquo;The Week on Kala Manch&rdquo; &mdash; The Kunj, New Delhi</h3>
               <p>
-                Featured live exhibition and miniature painting demonstration by <strong>Om Prakash Kumawat</strong> at <strong>The Kunj, Vasant Kunj, New Delhi</strong>, introducing traditional Jaipur brushwork directly to visitors and collectors.
+                Featured live exhibition and miniature painting demonstration by <strong>Om Prakash Kumawat</strong> at <strong>The Kunj, 8 Nelson Mandela Marg, Pocket 4, Sector C, Vasant Kunj, New Delhi &ndash; 110070</strong>, introducing traditional Jaipur brushwork directly to visitors and collectors.
               </p>
-            </div>
-            <div class="timeline-dot"></div>
-            <div class="timeline-meta-card">
-              <strong>Venue:</strong><span>The Kunj, 8 Nelson Mandela Marg, Pocket 4, Sector C, Vasant Kunj, New Delhi &ndash; 110070</span>
-              <strong>Month:</strong><span>December 2026</span>
-              <strong>Duration:</strong><span>1 Week (&ldquo;The Week on Kala Manch&rdquo;)</span>
-              <strong>Activity:</strong><span>Miniature Art Showcase &amp; Live Demonstration</span>
             </div>
           </div>
         </div>
