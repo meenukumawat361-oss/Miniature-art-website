@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OP &amp; PRIYANKA KUMAWAT Miniature Art">
   <meta property="og:title" content="Workshops &amp; Classes — Traditional Miniature Art Masterclasses | OP &amp; PRIYANKA KUMAWAT">
-  <meta property="og:description" content="Online and Offline traditional Indian miniature painting classes with Senior Artist Om Prakash Kumawat. 3-day demo class (₹500), monthly offline Jaipur classes (₹20,000) &amp; 6-month online classes (₹15,000/month).">
+  <meta property="og:description" content="Online and Offline traditional Indian miniature painting classes in Hindi only with Senior Artist Om Prakash Kumawat. 3-day demo class (₹500), monthly offline Jaipur classes (₹20,000) &amp; 6-month online classes (₹15,000/month).">
   <meta property="og:image" content="images/op-og-share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
   <meta name="twitter:image" content="images/op-og-share.jpg">
   <title>Workshops &amp; Classes — Traditional Miniature Art Masterclasses | OP &amp; PRIYANKA KUMAWAT</title>
   <meta name="description"
-    content="Online and Offline traditional Indian miniature painting classes with Senior Artist Om Prakash Kumawat. 3-day demo class (₹500), monthly offline Jaipur classes (₹20,000) &amp; 6-month online classes (₹15,000/month).">
+    content="Online and Offline traditional Indian miniature painting classes in Hindi only with Senior Artist Om Prakash Kumawat. 3-day demo class (₹500), monthly offline Jaipur classes (₹20,000) &amp; 6-month online classes (₹15,000/month).">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -330,17 +330,148 @@
     }
 
     .workshop-gallery-item {
+      position: relative;
       border-radius: 8px;
       overflow: hidden;
-      border: 1px solid var(--gold-border);
-      background: var(--bg-card);
+      border: 1px solid rgba(191, 163, 106, 0.5);
+      background: #f6f0e3;
+      padding: 0.55rem;
+      aspect-ratio: 4 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .workshop-gallery-item:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+      box-shadow: var(--shadow-md);
     }
 
     .workshop-gallery-item img {
       width: 100%;
-      height: 260px;
-      object-fit: cover;
+      height: 100%;
+      object-fit: contain;
       display: block;
+      border-radius: 4px;
+    }
+
+    /* 3-Step Registration & Fee Payment Strip */
+    .workshop-steps-panel {
+      background: #f8f2e7;
+      border: 1px solid rgba(191, 163, 106, 0.42);
+      border-radius: 10px;
+      padding: clamp(1.5rem, 2.8vw, 2.1rem);
+      margin-bottom: 2.2rem;
+    }
+
+    .workshop-steps-panel h3 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+      font-weight: 600;
+      color: #2b1f14;
+      margin: 0.2rem 0 1.15rem;
+      line-height: 1.2;
+    }
+
+    .workshop-steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.2rem;
+    }
+
+    .workshop-step-card {
+      background: #fdf8ee;
+      border: 1px solid rgba(191, 163, 106, 0.36);
+      border-top: 2px solid #9d7d3d;
+      border-radius: 6px;
+      padding: 1.15rem 1.1rem;
+    }
+
+    .workshop-step-num {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #8c6d2d;
+      margin-bottom: 0.35rem;
+    }
+
+    .workshop-step-card h4 {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #2b1f14;
+      margin: 0 0 0.35rem;
+      line-height: 1.25;
+    }
+
+    .workshop-step-card p {
+      font-size: 0.84rem;
+      color: #5c4a38;
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    .workshop-address-note {
+      font-size: 0.82rem;
+      color: #5c4a38;
+      background: #f6f0e3;
+      border-left: 3px solid #8c6d2d;
+      border-radius: 4px;
+      padding: 0.65rem 0.85rem;
+      line-height: 1.48;
+    }
+
+    /* Styled Lightbox Dialog */
+    dialog.artwork-lightbox {
+      border: 1px solid rgba(212, 175, 102, 0.55);
+      border-radius: 10px;
+      background: #141a16;
+      padding: 1rem;
+      max-width: min(94vw, 1000px);
+      max-height: 92vh;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65);
+      margin: auto;
+      overflow: visible;
+    }
+    dialog.artwork-lightbox::backdrop {
+      background: rgba(12, 16, 13, 0.86);
+      backdrop-filter: blur(4px);
+    }
+    dialog.artwork-lightbox img {
+      display: block;
+      max-width: 100%;
+      max-height: 82vh;
+      width: auto;
+      height: auto;
+      margin: 0 auto;
+      border-radius: 4px;
+      background: #f6f0e3;
+    }
+    .lightbox-close-btn {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid rgba(212, 175, 102, 0.7);
+      background: #2b1f14;
+      color: #f3dc9e;
+      font-size: 1.5rem;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox-close-btn:hover {
+      background: #8c6d2d;
+      color: #ffffff;
     }
 
     /* Past University Workshop & Book Cover Feature */
@@ -405,14 +536,15 @@
       }
 
       .workshop-gallery-item:last-child img {
-        height: 280px;
+        height: 100%;
       }
     }
 
     @media (max-width: 860px) {
       .workshop-tier-grid,
       .workshop-info-grid,
-      .workshop-policy-grid {
+      .workshop-policy-grid,
+      .workshop-steps-grid {
         grid-template-columns: 1fr;
       }
     }
@@ -450,7 +582,7 @@
 
       .workshop-gallery-item img,
       .workshop-gallery-item:last-child img {
-        height: 220px;
+        height: 100%;
       }
 
       .tier-schedule-strip {
@@ -610,9 +742,9 @@
           <div class="tier-body">
             <div class="tier-schedule-strip">
               <div><strong>Mode</strong>In-Person (Jaipur Studio)</div>
-              <div><strong>Fee Plan</strong>Monthly &bull; Paid in Advance</div>
+              <div><strong>Teaching Language</strong>Hindi Only</div>
               <div><strong>Attendance Rule</strong>20 Days / 30 Days Compulsory</div>
-              <div><strong>Art Materials</strong>Separate (~₹30,000)</div>
+              <div><strong>Fee &amp; Materials</strong>Advance &bull; Kit ~₹30,000 Extra</div>
             </div>
             <div class="curriculum-list">
               <div class="curriculum-item">
@@ -640,7 +772,10 @@
                 <span><strong>Traditional Gold Work:</strong> Applying authentic 22K <em>Hilkari</em> gold detailing and fine finishing.</span>
               </div>
             </div>
-            <div style="margin-top: auto; padding-top: 1.5rem;">
+            <div class="workshop-address-note">
+              <strong style="color:#2b1f14;">Jaipur Atelier Address:</strong> Plot No. 17, Gomati Vihar, Sirsi Road, Bindayaka, Jaipur, Rajasthan &ndash; 302012
+            </div>
+            <div style="margin-top: auto; padding-top: 1rem;">
               <button type="button" class="btn-hero-explore" style="width: 100%; justify-content: center;"
                 data-action="open-workshop-modal">
                 Book 3-Day Demo / Enrol Offline &rarr;
@@ -665,9 +800,9 @@
           <div class="tier-body">
             <div class="tier-schedule-strip">
               <div><strong>Course Duration</strong>6 Months Compulsory</div>
-              <div><strong>Weekly Schedule</strong>3 Days &bull; Fri, Sat &amp; Sun</div>
+              <div><strong>Teaching Language</strong>Hindi Only</div>
+              <div><strong>Weekly Schedule</strong>Fri, Sat &amp; Sun (3 Days/Week)</div>
               <div><strong>Class Timing</strong>4:00 PM &ndash; 6:00 PM (2 Hours)</div>
-              <div><strong>Art Materials</strong>Separate (~₹30,000)</div>
             </div>
             <div class="curriculum-list">
               <div class="curriculum-item">
@@ -757,17 +892,40 @@
         </div>
       </div>
 
+      <!-- How to Register & Pay Fees (3-Step Flow) -->
+      <section class="workshop-steps-panel" aria-labelledby="payment-steps-heading">
+        <span class="tier-badge" style="margin-bottom: 0.35rem;">Simple Admission Process</span>
+        <h3 id="payment-steps-heading">How to Register &amp; Pay Fees</h3>
+        <div class="workshop-steps-grid">
+          <div class="workshop-step-card">
+            <span class="workshop-step-num">STEP 01</span>
+            <h4>Book 3-Day Demo (₹500)</h4>
+            <p>Submit the registration form or message us on WhatsApp (<strong>+91 82399 33613</strong>). Official <strong>UPI / QR / Bank Transfer</strong> details are shared directly on WhatsApp — send the payment screenshot to confirm your demo slot.</p>
+          </div>
+          <div class="workshop-step-card">
+            <span class="workshop-step-num">STEP 02</span>
+            <h4>Attend 3-Day Demo Classes</h4>
+            <p>Attend 3 demo sessions (conducted in <strong>Hindi only</strong>) to understand the teaching method, traditional tools, and miniature painting workflow before committing.</p>
+          </div>
+          <div class="workshop-step-card">
+            <span class="workshop-step-num">STEP 03</span>
+            <h4>Complete Registration &amp; Advance Fee</h4>
+            <p>Pay the full tuition fee in advance (plus separate material kit charges if taking the kit) via UPI / Bank Transfer, share the screenshot on WhatsApp, and begin regular classes.</p>
+          </div>
+        </div>
+      </section>
+
       <!-- Important Payment, Attendance & Refund Policy -->
       <section class="workshop-policy-panel" aria-labelledby="policy-heading">
         <span class="tier-badge" style="background: #8c6d2d; color: #ffffff; margin-bottom: 0.35rem;">Important Rules</span>
         <h3 id="policy-heading">Class Fee, Attendance &amp; Refund Policy</h3>
         <ul class="workshop-policy-grid">
-          <li><strong>Full Advance Payment:</strong> Complete tuition fee must be paid in advance before starting regular classes.</li>
+          <li><strong>Teaching Language:</strong> All online &amp; offline classes are taught in <strong>Hindi only</strong>.</li>
+          <li><strong>Full Advance Payment:</strong> Complete tuition fee must be paid in advance before starting regular classes (official UPI / Bank details shared on WhatsApp).</li>
           <li><strong>No-Refund Policy:</strong> If a student leaves after attending <strong>4 regular classes</strong> following the demo classes, the fee will <strong>not be refunded</strong>.</li>
-          <li><strong>Online Course Duration:</strong> A minimum of <strong>6 months is compulsory</strong> for online students (Fri, Sat &amp; Sun &bull; 4:00 PM &ndash; 6:00 PM, 2 hrs/class).</li>
-          <li><strong>Offline Attendance Rule:</strong> Attending at least <strong>20 days out of 30 days</strong> is compulsory for offline regular classes.</li>
-          <li><strong>Demo &amp; Registration:</strong> <strong>3-day demo class (₹500 registration fee)</strong>; formal course registration is required afterward to continue.</li>
-          <li><strong>Separate Material Charges:</strong> Natural colours, fine-hair brushes &amp; handmade Wasli paper are charged separately (<strong>approx. ₹30,000</strong>).</li>
+          <li><strong>Online Course Duration:</strong> Minimum <strong>6 months is compulsory</strong> for online students (Fri, Sat &amp; Sun &bull; 4:00 PM &ndash; 6:00 PM IST, 2 hrs/class).</li>
+          <li><strong>Offline Attendance Rule:</strong> Attending at least <strong>20 days out of 30 days</strong> is compulsory for offline regular classes at Jaipur.</li>
+          <li><strong>Demo &amp; Separate Materials:</strong> <strong>3-day demo class (₹500 registration fee)</strong>; natural colours, fine-hair brushes &amp; handmade Wasli paper charged separately (<strong>approx. ₹30,000</strong>).</li>
         </ul>
       </section>
 
@@ -798,15 +956,15 @@
         </div>
       </section>
 
-      <!-- Workshop Gallery & Atmosphere -->
+      <!-- Workshop Gallery & Atmosphere (Click to Zoom) -->
       <div class="workshop-gallery-grid">
-        <div class="workshop-gallery-item">
+        <div class="workshop-gallery-item" data-full-image="images/image2.jpeg" data-image-alt="Senior Artist Om Prakash Kumawat working with single-hair fine brush">
           <img src="images/image2.jpeg" alt="Master Om Prakash painting with single-hair fine brush" loading="lazy">
         </div>
-        <div class="workshop-gallery-item">
-          <img src="images/image5.jpeg" alt="Natural pigments in seashells" loading="lazy">
+        <div class="workshop-gallery-item" data-full-image="images/mineral-pigments-seashells.jpg" data-image-alt="Natural mineral stone pigments prepared in seashells">
+          <img src="images/mineral-pigments-seashells.jpg" alt="Natural mineral pigments in seashells" loading="lazy">
         </div>
-        <div class="workshop-gallery-item">
+        <div class="workshop-gallery-item" data-full-image="images/image1.jpeg" data-image-alt="Inside the Jaipur miniature art studio and teaching space">
           <img src="images/image1.jpeg" alt="Studio space in Jaipur" loading="lazy">
         </div>
       </div>
@@ -951,6 +1109,8 @@
       <form id="workshop-form">
         <div class="form-group"><label>Student Name</label><input type="text" class="form-control" required
             placeholder="Full Name"></div>
+        <div class="form-group"><label>WhatsApp / Phone Number</label><input type="tel" class="form-control" required
+            placeholder="e.g. +91 98XXX XXXXX"></div>
         <div class="form-group"><label>Email Address</label><input type="email" class="form-control" required
             placeholder="name@domain.com"></div>
         <div class="form-group">
@@ -962,7 +1122,7 @@
           </select>
         </div>
         <div class="modal-policy-note">
-          <strong>Key Policy:</strong> Full payment is required in advance. Fee is non-refundable if a student leaves after 4 regular classes post-demo. Art materials (natural colours, fine-hair brushes &amp; handmade Wasli paper) are charged separately (~₹30,000).
+          <strong>Key Policy:</strong> Classes are taught in <strong>Hindi only</strong>. Official UPI / QR / Bank Transfer details are shared on WhatsApp. Full advance payment is required before regular classes begin; fee is non-refundable if a student leaves after 4 regular classes post-demo. Art materials are charged separately (~₹30,000).
         </div>
         <button type="submit" class="btn-modal-submit">Submit Registration Inquiry &rarr;</button>
       </form>
@@ -1027,7 +1187,35 @@
     <span>WhatsApp</span>
   </a>
 
+  <!-- Lightbox Modal for Workshop Gallery -->
+  <dialog class="artwork-lightbox" id="artwork-lightbox" aria-label="Workshop photo zoom view">
+    <button type="button" class="lightbox-close-btn" aria-label="Close zoom view" onclick="this.closest('dialog').close();">&times;</button>
+    <img src="" alt="">
+  </dialog>
+
   <script src="navbar.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const lightbox = document.getElementById('artwork-lightbox');
+      if (!lightbox) return;
+      const lightboxImg = lightbox.querySelector('img');
+      document.querySelectorAll('[data-full-image]').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const src = this.getAttribute('data-full-image');
+          const alt = this.getAttribute('data-image-alt') || 'Workshop Studio Photo';
+          if (src && lightboxImg) {
+            lightboxImg.src = src;
+            lightboxImg.alt = alt;
+            if (typeof lightbox.showModal === 'function') lightbox.showModal();
+            else lightbox.setAttribute('open', '');
+          }
+        });
+      });
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) lightbox.close();
+      });
+    });
+  </script>
 </body>
 
 </html>
