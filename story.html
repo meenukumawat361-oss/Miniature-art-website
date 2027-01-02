@@ -157,6 +157,37 @@
       overflow: hidden;
     }
 
+    .story-hero-section .section-container {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Background SVG Watermarks — absolute so they NEVER push content down */
+    .story-bg-watermark {
+      position: absolute;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.06;
+    }
+
+    .story-bg-watermark img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .story-bg-watermark.watermark-buta-left {
+      top: 1.5rem;
+      left: -40px;
+      width: 220px;
+    }
+
+    .story-bg-watermark.watermark-lotus-topright {
+      top: 1.5rem;
+      right: -30px;
+      width: 200px;
+    }
+
     .story-hero-section::before {
       content: "";
       position: absolute;
@@ -489,24 +520,16 @@
       position: relative;
     }
 
-    .artist-portrait-frame img {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 1 / 1;
-      object-fit: cover;
-      object-position: center 45%;
-      background: #f7f3eb;
-      display: block;
-      border-radius: 2px;
-    }
-
+    .artist-portrait-frame img,
     .artist-portrait-frame img.artist-portrait-full {
       width: 100%;
       height: auto;
-      aspect-ratio: 1 / 1;
-      object-fit: cover;
-      object-position: center top;
+      aspect-ratio: 3 / 4;
+      object-fit: contain;
+      object-position: center center;
       background: #f7f3eb;
+      display: block;
+      border-radius: 2px;
     }
 
     /* Compact stacked 2-inset row to keep both artist cards visually balanced */
