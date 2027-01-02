@@ -2332,6 +2332,13 @@ ul, ol {
   .gallery-art-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .gallery-art-grid > .gallery-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    max-width: 460px;
+    width: 100%;
+    margin: 0 auto;
+  }
   
   .footer-grid {
     grid-template-columns: 1fr 1fr;
@@ -3335,6 +3342,74 @@ ul, ol {
 
   .card-meta {
     padding: 1.15rem;
+  }
+
+  .modal-box {
+    padding: 1.35rem 1.15rem;
+    max-width: calc(100vw - 1.2rem);
+    max-height: 92vh;
+    overflow-y: auto;
+  }
+
+  .mobile-drawer {
+    width: min(88vw, 340px);
+  }
+}
+
+/* Tablet Portrait/Landscape (641px – 1024px): crisp balanced typography & touch spacing */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .modal-box {
+    max-width: min(90vw, 560px);
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .btn-gold-solid,
+  .btn-gold-outline,
+  .btn-hero-explore,
+  .btn-card-whatsapp,
+  .btn-acquire {
+    min-height: 42px;
+  }
+}
+
+/* Ensure all gallery grids return cleanly to 1 column on phones */
+@media (max-width: 640px) {
+  .gallery-art-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-art-grid > .gallery-card:last-child:nth-child(odd) {
+    grid-column: auto;
+    max-width: 100%;
+  }
+
+  .modal-box {
+    padding: 1.45rem 1.2rem;
+    max-width: calc(100vw - 1.5rem);
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .stats-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}
+
+/* Very small phones (≤ 380px): prevent squeezed 2-col stats */
+@media (max-width: 380px) {
+  .stats-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-name {
+    font-size: 0.72rem !important;
+    letter-spacing: 0.03em !important;
+  }
+
+  .brand-subline {
+    font-size: 0.5rem !important;
   }
 }
 

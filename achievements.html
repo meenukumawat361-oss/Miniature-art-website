@@ -512,18 +512,66 @@
     }
     @media (max-width: 860px) {
       .timeline-wrap::before {
-        left: 20px;
+        left: 16px;
       }
       .timeline-node {
         grid-template-columns: 1fr;
-        padding-left: 50px;
+        gap: 1.25rem;
+        padding-left: 42px;
         direction: ltr !important;
       }
       .timeline-node:nth-child(even) {
         direction: ltr !important;
       }
       .timeline-dot {
-        left: 20px;
+        left: 16px;
+      }
+    }
+    @media (max-width: 600px) {
+      .timeline-wrap::before {
+        left: 12px;
+      }
+      .timeline-node {
+        padding-left: 34px;
+        margin-bottom: 2.2rem;
+      }
+      .timeline-dot {
+        left: 12px;
+        width: 1.15rem;
+        height: 1.15rem;
+      }
+      .timeline-card {
+        padding: 1.25rem 1.15rem;
+      }
+      .timeline-meta-card {
+        grid-template-columns: 1fr;
+        gap: 0.15rem;
+        padding: 1.1rem 1.05rem;
+      }
+      .timeline-meta-card strong {
+        white-space: normal;
+        margin-top: 0.4rem;
+      }
+      .timeline-meta-card strong:first-child {
+        margin-top: 0;
+      }
+      .pub-feature-banner {
+        padding: 1.25rem 1.15rem;
+        justify-content: center;
+        text-align: center;
+      }
+      .press-card-body {
+        padding: 1.25rem 1.15rem;
+      }
+      dialog.artwork-lightbox {
+        padding: 0.55rem;
+        max-width: 96vw;
+      }
+      .lightbox-close-btn {
+        top: 0.4rem;
+        right: 0.4rem;
+        width: 34px;
+        height: 34px;
       }
     }
   </style>
