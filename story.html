@@ -246,17 +246,6 @@
       margin-bottom: 2.2rem;
     }
 
-    .hero-story-narrative {
-      margin-bottom: 2.2rem;
-    }
-
-    .hero-story-narrative p {
-      font-size: 1.02rem;
-      color: var(--ink-soft);
-      line-height: 1.8;
-      margin-bottom: 1.1rem;
-    }
-
     .story-hero-section .story-artist-name {
       color: var(--ink-rich);
       font-weight: 600;
@@ -396,37 +385,6 @@
       border-radius: 2px;
     }
 
-    .hero-floating-quote {
-      position: absolute;
-      bottom: -1.8rem;
-      left: -2rem;
-      max-width: 340px;
-      background: var(--bg-card);
-      border: 1px solid var(--gold-border);
-      border-left: 4px solid var(--gold);
-      padding: 1.25rem 1.4rem;
-      border-radius: var(--radius-sm);
-      box-shadow: var(--shadow-card);
-    }
-
-    .hero-floating-quote p {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 0.98rem;
-      color: var(--ink-rich);
-      line-height: 1.5;
-      margin-bottom: 0.4rem;
-    }
-
-    .hero-floating-quote span {
-      font-family: var(--font-sans);
-      font-size: 0.72rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--gold-dark);
-    }
-
     .hero-zoom-badge {
       position: absolute;
       top: 1.8rem;
@@ -551,82 +509,6 @@
       .artist-insets-row-2 {
         grid-template-columns: 1fr;
       }
-    }
-
-    /* Editorial Archival Placeholder for Priyanka Kumawat */
-    .archival-placeholder-frame {
-      width: 100%;
-      height: 440px;
-      background: linear-gradient(145deg, #fdfbf7 0%, #f3eee3 100%);
-      border: 2px solid var(--gold-border);
-      border-radius: 2px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 2.2rem;
-      position: relative;
-      box-shadow: inset 0 0 40px rgba(197, 160, 89, 0.08);
-    }
-
-    .archival-placeholder-frame::before {
-      content: "";
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      right: 10px;
-      bottom: 10px;
-      border: 1px solid rgba(197, 160, 89, 0.35);
-      pointer-events: none;
-    }
-
-    .archival-emblem-svg {
-      width: 72px;
-      height: 72px;
-      margin-bottom: 1.2rem;
-      opacity: 0.9;
-    }
-
-    .archival-label-tag {
-      font-family: var(--font-display);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--gold-dark);
-      margin-bottom: 0.5rem;
-    }
-
-    .archival-name-title {
-      font-family: var(--font-serif);
-      font-size: 1.8rem;
-      font-weight: 500;
-      color: var(--ink-rich);
-      margin-bottom: 0.35rem;
-      letter-spacing: -0.01em;
-    }
-
-    .archival-desig-sub {
-      font-size: 0.82rem;
-      color: var(--rust-dark);
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-bottom: 1rem;
-    }
-
-    .archival-meta-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.35rem 0.85rem;
-      background: rgba(197, 160, 89, 0.15);
-      border: 1px solid var(--gold-border);
-      border-radius: var(--radius-pill);
-      font-size: 0.73rem;
-      color: var(--ink-soft);
-      font-family: var(--font-sans);
     }
 
     .artist-visual-inset {
@@ -976,12 +858,6 @@
         margin: 0 auto;
       }
 
-      .hero-floating-quote {
-        position: static;
-        margin-top: 1.2rem;
-        max-width: 100%;
-      }
-
       .artist-profile-card,
       .artist-profile-card.reverse-grid {
         grid-template-columns: 1fr;
@@ -998,29 +874,6 @@
         border-bottom: 1px solid var(--line);
       }
 
-      .heritage-intro-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .techniques-grid-4 {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .generations-dialogue-wrap {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-      }
-
-      .generations-dialogue-wrap::after {
-        display: none;
-      }
-
-      .generational-harmony-bar {
-        grid-template-columns: 1fr;
-        gap: 1.2rem;
-        padding: 2rem;
-      }
-
       .vision-pillars-grid {
         grid-template-columns: 1fr;
       }
@@ -1034,18 +887,6 @@
 
       .hero-metric-item:nth-child(2) {
         border-right: none;
-      }
-
-      .techniques-grid-4 {
-        grid-template-columns: 1fr;
-      }
-
-      .school-folio-card {
-        width: 300px;
-      }
-
-      .archival-placeholder-frame {
-        height: 360px;
       }
     }
 
@@ -1363,8 +1204,10 @@
           Worldwide Shipping
         </span>
         <span class="top-bar-separator">|</span>
-        <a href="mailto:priyankakumawat8091@gmail.com" style="color: var(--gold-light);">✉
-          priyankakumawat8091@gmail.com</a>
+          <a href="mailto:priyankakumawat8091@gmail.com" style="color: var(--gold-light); display: inline-flex; align-items: center; gap: 0.35rem;">
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="22,6 12,13 2,6"></polyline></svg>
+            priyankakumawat8091@gmail.com
+          </a>
         <span class="top-bar-separator">|</span>
         <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer"
           style="color: #25D366; font-weight: 600; display: inline-flex; align-items: center; gap: 0.35rem;">
@@ -1579,15 +1422,28 @@
                 </div>
               </div>
 
-              <!-- Artwork Inset -->
-              <div class="artist-visual-inset" data-full-image="images/image7.jpeg"
-                data-image-alt="Monumental Court Chronicle: Grand Royal Durbar painted with pure 22K Hilkari gold">
-                <div class="inset-img-wrap">
-                  <img src="images/image7.jpeg" alt="Monumental Court Chronicle miniature painting" loading="lazy">
+              <!-- Balanced 2-Column Craft Insets (Zero Cross-Page Repeat) -->
+              <div class="artist-insets-row-2">
+                <div class="artist-visual-inset" data-full-image="images/hilkari-22k-gold-cups.jpg"
+                  data-image-alt="Pure 22K Hilkari liquid gold cups prepared in the Jaipur atelier">
+                  <div class="inset-img-wrap">
+                    <img src="images/hilkari-22k-gold-cups.jpg" alt="22K Hilkari gold cups prepared by hand" loading="lazy">
+                  </div>
+                  <div class="artist-visual-inset-text">
+                    <h5>22K Hilkari Gold</h5>
+                    <p>Hand-prepared gold illumination cups.</p>
+                  </div>
                 </div>
-                <div class="artist-visual-inset-text">
-                  <h5>Monumental Court Chronicle</h5>
-                  <p>Grand Durbar with 22K Hilkari gold leaf on antique Wasli &bull; Complete original artwork.</p>
+
+                <div class="artist-visual-inset" data-full-image="images/mineral-pigments-seashells.jpg"
+                  data-image-alt="Natural mineral stone pigments ground and stored in seashells">
+                  <div class="inset-img-wrap">
+                    <img src="images/mineral-pigments-seashells.jpg" alt="Natural stone pigments in seashells" loading="lazy">
+                  </div>
+                  <div class="artist-visual-inset-text">
+                    <h5>Natural Stone Pigments</h5>
+                    <p>Mineral colours stored in seashells.</p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1976,7 +1832,8 @@
           <div style="margin-top: 1.4rem; display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.84rem;">
             <a href="mailto:priyankakumawat8091@gmail.com"
               style="color: var(--gold-light); display: inline-flex; align-items: center; gap: 0.45rem;">
-              <span>✉</span> priyankakumawat8091@gmail.com
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="22,6 12,13 2,6"></polyline></svg>
+              priyankakumawat8091@gmail.com
             </a>
             <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; align-items: center;">
               <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer"
@@ -1990,7 +1847,8 @@
               </a>
               <a href="tel:+918209399076"
                 style="color: #dfc38a; display: inline-flex; align-items: center; gap: 0.35rem;">
-                <span>📞 Call:</span> +91 82093 99076
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span>Call:</span> +91 82093 99076
               </a>
             </div>
             <div
@@ -2047,38 +1905,8 @@
   </footer>
 
   <!-- ========================================================================
-       MODALS, DRAWERS & LIGHTBOX
+       MODALS & LIGHTBOX
        ======================================================================== -->
-  <!-- Collector Bag Drawer -->
-  <div class="collector-drawer-backdrop" id="collector-drawer-backdrop" aria-hidden="true">
-    <div class="collector-drawer">
-      <div class="drawer-header">
-        <h3>Collector Bag &bull; Inquiries</h3>
-        <button type="button" class="drawer-close-btn" id="drawer-close-btn"
-          aria-label="Close collector bag">&times;</button>
-      </div>
-      <div class="drawer-body">
-        <div id="drawer-items-list"></div>
-      </div>
-      <div class="drawer-footer">
-        <div
-          style="display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem; font-weight: 600;">
-          <span>Pricing:</span>
-          <span id="drawer-subtotal-price" style="font-size: 0.95rem; color: #8c6d2d;">Shared on WhatsApp</span>
-        </div>
-        <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer" class="btn-drawer-whatsapp"
-          style="display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;">
-          <svg class="icon-whatsapp-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"
-            aria-hidden="true">
-            <path
-              d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z" />
-          </svg>
-          <span>Inquire Directly via WhatsApp</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
   <!-- Search Modal -->
   <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
     <div class="modal-box search-modal-box">
