@@ -503,7 +503,15 @@
     }
     .artist-insets-row-2 .inset-img-wrap {
       width: 100%;
-      height: 112px;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      background: #f8f2e7;
+    }
+    .artist-insets-row-2 .inset-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
     }
     @media (max-width: 600px) {
       .artist-insets-row-2 {
