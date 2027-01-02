@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OP &amp; PRIYANKA KUMAWAT Miniature Art">
   <meta property="og:title" content="Workshops &amp; Classes — Traditional Miniature Art Masterclasses | OP &amp; PRIYANKA KUMAWAT">
-  <meta property="og:description" content="Learn traditional Indian miniature painting from Senior Artist Om Prakash Kumawat. In-person Jaipur atelier masterclasses and online global courses in Wasli, natural pigments and 22K gold.">
+  <meta property="og:description" content="Online and Offline traditional Indian miniature painting classes with Senior Artist Om Prakash Kumawat. 3-day demo class (₹500), monthly offline Jaipur classes (₹20,000) &amp; 6-month online classes (₹15,000/month).">
   <meta property="og:image" content="images/op-og-share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
   <meta name="twitter:image" content="images/op-og-share.jpg">
   <title>Workshops &amp; Classes — Traditional Miniature Art Masterclasses | OP &amp; PRIYANKA KUMAWAT</title>
   <meta name="description"
-    content="Learn traditional Indian miniature painting from Senior Artist Om Prakash Kumawat. In-person Jaipur atelier masterclasses and online global courses in Wasli, natural pigments and 22K gold.">
+    content="Online and Offline traditional Indian miniature painting classes with Senior Artist Om Prakash Kumawat. 3-day demo class (₹500), monthly offline Jaipur classes (₹20,000) &amp; 6-month online classes (₹15,000/month).">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -87,10 +87,204 @@
 
     .tier-price {
       font-family: var(--font-sans);
-      font-size: 1.35rem;
+      font-size: 1.45rem;
       font-weight: 700;
       color: var(--rust-dark);
-      margin-top: 0.5rem;
+      margin-top: 0.65rem;
+      display: flex;
+      align-items: baseline;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .tier-price-unit {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink-soft);
+    }
+
+    .tier-schedule-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.6rem 0.9rem;
+      background: #f6f0e3;
+      border: 1px solid rgba(191, 163, 106, 0.38);
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+      font-size: 0.82rem;
+      line-height: 1.42;
+      color: #4a3a2a;
+    }
+
+    .tier-schedule-strip strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.64rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #8c6d2d;
+      margin-bottom: 0.15rem;
+    }
+
+    /* Demo Class & Art Material Kit Grid */
+    .workshop-info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.8rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .workshop-info-card {
+      background: #fdf8ee;
+      border: 1px solid rgba(191, 163, 106, 0.45);
+      border-top: 3px solid #9d7d3d;
+      border-radius: 10px;
+      padding: clamp(1.4rem, 2.6vw, 1.9rem);
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      box-shadow: 0 6px 20px rgba(43, 31, 20, 0.05);
+    }
+
+    .workshop-info-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: #2b1f14;
+      margin: 0;
+      line-height: 1.22;
+    }
+
+    .workshop-info-price {
+      font-family: var(--font-sans);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--rust-dark);
+      display: flex;
+      align-items: baseline;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .workshop-info-card p,
+    .workshop-info-list {
+      font-size: 0.88rem;
+      color: #5c4a38;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .workshop-info-list {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .workshop-info-list li {
+      position: relative;
+      padding-left: 1.15rem;
+    }
+
+    .workshop-info-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      top: 0.12em;
+      color: #8c6d2d;
+      font-size: 0.68rem;
+    }
+
+    /* Payment, Attendance & Refund Policy Notice */
+    .workshop-policy-panel {
+      background: #fdf8ee;
+      border: 1px solid rgba(191, 163, 106, 0.48);
+      border-left: 4px solid #8c6d2d;
+      border-radius: 8px;
+      padding: clamp(1.4rem, 2.8vw, 2rem);
+      margin-bottom: 3rem;
+      box-shadow: 0 6px 20px rgba(43, 31, 20, 0.04);
+    }
+
+    .workshop-policy-panel h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #2b1f14;
+      margin: 0.2rem 0 0.85rem;
+      line-height: 1.25;
+    }
+
+    .workshop-policy-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.65rem 1.8rem;
+      font-size: 0.88rem;
+      color: #4a3a2a;
+      line-height: 1.55;
+    }
+
+    .workshop-policy-grid li {
+      position: relative;
+      padding-left: 1.2rem;
+    }
+
+    .workshop-policy-grid li::before {
+      content: "◈";
+      position: absolute;
+      left: 0;
+      top: 0.05em;
+      color: #8c6d2d;
+      font-size: 0.72rem;
+    }
+
+    .workshop-policy-grid strong {
+      color: #2b1f14;
+    }
+
+    .modal-policy-note {
+      background: #f6f0e3;
+      border: 1px solid rgba(166, 128, 52, 0.38);
+      border-left: 3px solid #8c6d2d;
+      border-radius: 4px;
+      padding: 0.72rem 0.9rem;
+      margin: 0.2rem 0 1rem;
+      font-size: 0.76rem;
+      line-height: 1.46;
+      color: #4a3820;
+    }
+
+    /* Floating WhatsApp Quick-Chat Button */
+    .wa-floating-btn {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      z-index: 950;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #1f8a4c;
+      color: #ffffff;
+      padding: 0.72rem 1.05rem;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 600;
+      box-shadow: 0 10px 26px rgba(20, 70, 40, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .wa-floating-btn:hover {
+      background: #18723d;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(20, 70, 40, 0.36);
+      color: #ffffff;
     }
 
     .tier-body {
@@ -216,7 +410,9 @@
     }
 
     @media (max-width: 860px) {
-      .workshop-tier-grid {
+      .workshop-tier-grid,
+      .workshop-info-grid,
+      .workshop-policy-grid {
         grid-template-columns: 1fr;
       }
     }
@@ -256,6 +452,20 @@
       .workshop-gallery-item:last-child img {
         height: 220px;
       }
+
+      .tier-schedule-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .wa-floating-btn {
+        right: 0.9rem;
+        bottom: 0.9rem;
+        padding: 0.72rem;
+      }
+
+      .wa-floating-btn span {
+        display: none;
+      }
     }
   </style>
 </head>
@@ -285,8 +495,10 @@
           Worldwide Shipping
         </span>
         <span class="top-bar-separator">|</span>
-        <a href="mailto:priyankakumawat8091@gmail.com" style="color: var(--gold-light);">✉
-          priyankakumawat8091@gmail.com</a>
+        <a href="mailto:priyankakumawat8091@gmail.com" style="color: var(--gold-light); display: inline-flex; align-items: center; gap: 0.35rem;">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="22,6 12,13 2,6"></polyline></svg>
+          priyankakumawat8091@gmail.com
+        </a>
         <span class="top-bar-separator">|</span>
         <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer"
           style="color: #25D366; font-weight: 600; display: inline-flex; align-items: center; gap: 0.35rem;">
@@ -351,14 +563,6 @@
             <circle cx="12" cy="7" r="4"></circle>
           </svg>
         </button>
-        <button type="button" class="nav-icon-btn" data-action="toggle-bag" aria-label="View collector bag">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
-            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <path d="M16 10a4 4 0 0 1-8 0"></path>
-          </svg>
-          <span class="bag-counter-badge">0</span>
-        </button>
         <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open mobile menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             style="width:1.3rem;height:1.3rem;" aria-hidden="true">
@@ -379,126 +583,193 @@
         <span>&bull;</span>
         <span>Workshops &amp; Classes</span>
       </nav>
-      <h1 class="page-hero-title">Atelier Masterclasses &amp; Apprenticeships</h1>
+      <h1 class="page-hero-title">Online &amp; Offline Miniature Art Classes</h1>
       <p class="page-hero-subtitle">
-        Preserving the sacred Guru-Shishya parampara. Learn Wasli burnishing, natural mineral pigment levigation, and
-        22K pure gold illumination directly from Senior Artist Om Prakash Kumawat.
+        Both <strong>Online</strong> and <strong>Offline (Jaipur Atelier)</strong> classes are available. Start with our <strong>3-Day Demo Class (₹500 registration fee)</strong> and learn traditional Wasli preparation, natural pigments, single-hair fine brushwork, and gold illumination directly under Senior Artist Om Prakash Kumawat.
       </p>
     </div>
   </header>
 
   <main class="workshops-main">
     <div class="section-container">
-      <!-- 2 Main Course Tiers -->
+      <!-- 2 Main Course Tiers: Offline & Online -->
       <div class="workshop-tier-grid">
-        <!-- Tier 1: In-Person Jaipur Atelier Immersion -->
+        <!-- Tier 1: Offline Regular Classes (Jaipur Atelier) -->
         <div class="workshop-tier-card">
           <div class="tier-header">
-            <span class="tier-badge">In-Person &bull; Jaipur Atelier</span>
-            <h3>7-Day Classical Atelier Immersion</h3>
-            <p style="font-size: 0.85rem; color: var(--ink-soft);">
-              Immerse yourself within the tranquil silence of our Jaipur studio, studying side-by-side with Master Om
-              Prakash Kumawat.
+            <span class="tier-badge">Offline &bull; Jaipur Atelier</span>
+            <h3>Regular Offline Classes</h3>
+            <p style="font-size: 0.86rem; color: var(--ink-soft);">
+              Hands-on in-person training at our Jaipur studio, learning side-by-side with Senior Artist Om Prakash Kumawat.
             </p>
-            <div class="tier-price" data-price-inr="48000">₹ 48,000 / $580 USD</div>
+            <div class="tier-price">
+              <span data-price-inr="20000">₹ 20,000</span>
+              <span class="tier-price-unit">/ month (1-Month Regular Classes)</span>
+            </div>
           </div>
           <div class="tier-body">
+            <div class="tier-schedule-strip">
+              <div><strong>Mode</strong>In-Person (Jaipur Studio)</div>
+              <div><strong>Fee Plan</strong>Monthly &bull; Paid in Advance</div>
+              <div><strong>Attendance Rule</strong>20 Days / 30 Days Compulsory</div>
+              <div><strong>Art Materials</strong>Separate (~₹30,000)</div>
+            </div>
             <div class="curriculum-list">
               <div class="curriculum-item">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span><strong>Module 1:</strong> Preparing Wasli paper from raw hemp &amp; cotton rag with agate stone
-                  burnishing.</span>
+                <span><strong>Handmade Wasli Preparation:</strong> Layering and burnishing traditional archival paper for miniature painting.</span>
               </div>
               <div class="curriculum-item">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span><strong>Module 2:</strong> Grinding lapis lazuli, malachite &amp; cinnabar stones in natural
-                  seashells.</span>
+                <span><strong>Natural Mineral Colours:</strong> Preparing and applying authentic natural stone pigments.</span>
               </div>
               <div class="curriculum-item">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span><strong>Module 3:</strong> Mastering delicate detailing with single-hair fine brushes (<em>kalam</em>).</span>
+                <span><strong>Fine Brushwork (<em>Kalam</em>):</strong> Delicate line control, <em>Pardaz</em> shading, and intricate detailing with single-hair fine brushes.</span>
               </div>
               <div class="curriculum-item">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span><strong>Module 4:</strong> The microscopic *Pardaz* (shading stippling) and facial contouring
-                  (*chinnha-vidya*).</span>
-              </div>
-              <div class="curriculum-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                  <polyline points="20 6 9 17 4 12"></polyline>
-                </svg>
-                <span><strong>Module 5:</strong> Applying 22K Hilkari gold leaf and burnishing with heated agate
-                  needles.</span>
+                <span><strong>Traditional Gold Work:</strong> Applying authentic 22K <em>Hilkari</em> gold detailing and fine finishing.</span>
               </div>
             </div>
             <div style="margin-top: auto; padding-top: 1.5rem;">
               <button type="button" class="btn-hero-explore" style="width: 100%; justify-content: center;"
                 data-action="open-workshop-modal">
-                Reserve In-Person Seat &rarr;
+                Book 3-Day Demo / Enrol Offline &rarr;
               </button>
             </div>
           </div>
         </div>
 
-        <!-- Tier 2: Online Global Cohort -->
+        <!-- Tier 2: Online Classes (6-Month Compulsory) -->
         <div class="workshop-tier-card">
           <div class="tier-header">
-            <span class="tier-badge" style="background: var(--rust);">Online &bull; Global Interactive Cohort</span>
-            <h3>4-Week Online Masterclass</h3>
-            <p style="font-size: 0.85rem; color: var(--ink-soft);">
-              Live interactive weekend sessions from anywhere in the world, with museum-grade Jaipur materials kit
-              delivered to your doorstep.
+            <span class="tier-badge" style="background: var(--rust);">Online &bull; Live Interactive Classes</span>
+            <h3>Online Miniature Art Course</h3>
+            <p style="font-size: 0.86rem; color: var(--ink-soft);">
+              Live guided online sessions from anywhere in the world — structured training with direct personal feedback.
             </p>
-            <div class="tier-price" data-price-inr="28000">₹ 28,000 / $340 USD</div>
+            <div class="tier-price">
+              <span data-price-inr="15000">₹ 15,000</span>
+              <span class="tier-price-unit">/ month (6 Months Compulsory)</span>
+            </div>
           </div>
           <div class="tier-body">
+            <div class="tier-schedule-strip">
+              <div><strong>Course Duration</strong>6 Months Compulsory</div>
+              <div><strong>Weekly Schedule</strong>3 Days &bull; Fri, Sat &amp; Sun</div>
+              <div><strong>Class Timing</strong>4:00 PM &ndash; 6:00 PM (2 Hours)</div>
+              <div><strong>Art Materials</strong>Separate (~₹30,000)</div>
+            </div>
             <div class="curriculum-list">
               <div class="curriculum-item">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span><strong>Physical Materials Kit:</strong> Antique Wasli folios, natural stone pigments in
-                  seashells, and single-hair fine brush shipped internationally.</span>
+                <span><strong>3 Live Classes Every Week:</strong> Every <strong>Friday, Saturday &amp; Sunday</strong> from <strong>4:00 PM to 6:00 PM IST</strong> (2 hours each).</span>
               </div>
               <div class="curriculum-item">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span><strong>Weekly Live Critiques:</strong> Direct one-on-one video reviews with Priyanka Kumawat and
-                  Master Om Prakash.</span>
+                <span><strong>Direct Live Guidance:</strong> Step-by-step live instruction and personal feedback on your artwork every week.</span>
               </div>
               <div class="curriculum-item">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span><strong>4K Video Demonstrations:</strong> High-definition macro views of single-hair strokes,
-                  contouring, and gold leaf burnishing.</span>
+                <span><strong>Complete 6-Month Foundation:</strong> Structured progressive training in Wasli, natural pigments, fine brushwork, and gold work.</span>
               </div>
               <div class="curriculum-item">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span><strong>Certificate of Completion:</strong> Signed by Master Om Prakash Kumawat upon completion of
-                  final miniature piece.</span>
+                <span><strong>Full Payment in Advance:</strong> Tuition fee must be paid in full before starting regular classes (separate material charges apply).</span>
               </div>
             </div>
             <div style="margin-top: auto; padding-top: 1.5rem;">
               <button type="button" class="btn-hero-explore"
                 style="width: 100%; justify-content: center; background: #8c6d2d; color: #ffffff; border-color: #c5a059;" data-action="open-workshop-modal">
-                Enroll in Online Masterclass &rarr;
+                Book 3-Day Demo / Enrol Online &rarr;
               </button>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- Demo Classes & Art Material Kit Details -->
+      <div class="workshop-info-grid">
+        <!-- 3-Day Demo Class -->
+        <div class="workshop-info-card">
+          <span class="tier-badge" style="align-self: flex-start; margin-bottom: 0.2rem;">Step 01 &bull; Mandatory First Step</span>
+          <h3>3-Day Demo Classes</h3>
+          <div class="workshop-info-price">
+            <span data-price-inr="500">₹ 500</span>
+            <span class="tier-price-unit">Registration Fee</span>
+          </div>
+          <p>
+            Before joining regular online or offline classes, students can attend <strong>3 days of demo classes</strong> to experience the teaching style and miniature art process firsthand.
+          </p>
+          <ul class="workshop-info-list">
+            <li><strong>Duration:</strong> 3 Days Demo Sessions</li>
+            <li><strong>Demo Registration Fee:</strong> ₹500</li>
+            <li><strong>After Demo:</strong> Full course registration is required to continue regular classes.</li>
+          </ul>
+          <div style="margin-top: auto; padding-top: 0.7rem;">
+            <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat%2C%20I%20would%20like%20to%20register%20for%20the%203-Day%20Demo%20Class%20(%E2%82%B9500)."
+              target="_blank" rel="noopener noreferrer" class="btn-hero-explore" style="justify-content: center; width: 100%; font-size: 0.84rem; padding: 0.78rem 1.2rem;">
+              Register for 3-Day Demo on WhatsApp &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Art Material Charges -->
+        <div class="workshop-info-card">
+          <span class="tier-badge" style="align-self: flex-start; margin-bottom: 0.2rem; background: #8c6d2d; color: #ffffff;">Separate Material Charges</span>
+          <h3>Authentic Art Material Kit</h3>
+          <div class="workshop-info-price">
+            <span class="tier-price-unit" style="font-weight: 600;">Approx.</span>
+            <span data-price-inr="30000">₹ 30,000</span>
+            <span class="tier-price-unit">(Charged Separately)</span>
+          </div>
+          <p>
+            Art material charges are <strong>separate from the monthly class fee</strong> and cover authentic traditional supplies needed for miniature painting:
+          </p>
+          <ul class="workshop-info-list">
+            <li><strong>Natural Colours:</strong> Authentic natural mineral &amp; stone pigments</li>
+            <li><strong>Fine-Hair Brushes:</strong> Traditional single-hair fine brushes for detailing</li>
+            <li><strong>Handmade Wasli Paper:</strong> Archival layered handmade painting sheets</li>
+          </ul>
+          <div style="margin-top: auto; padding-top: 0.7rem;">
+            <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat%2C%20please%20share%20details%20about%20the%20Art%20Material%20Kit%20(approx.%20%E2%82%B930%2C000)."
+              target="_blank" rel="noopener noreferrer" class="btn-hero-explore" style="justify-content: center; width: 100%; font-size: 0.84rem; padding: 0.78rem 1.2rem; background: #2b1f14; color: #f3dc9e; border-color: #c5a059;">
+              Ask About Material Kit on WhatsApp &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Important Payment, Attendance & Refund Policy -->
+      <section class="workshop-policy-panel" aria-labelledby="policy-heading">
+        <span class="tier-badge" style="background: #8c6d2d; color: #ffffff; margin-bottom: 0.35rem;">Important Rules</span>
+        <h3 id="policy-heading">Class Fee, Attendance &amp; Refund Policy</h3>
+        <ul class="workshop-policy-grid">
+          <li><strong>Full Advance Payment:</strong> Complete tuition fee must be paid in advance before starting regular classes.</li>
+          <li><strong>No-Refund Policy:</strong> If a student leaves after attending <strong>4 regular classes</strong> following the demo classes, the fee will <strong>not be refunded</strong>.</li>
+          <li><strong>Online Course Duration:</strong> A minimum of <strong>6 months is compulsory</strong> for online students (Fri, Sat &amp; Sun &bull; 4:00 PM &ndash; 6:00 PM, 2 hrs/class).</li>
+          <li><strong>Offline Attendance Rule:</strong> Attending at least <strong>20 days out of 30 days</strong> is compulsory for offline regular classes.</li>
+          <li><strong>Demo &amp; Registration:</strong> <strong>3-day demo class (₹500 registration fee)</strong>; formal course registration is required afterward to continue.</li>
+          <li><strong>Separate Material Charges:</strong> Natural colours, fine-hair brushes &amp; handmade Wasli paper are charged separately (<strong>approx. ₹30,000</strong>).</li>
+        </ul>
+      </section>
 
       <!-- Featured Past University Workshop: ITM University, Gwalior (Sept–Oct 2025) -->
       <section class="university-highlight-card" aria-labelledby="itm-workshop-title">
@@ -584,7 +855,8 @@
           <div style="margin-top: 1.4rem; display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.84rem;">
             <a href="mailto:priyankakumawat8091@gmail.com"
               style="color: var(--gold-light); display: inline-flex; align-items: center; gap: 0.45rem;">
-              <span>✉</span> priyankakumawat8091@gmail.com
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="22,6 12,13 2,6"></polyline></svg>
+              priyankakumawat8091@gmail.com
             </a>
             <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; align-items: center;">
               <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer"
@@ -598,7 +870,8 @@
               </a>
               <a href="tel:+918209399076"
                 style="color: #dfc38a; display: inline-flex; align-items: center; gap: 0.35rem;">
-                <span>📞 Call:</span> +91 82093 99076
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span>Call:</span> +91 82093 99076
               </a>
             </div>
             <div
@@ -654,35 +927,7 @@
     </div>
   </footer>
 
-  <!-- Drawer & Modals -->
-  <div class="collector-drawer-backdrop" id="collector-drawer-backdrop" aria-hidden="true">
-    <div class="collector-drawer">
-      <div class="drawer-header">
-        <h3>Collector Bag &bull; Inquiries</h3>
-        <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close collector bag">&times;</button>
-      </div>
-      <div class="drawer-body">
-        <div id="drawer-items-list"></div>
-      </div>
-      <div class="drawer-footer">
-        <div
-          style="display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem; font-weight: 600;">
-          <span>Pricing:</span>
-          <span id="drawer-subtotal-price" style="font-size: 0.95rem; color: #8c6d2d;">Shared on WhatsApp</span>
-        </div>
-        <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer" class="btn-drawer-whatsapp"
-          style="display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;">
-          <svg class="icon-whatsapp-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"
-            aria-hidden="true">
-            <path
-              d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z" />
-          </svg>
-          <span>Inquire via WhatsApp</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
+  <!-- Modals -->
   <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
     <div class="modal-box search-modal-box">
       <button type="button" class="modal-close-btn" aria-label="Close modal">&times;</button>
@@ -701,21 +946,25 @@
   <div class="modal-backdrop" id="workshop-modal-backdrop" aria-hidden="true">
     <div class="modal-box">
       <button type="button" class="modal-close-btn" aria-label="Close modal">&times;</button>
-      <h3>Reserve Masterclass Seat</h3>
-      <p class="modal-sub">Learn the Guru-Shishya tradition from Master Om Prakash Kumawat.</p>
+      <h3>Book Demo / Register for Classes</h3>
+      <p class="modal-sub">Both Online &amp; Offline classes available under Senior Artist Om Prakash Kumawat.</p>
       <form id="workshop-form">
         <div class="form-group"><label>Student Name</label><input type="text" class="form-control" required
             placeholder="Full Name"></div>
         <div class="form-group"><label>Email Address</label><input type="email" class="form-control" required
             placeholder="name@domain.com"></div>
         <div class="form-group">
-          <label>Course Option</label>
+          <label>Class Option</label>
           <select class="form-control">
-            <option>7-Day In-Person Atelier Immersion (Jaipur)</option>
-            <option>4-Week Online Global Masterclass</option>
+            <option>3-Day Demo Class (₹500 Registration Fee)</option>
+            <option>Offline Regular Classes — Jaipur (₹20,000 / month)</option>
+            <option>Online Course — 6 Months Compulsory (₹15,000 / month, Fri–Sun 4–6 PM)</option>
           </select>
         </div>
-        <button type="submit" class="btn-modal-submit">Confirm Reservation Request</button>
+        <div class="modal-policy-note">
+          <strong>Key Policy:</strong> Full payment is required in advance. Fee is non-refundable if a student leaves after 4 regular classes post-demo. Art materials (natural colours, fine-hair brushes &amp; handmade Wasli paper) are charged separately (~₹30,000).
+        </div>
+        <button type="submit" class="btn-modal-submit">Submit Registration Inquiry &rarr;</button>
       </form>
     </div>
   </div>
@@ -767,6 +1016,16 @@
       </div>
     </div>
   </div>
+
+  <!-- Floating WhatsApp Quick-Chat Button -->
+  <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat%2C%20I%20would%20like%20to%20enquire%20about%20Online%20%2F%20Offline%20miniature%20art%20classes."
+    target="_blank" rel="noopener noreferrer" class="wa-floating-btn"
+    aria-label="Chat with OP and Priyanka Kumawat on WhatsApp">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+      <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
 
   <script src="navbar.js"></script>
 </body>
