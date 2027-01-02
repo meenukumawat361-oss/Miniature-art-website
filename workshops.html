@@ -362,42 +362,6 @@
       padding: clamp(2.5rem, 5vw, 4.5rem) 0;
     }
 
-    .workshop-gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.5rem;
-      margin-top: 2rem;
-    }
-
-    .workshop-gallery-item {
-      position: relative;
-      border-radius: 8px;
-      overflow: hidden;
-      border: 1px solid rgba(191, 163, 106, 0.5);
-      background: #f6f0e3;
-      padding: 0.55rem;
-      aspect-ratio: 4 / 3;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    .workshop-gallery-item:hover {
-      transform: translateY(-3px);
-      border-color: var(--gold);
-      box-shadow: var(--shadow-md);
-    }
-
-    .workshop-gallery-item img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      display: block;
-      border-radius: 4px;
-    }
-
     /* 3-Step Registration & Fee Payment Strip */
     .workshop-steps-panel {
       background: #f8f2e7;
@@ -466,54 +430,6 @@
       line-height: 1.48;
     }
 
-    /* Styled Lightbox Dialog */
-    dialog.artwork-lightbox {
-      border: 1px solid rgba(212, 175, 102, 0.55);
-      border-radius: 10px;
-      background: #141a16;
-      padding: 1rem;
-      max-width: min(94vw, 1000px);
-      max-height: 92vh;
-      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65);
-      margin: auto;
-      overflow: visible;
-    }
-    dialog.artwork-lightbox::backdrop {
-      background: rgba(12, 16, 13, 0.86);
-      backdrop-filter: blur(4px);
-    }
-    dialog.artwork-lightbox img {
-      display: block;
-      max-width: 100%;
-      max-height: 82vh;
-      width: auto;
-      height: auto;
-      margin: 0 auto;
-      border-radius: 4px;
-      background: #f6f0e3;
-    }
-    .lightbox-close-btn {
-      position: absolute;
-      top: -14px;
-      right: -14px;
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      border: 1px solid rgba(212, 175, 102, 0.7);
-      background: #2b1f14;
-      color: #f3dc9e;
-      font-size: 1.5rem;
-      line-height: 1;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .lightbox-close-btn:hover {
-      background: #8c6d2d;
-      color: #ffffff;
-    }
-
     /* Tablet (641px – 1024px) */
     @media (max-width: 1024px) {
       .workshop-tier-grid {
@@ -524,19 +440,6 @@
       .tier-header,
       .tier-body {
         padding: 1.75rem;
-      }
-
-      .workshop-gallery-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 1.25rem;
-      }
-
-      .workshop-gallery-item:last-child {
-        grid-column: 1 / -1;
-      }
-
-      .workshop-gallery-item:last-child img {
-        height: 100%;
       }
     }
 
@@ -570,35 +473,8 @@
         font-size: 1.18rem;
       }
 
-      .workshop-gallery-grid {
-        grid-template-columns: 1fr;
-        gap: 1rem;
-        margin-top: 1.5rem;
-      }
-
-      .workshop-gallery-item:last-child {
-        grid-column: auto;
-      }
-
-      .workshop-gallery-item img,
-      .workshop-gallery-item:last-child img {
-        height: 100%;
-      }
-
       .tier-schedule-strip {
         grid-template-columns: 1fr;
-      }
-
-      dialog.artwork-lightbox {
-        padding: 0.55rem;
-        max-width: 96vw;
-      }
-
-      .lightbox-close-btn {
-        top: 0.4rem;
-        right: 0.4rem;
-        width: 34px;
-        height: 34px;
       }
 
       .wa-floating-btn {
@@ -965,18 +841,6 @@
         </div>
       </section>
 
-      <!-- Workshop Gallery & Atmosphere (Click to Zoom) -->
-      <div class="workshop-gallery-grid">
-        <div class="workshop-gallery-item" data-full-image="images/workshop-op-studio-class.jpg" data-image-alt="Senior Artist Om Prakash Kumawat working with single-hair fine brush">
-          <img src="images/workshop-op-studio-class.jpg" alt="Master Om Prakash painting with single-hair fine brush" loading="lazy">
-        </div>
-        <div class="workshop-gallery-item" data-full-image="images/mineral-pigments-seashells.jpg" data-image-alt="Natural mineral stone pigments prepared in seashells">
-          <img src="images/mineral-pigments-seashells.jpg" alt="Natural mineral pigments in seashells" loading="lazy">
-        </div>
-        <div class="workshop-gallery-item" data-full-image="images/image1.jpeg" data-image-alt="Inside the Jaipur miniature art studio and teaching space">
-          <img src="images/image1.jpeg" alt="Studio space in Jaipur" loading="lazy">
-        </div>
-      </div>
     </div>
   </main>
 
@@ -1200,35 +1064,7 @@
     <span>WhatsApp</span>
   </a>
 
-  <!-- Lightbox Modal for Workshop Gallery -->
-  <dialog class="artwork-lightbox" id="artwork-lightbox" aria-label="Workshop photo zoom view">
-    <button type="button" class="lightbox-close-btn" aria-label="Close zoom view" onclick="this.closest('dialog').close();">&times;</button>
-    <img src="" alt="">
-  </dialog>
-
   <script src="navbar.js"></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      const lightbox = document.getElementById('artwork-lightbox');
-      if (!lightbox) return;
-      const lightboxImg = lightbox.querySelector('img');
-      document.querySelectorAll('[data-full-image]').forEach(function (trigger) {
-        trigger.addEventListener('click', function () {
-          const src = this.getAttribute('data-full-image');
-          const alt = this.getAttribute('data-image-alt') || 'Workshop Studio Photo';
-          if (src && lightboxImg) {
-            lightboxImg.src = src;
-            lightboxImg.alt = alt;
-            if (typeof lightbox.showModal === 'function') lightbox.showModal();
-            else lightbox.setAttribute('open', '');
-          }
-        });
-      });
-      lightbox.addEventListener('click', function (e) {
-        if (e.target === lightbox) lightbox.close();
-      });
-    });
-  </script>
 </body>
 
 </html>
