@@ -84,6 +84,7 @@ html {
   color: var(--ink);
   font-size: 16px;
   overflow-x: hidden;
+  overflow-x: clip;
   max-width: 100vw;
   width: 100%;
 }
@@ -120,8 +121,14 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+  overflow-x: clip;
   max-width: 100vw;
   width: 100%;
+}
+
+/* Safe fluid media globally */
+img, iframe, video {
+  max-width: 100%;
 }
 
 body.no-scroll {
@@ -3065,18 +3072,17 @@ ul, ol {
 /* Tablet (≤ 860px): tidy top bar, hero typography & spacing */
 @media (max-width: 860px) {
   .top-bar-shipping,
-  .top-bar-shipping + .top-bar-separator,
+  .top-bar-right .top-bar-separator,
   .top-bar-right a[href="story.html"],
-  .top-bar-right a[href="story.html"] + .top-bar-separator,
-  .top-bar-right a[href="contact.html"],
-  .top-bar-right a[href="contact.html"] + .top-bar-separator {
+  .top-bar-right a[href="contact.html"] {
     display: none;
   }
 
   .top-bar-right {
+    width: 100%;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 0.55rem 0.8rem;
+    gap: 0.45rem 1.15rem;
   }
 
   .page-hero {
@@ -3088,17 +3094,23 @@ ul, ol {
   }
 }
 
-/* Phone (≤ 640px): single clean top bar with WhatsApp + Currency only */
+/* Phone (≤ 640px): single clean centered top bar below auspicious ribbon */
 @media (max-width: 640px) {
+  .auspicious-ribbon {
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    padding: 0.34rem 0.65rem 0.26rem;
+  }
+
   .top-bar-inner {
     padding: 0.4rem 0.9rem;
   }
 
   .top-bar-right {
     width: 100%;
-    justify-content: space-between;
-    gap: 0.5rem;
-    font-size: 0.7rem;
+    justify-content: center;
+    gap: 0.45rem 1rem;
+    font-size: 0.72rem;
   }
 
   .top-bar-right a[href^="mailto:"],
@@ -3262,6 +3274,17 @@ ul, ol {
   :root {
     --container: 1460px;
   }
+
+  .auspicious-ribbon {
+    font-size: 0.94rem;
+    padding: 0.4rem 1rem 0.32rem;
+  }
+}
+
+@media (max-width: 1280px) {
+  .primary-nav {
+    gap: clamp(0.4rem, 0.95vw, 1.05rem);
+  }
 }
 
 @media (max-width: 1024px) {
@@ -3271,6 +3294,12 @@ ul, ol {
 }
 
 @media (max-width: 420px) {
+  .auspicious-ribbon {
+    font-size: 0.74rem;
+    letter-spacing: 0.08em;
+    padding: 0.32rem 0.5rem 0.24rem;
+  }
+
   .section-container {
     padding: 0 0.85rem;
   }
@@ -3288,7 +3317,12 @@ ul, ol {
   .artwork-btn-group .btn-acquire {
     flex: 1 1 auto;
     justify-content: center;
-    min-height: 40px;
+    min-height: 42px;
+  }
+
+  .btn-gold-solid,
+  .btn-gold-outline {
+    min-height: 42px;
   }
 
   .gallery-card-body {
