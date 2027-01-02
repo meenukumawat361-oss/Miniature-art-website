@@ -1201,28 +1201,6 @@
   </dialog>
 
   <script src="navbar.js"></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      const lightbox = document.getElementById('artwork-lightbox');
-      if (!lightbox) return;
-      const lightboxImg = lightbox.querySelector('img');
-      document.querySelectorAll('[data-full-image]').forEach(function (trigger) {
-        trigger.addEventListener('click', function () {
-          const src = this.getAttribute('data-full-image');
-          const alt = this.getAttribute('data-image-alt') || 'Press Feature';
-          if (src && lightboxImg) {
-            lightboxImg.src = src;
-            lightboxImg.alt = alt;
-            if (typeof lightbox.showModal === 'function') lightbox.showModal();
-            else lightbox.setAttribute('open', '');
-          }
-        });
-      });
-      lightbox.addEventListener('click', function (e) {
-        if (e.target === lightbox) lightbox.close();
-      });
-    });
-  </script>
 </body>
 </html>
 

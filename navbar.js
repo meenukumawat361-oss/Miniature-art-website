@@ -467,12 +467,12 @@
         { title: 'Radha Krishna in the Palace Courtyard', type: 'Available in Shop', desc: '18 × 13 inches, Bikaner School of Miniature Painting, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'Elephant', type: 'Available in Shop', desc: '9.2 × 6.9 inches, Handmade Paper, Natural Pigments & Original 22-Carat Gold by Om Prakash Kumawat', link: 'shop.html' },
         { title: 'Vishnu Rising from the Matsya Avatar', type: 'Available in Shop', desc: '15.5 × 11.5 inches, Natural Pigments on Handmade Paper by Om Prakash Kumawat', link: 'shop.html' },
-        { title: 'Radha-Krishna Holi Miniature', type: 'Artist Priyanka Kumawat', desc: 'Hand-painted devotional miniature celebrating the festive colours of Holi on Wasli', link: '#art-forms' },
-        { title: 'Sita Swayamvar — Lord Rama', type: 'Signed Original', desc: 'Lord Rama lifting Shiva’s bow before King Janak and royal assembly', link: '#art-forms' },
-        { title: 'Ram, Lakshman & Shabari', type: 'Sacred Ramayana', desc: 'Devotional lotus lake miniature signed by Master Om Prakash Kumawat', link: '#art-forms' },
-        { title: 'The Court of Maharaja Ranjit Singh', type: 'Royal Durbar Heritage', desc: 'Monumental Sikh durbar featuring white marble pavilions and historic courtiers', link: 'index.html' },
-        { title: 'Bespoke Royal Heritage Commission', type: 'Custom Atelier Work', desc: 'Custom family or heritage portraiture on antique Wasli', link: 'shop.html#custom-commission-panel', action: 'open-commission-modal' },
-        { title: 'Jaipur Atelier Masterclass 2026', type: 'Workshops & Mentorship', desc: 'Traditional Guru-Shishya training in Jaipur with Master Om Prakash Kumawat', link: '#', action: 'open-workshop-modal' }
+        { title: 'Radha-Krishna Holi Miniature', type: 'Artist Priyanka Kumawat', desc: 'Hand-painted devotional miniature celebrating the festive colours of Holi on Wasli', link: 'index.html#art-forms' },
+        { title: 'Sita Swayamvar — Lord Rama', type: 'Signed Original', desc: 'Lord Rama lifting Shiva’s bow before King Janak and royal assembly', link: 'index.html#art-forms' },
+        { title: 'Ram, Lakshman & Shabari', type: 'Sacred Ramayana', desc: 'Devotional lotus lake miniature signed by Master Om Prakash Kumawat', link: 'index.html#art-forms' },
+        { title: 'The Court of Maharaja Ranjit Singh', type: 'Royal Durbar Heritage', desc: 'Monumental Sikh durbar created over five years by Senior Artist Om Prakash Kumawat', link: 'achievements.html' },
+        { title: 'Made-to-Order Royal Heritage Commission', type: 'Custom Atelier Work', desc: 'Custom family or heritage portraiture on antique Wasli', link: 'shop.html#custom-commission-panel', action: 'open-commission-modal' },
+        { title: 'Online & Offline Miniature Art Classes (Hindi Only)', type: 'Workshops & Classes', desc: '3-day demo class (₹500), Jaipur offline (₹20,000/month) & 6-month online classes (₹15,000/month) in Hindi only', link: 'workshops.html' }
       ];
 
       const matches = searchableArt.filter(
@@ -529,11 +529,18 @@
     const lines = [heading];
     formEl.querySelectorAll('input, select, textarea').forEach((field) => {
       if (field.type === 'password' || field.type === 'submit' || field.type === 'button') return;
+      if (field.type === 'checkbox') {
+        if (!field.checked) return;
+        const cbLabel = (field.getAttribute('name') || 'Confirmation').trim();
+        const cbVal = (field.value || 'Agreed').trim();
+        lines.push(`${cbLabel}: ${cbVal}`);
+        return;
+      }
       const val = (field.value || '').trim();
       if (!val) return;
       const group = field.closest('.form-group');
       const labelEl = group?.querySelector('label');
-      const label = (labelEl?.textContent || field.getAttribute('placeholder') || field.type || 'Field').trim();
+      const label = (labelEl?.textContent || field.getAttribute('name') || field.getAttribute('placeholder') || field.type || 'Field').trim();
       lines.push(`${label}: ${val}`);
     });
     return lines.join('\n');

@@ -2075,32 +2075,6 @@
 
   <!-- Core Scripts -->
   <script src="navbar.js"></script>
-
-  <!-- Lightbox Trigger Script -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      const lightbox = document.getElementById('artwork-lightbox');
-      if (!lightbox) return;
-      const lightboxImg = lightbox.querySelector('img');
-      document.querySelectorAll('[data-full-image]').forEach(function (trigger) {
-        trigger.style.cursor = 'pointer';
-        trigger.addEventListener('click', function (e) {
-          if (e.target.tagName.toLowerCase() === 'button') return;
-          const src = this.getAttribute('data-full-image');
-          const alt = this.getAttribute('data-image-alt') || 'Miniature Artwork';
-          if (src && lightboxImg) {
-            lightboxImg.src = src;
-            lightboxImg.alt = alt;
-            if (typeof lightbox.showModal === 'function') {
-              lightbox.showModal();
-            } else {
-              lightbox.setAttribute('open', '');
-            }
-          }
-        });
-      });
-    });
-  </script>
 </body>
 
 </html>

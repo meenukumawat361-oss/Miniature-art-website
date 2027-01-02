@@ -17,7 +17,7 @@
   <meta property="og:title"
     content="Shop &amp; Enquire — Hand-Painted Works &amp; Custom Commissions | OP &amp; PRIYANKA KUMAWAT">
   <meta property="og:description"
-    content="Acquire hand-painted Indian miniature works on handmade paper with natural pigments and 22K gold leaf, or commission a bespoke heirloom from Master Om Prakash Kumawat.">
+    content="Acquire hand-painted Indian miniature works on handmade paper with natural pigments and 22K gold leaf, or commission a made-to-order heirloom from Master Om Prakash Kumawat.">
   <meta property="og:image" content="images/op-og-share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -26,7 +26,7 @@
   <meta name="twitter:image" content="images/op-og-share.jpg">
   <title>Shop &amp; Enquire — Hand-Painted Works &amp; Custom Commissions | OP &amp; PRIYANKA KUMAWAT</title>
   <meta name="description"
-    content="Acquire hand-painted Indian miniature works on handmade paper with natural pigments and 22K gold leaf, or commission a bespoke heirloom from Master Om Prakash Kumawat.">
+    content="Acquire hand-painted Indian miniature works on handmade paper with natural pigments and 22K gold leaf, or commission a made-to-order heirloom from Master Om Prakash Kumawat.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -361,6 +361,46 @@
         min-height: 40px;
       }
     }
+
+    /* Floating WhatsApp Quick-Chat Button */
+    .wa-floating-btn {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      z-index: 950;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #1f8a4c;
+      color: #ffffff;
+      padding: 0.72rem 1.05rem;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 600;
+      box-shadow: 0 10px 26px rgba(20, 70, 40, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .wa-floating-btn:hover {
+      background: #18723d;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(20, 70, 40, 0.36);
+      color: #ffffff;
+    }
+
+    @media (max-width: 640px) {
+      .wa-floating-btn {
+        right: 0.9rem;
+        bottom: 0.9rem;
+        padding: 0.72rem;
+      }
+
+      .wa-floating-btn span {
+        display: none;
+      }
+    }
   </style>
 </head>
 
@@ -445,14 +485,6 @@
             <circle cx="12" cy="7" r="4"></circle>
           </svg>
         </button>
-        <button type="button" class="nav-icon-btn" data-action="toggle-bag" aria-label="View collector bag">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
-            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <path d="M16 10a4 4 0 0 1-8 0"></path>
-          </svg>
-          <span class="bag-counter-badge">0</span>
-        </button>
         <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open mobile menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             style="width:1.3rem;height:1.3rem;" aria-hidden="true">
@@ -476,7 +508,7 @@
       <h1 class="page-hero-title">Hand-Painted Works &amp; Custom Commissions</h1>
       <p class="page-hero-subtitle">
         Acquire hand-painted Indian miniature works from the atelier—spanning original compositions, classical studies,
-        and bespoke commissions crafted on antique wasli with natural pigments and 22K gold leaf.
+        and made-to-order commissions crafted on antique wasli with natural pigments and 22K gold leaf.
       </p>
     </div>
   </header>
@@ -1380,7 +1412,7 @@
             </div>
       </div>
 
-      <!-- Full-Width Bespoke Commission Request Section -->
+      <!-- Full-Width Made-to-Order Commission Request Section -->
       <section class="shop-commission-section" id="custom-commission-panel" aria-labelledby="commission-heading">
         <div class="shop-commission-card">
           <div>
@@ -1585,36 +1617,7 @@
     </div>
   </footer>
 
-  <!-- Drawer & Modals -->
-  <div class="collector-drawer-backdrop" id="collector-drawer-backdrop" aria-hidden="true">
-    <div class="collector-drawer">
-      <div class="drawer-header">
-        <h3>Collector Bag &bull; Inquiries</h3>
-        <button type="button" class="drawer-close-btn" id="drawer-close-btn"
-          aria-label="Close collector bag">&times;</button>
-      </div>
-      <div class="drawer-body">
-        <div id="drawer-items-list"></div>
-      </div>
-      <div class="drawer-footer">
-        <div
-          style="display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem; font-weight: 600;">
-          <span>Pricing:</span>
-          <span id="drawer-subtotal-price" style="font-size: 0.95rem; color: #8c6d2d;">Shared on WhatsApp</span>
-        </div>
-        <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer" class="btn-drawer-whatsapp"
-          style="display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;">
-          <svg class="icon-whatsapp-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"
-            aria-hidden="true">
-            <path
-              d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z" />
-          </svg>
-          <span>Inquire via WhatsApp</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
+  <!-- Modals -->
   <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
     <div class="modal-box search-modal-box">
       <button type="button" class="modal-close-btn" aria-label="Close modal">&times;</button>
@@ -1690,6 +1693,16 @@
       </div>
     </div>
   </div>
+
+  <!-- Floating WhatsApp Quick-Chat Button -->
+  <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat%2C%20I%20would%20like%20to%20enquire%20about%20available%20original%20miniature%20paintings."
+    target="_blank" rel="noopener noreferrer" class="wa-floating-btn"
+    aria-label="Chat with OP and Priyanka Kumawat on WhatsApp">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+      <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
 
   <script src="navbar.js"></script>
 </body>
