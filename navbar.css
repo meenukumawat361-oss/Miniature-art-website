@@ -2211,7 +2211,7 @@ ul, ol {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1.2fr;
+  grid-template-columns: 2fr 1fr 1.3fr;
   gap: 3rem;
   margin-bottom: 4rem;
 }
@@ -2335,6 +2335,10 @@ ul, ol {
   
   .footer-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand-col {
+    grid-column: 1 / -1;
   }
 }
 

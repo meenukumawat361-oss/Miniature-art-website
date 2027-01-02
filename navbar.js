@@ -368,7 +368,7 @@
           <div style="font-size: 2.2rem; color: var(--gold); margin-bottom: 0.5rem;">◈</div>
           <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--ink-rich);">Your Collector Bag is Empty</h4>
           <p style="font-size: 0.78rem; margin: 0.5rem 0 1.2rem;">Explore our miniature paintings or request a custom commission.</p>
-          <a href="collections.html" class="btn-hero-explore" style="display: inline-flex;" onclick="document.getElementById('collector-drawer-backdrop').classList.remove('is-open')">Browse Collections</a>
+          <a href="shop.html" class="btn-hero-explore" style="display: inline-flex;" onclick="document.getElementById('collector-drawer-backdrop').classList.remove('is-open')">Explore Available Works</a>
         </div>
       `;
       if (totalEl) totalEl.textContent = 'Shared on WhatsApp';
@@ -470,7 +470,7 @@
         { title: 'Radha-Krishna Holi Miniature', type: 'Artist Priyanka Kumawat', desc: 'Hand-painted devotional miniature celebrating the festive colours of Holi on Wasli', link: '#art-forms' },
         { title: 'Sita Swayamvar — Lord Rama', type: 'Signed Original', desc: 'Lord Rama lifting Shiva’s bow before King Janak and royal assembly', link: '#art-forms' },
         { title: 'Ram, Lakshman & Shabari', type: 'Sacred Ramayana', desc: 'Devotional lotus lake miniature signed by Master Om Prakash Kumawat', link: '#art-forms' },
-        { title: 'The Court of Maharaja Ranjit Singh', type: 'Royal Durbar Heritage', desc: 'Monumental Sikh durbar featuring white marble pavilions and historic courtiers', link: 'collections.html?filter=durbar' },
+        { title: 'The Court of Maharaja Ranjit Singh', type: 'Royal Durbar Heritage', desc: 'Monumental Sikh durbar featuring white marble pavilions and historic courtiers', link: 'index.html' },
         { title: 'Bespoke Royal Heritage Commission', type: 'Custom Atelier Work', desc: 'Custom family or heritage portraiture on antique Wasli', link: 'shop.html#custom-commission-panel', action: 'open-commission-modal' },
         { title: 'Jaipur Atelier Masterclass 2026', type: 'Workshops & Mentorship', desc: 'Traditional Guru-Shishya training in Jaipur with Master Om Prakash Kumawat', link: '#', action: 'open-workshop-modal' }
       ];
@@ -482,7 +482,7 @@
       if (matches.length === 0) {
         resultsContainer.innerHTML = `
           <div style="padding: 1.5rem; text-align: center; color: var(--ink-muted); font-size: 0.85rem;">
-            No miniature paintings, workshops or collections found for "${term}".
+            No miniature paintings or workshops found for "${term}".
           </div>
         `;
         return;
