@@ -149,6 +149,50 @@
       display: block;
     }
 
+    /* Past University Workshop & Book Cover Feature */
+    .university-highlight-card {
+      background: #fdf8ee;
+      border: 1px solid rgba(191, 163, 106, 0.45);
+      border-radius: 10px;
+      padding: clamp(1.4rem, 3vw, 2.2rem);
+      margin: 0 0 2.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: clamp(1.4rem, 3vw, 2.4rem);
+      align-items: center;
+      box-shadow: 0 6px 22px rgba(43, 31, 20, 0.05);
+    }
+
+    .university-highlight-media {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+      align-items: stretch;
+    }
+
+    .university-highlight-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #f7f0e6;
+      border: 1px solid rgba(191, 163, 106, 0.4);
+      border-radius: 6px;
+      padding: 0.3rem;
+      display: block;
+    }
+
+    @media (max-width: 900px) {
+      .university-highlight-card {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .university-highlight-media {
+        grid-template-columns: 1fr;
+      }
+    }
+
     /* Tablet (641px – 1024px) */
     @media (max-width: 1024px) {
       .workshop-tier-grid {
@@ -461,6 +505,30 @@
           </div>
         </div>
       </div>
+
+      <!-- Featured Past University Workshop: ITM University, Gwalior (Sept–Oct 2025) -->
+      <section class="university-highlight-card" aria-labelledby="itm-workshop-title">
+        <div>
+          <div class="section-kicker" style="margin-bottom: 0.4rem;">
+            <span class="kicker-rule"></span>
+            UNIVERSITY WORKSHOP &amp; PUBLICATION &bull; SEPT&ndash;OCT 2025
+          </div>
+          <h2 id="itm-workshop-title"
+            style="font-family: var(--font-serif); font-size: clamp(1.6rem, 2.6vw, 2.15rem); font-weight: 500; color: var(--ink-rich); margin: 0 0 0.7rem; line-height: 1.2;">
+            ITM University, Gwalior, M.P.
+          </h2>
+          <p style="font-size: 0.9rem; color: var(--ink-soft); line-height: 1.65; margin: 0 0 0.75rem;">
+            Senior Artist <strong>Om Prakash Kumawat</strong> created traditional miniature artwork at <strong>ITM University, Gwalior</strong> in September&ndash;October 2025 as part of the creative group and received an official Certificate signed by Chancellor <strong>Ruchi Singh</strong>.
+          </p>
+          <p style="font-size: 0.9rem; color: var(--ink-soft); line-height: 1.65; margin: 0;">
+            The <em>Ram, Lakshman &amp; Shabari</em> miniature painted during this university workshop was published on the cover of the book <strong>&ldquo;लोहिया के राम&rdquo;</strong> and unveiled at ITM University Gwalior.
+          </p>
+        </div>
+        <div class="university-highlight-media">
+          <img src="images/itm-gwalior-certificate.jpg" alt="Official Certificate from ITM University Gwalior to Om Prakash Kumawat (September-October 2025)" loading="lazy">
+          <img src="images/itm-gwalior-book-cover.jpg" alt="Book cover publication Lohiya ke Ram featuring Om Prakash Kumawat's Ram, Lakshman and Shabari miniature" loading="lazy">
+        </div>
+      </section>
 
       <!-- Workshop Gallery & Atmosphere -->
       <div class="workshop-gallery-grid">
