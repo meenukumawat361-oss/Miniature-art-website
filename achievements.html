@@ -336,13 +336,16 @@
       position: relative;
       background: #f6f0e3;
       overflow: hidden;
-      aspect-ratio: 4 / 3;
+      aspect-ratio: 3 / 2;
       padding: 0.65rem;
       display: flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
       border-bottom: 1px solid var(--gold-border);
+    }
+    .press-img-wrap--tall {
+      aspect-ratio: 4 / 5;
     }
     .press-img-wrap img {
       width: 100%;
@@ -856,6 +859,13 @@
         </div>
       </section>
 
+      <!-- Decorative Divider -->
+      <div class="wasli-gold-divider" style="margin: 3.5rem 0 0;" aria-hidden="true">
+        <span class="wasli-divider-line"></span>
+        <span class="wasli-divider-motif">◈</span>
+        <span class="wasli-divider-line right"></span>
+      </div>
+
       <!-- 3. NEWSPAPER FEATURES, PUBLICATIONS & MEDIA COVERAGE -->
       <section id="press-coverage" class="ach-section-block" aria-labelledby="press-heading">
         <div class="ach-section-header">
@@ -907,9 +917,47 @@
             </div>
           </article>
 
-          <!-- Press Card 2: Dainik Jagran City Spice -->
+          <!-- Press Card 2: Kala Manthan (Landscape Row 1 Pair) -->
           <article class="press-card">
-            <div class="press-img-wrap" data-full-image="images/press-jagran-cityspice.jpg"
+            <div class="press-img-wrap" data-full-image="images/press-kala-manthan.jpg"
+              data-image-alt="Kala Manthan national cultural feature by art critic Pankaj Tiwari">
+              <img src="images/press-kala-manthan.jpg" alt="Kala Manthan art critique highlighting exhibited artists including Om Prakash Kumawat"
+                loading="lazy">
+              <span class="press-badge-tag">Kala Manthan &bull; National Review</span>
+              <div class="press-zoom-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                Read Critique
+              </div>
+            </div>
+            <div class="press-card-body">
+              <div class="press-publication-row">
+                <span>Kala Manthan &bull; Critic Pankaj Tiwari</span>
+                <span>National Cultural Forum</span>
+              </div>
+              <h3 class="press-headline-hindi">
+                "कला मंथन - सृजनशील कलाकारों का सजग मंच"
+              </h3>
+              <p class="press-headline-en">
+                "Kala Manthan: The conscientious forum honoring artists upholding India&rsquo;s living heritage."
+              </p>
+              <p class="press-narrative-summary">
+                National cultural review by art critic Pankaj Tiwari documenting the fourth edition of <strong>Kala Manthan (Dehradun)</strong> featuring over 40 creative artists from across India &mdash; listing Jaipur&rsquo;s Senior Artist <strong>Om Prakash Kumawat</strong> among the exhibited artists contributing to India&rsquo;s visual art traditions.
+              </p>
+              <div class="press-highlights-pills">
+                <span class="press-pill">Kala Manthan (Season 4)</span>
+                <span class="press-pill">40+ Participating Artists</span>
+                <span class="press-pill">Art Critic Review</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Press Card 3: Dainik Jagran City Spice (Vertical Row 2 Pair) -->
+          <article class="press-card">
+            <div class="press-img-wrap press-img-wrap--tall" data-full-image="images/press-jagran-cityspice.jpg"
               data-image-alt="Dainik Jagran City Spice feature on Om Prakash and Priyanka Kumawat live workshop">
               <img src="images/press-jagran-cityspice.jpg"
                 alt="Dainik Jagran feature on miniature art heritage and live painting" loading="lazy">
@@ -945,47 +993,9 @@
             </div>
           </article>
 
-          <!-- Press Card 3: Kala Manthan -->
+          <!-- Press Card 4: AIM Gallery Monograph (Vertical Row 2 Pair) -->
           <article class="press-card">
-            <div class="press-img-wrap" data-full-image="images/press-kala-manthan.jpg"
-              data-image-alt="Kala Manthan national cultural feature by art critic Pankaj Tiwari">
-              <img src="images/press-kala-manthan.jpg" alt="Kala Manthan art critique highlighting Om Prakash Kumawat"
-                loading="lazy">
-              <span class="press-badge-tag">Kala Manthan &bull; National Review</span>
-              <div class="press-zoom-pill">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
-                  <circle cx="11" cy="11" r="8"></circle>
-                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
-                Read Critique
-              </div>
-            </div>
-            <div class="press-card-body">
-              <div class="press-publication-row">
-                <span>Kala Manthan &bull; Critic Pankaj Tiwari</span>
-                <span>National Cultural Forum</span>
-              </div>
-              <h3 class="press-headline-hindi">
-                "कला मंथन - सृजनशील कलाकारों का सजग मंच"
-              </h3>
-              <p class="press-headline-en">
-                "Kala Manthan: The conscientious forum honoring master artists upholding India's living heritage."
-              </p>
-              <p class="press-narrative-summary">
-                Critical retrospective celebrating Senior Artist Om Prakash Kumawat’s 26+ years devoted to traditional Rajasthani miniature painting, royal procession folios, and folk deities like Pabuji and Devnarayan Ji, highlighting his commitment to authentic natural media.
-              </p>
-              <div class="press-highlights-pills">
-                <span class="press-pill">26+ Years Classical Devotion</span>
-                <span class="press-pill">Art Critic Acclaim</span>
-                <span class="press-pill">National Cultural Forum</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Press Card 4: AIM Gallery Monograph -->
-          <article class="press-card">
-            <div class="press-img-wrap" data-full-image="images/priyanka-artist-brochure.jpg"
+            <div class="press-img-wrap press-img-wrap--tall" data-full-image="images/priyanka-artist-brochure.jpg"
               data-image-alt="AIM Gallery official monograph on Miniature Art Specialist Priyanka Kumawat">
               <img src="images/priyanka-artist-brochure.jpg"
                 alt="AIM Gallery brochure documenting Priyanka Kumawat's artistic practice" loading="lazy">
@@ -1024,14 +1034,20 @@
 
         <!-- 4. PUBLICATIONS HIGHLIGHT -->
         <div id="publications" class="pub-feature-banner">
-          <div>
+          <div style="flex: 1 1 320px;">
             <span class="award-card-kicker" style="margin-bottom: 0.15rem;">Published Book Cover Artwork &bull; 2025</span>
             <h3>Book Cover Publication: &ldquo;लोहिया के राम&rdquo;</h3>
             <p>
               The devotional <em>Ram, Lakshman &amp; Shabari</em> miniature painting created by Senior Artist Om Prakash Kumawat during the September&ndash;October 2025 workshop at ITM University, Gwalior was officially published on the cover of <strong>&ldquo;लोहिया के राम&rdquo;</strong>.
             </p>
+            <div style="margin-top: 0.9rem;">
+              <span class="press-pill" style="font-size: 0.76rem; padding: 0.4rem 0.85rem; font-weight: 600;">ITM University, Gwalior &bull; 2025</span>
+            </div>
           </div>
-          <span class="press-pill" style="font-size: 0.76rem; padding: 0.45rem 0.9rem; font-weight: 600;">ITM University, Gwalior &bull; 2025</span>
+          <div class="timeline-art-frame" style="flex: 0 0 210px; max-width: 100%; aspect-ratio: 4 / 5; padding: 0;" data-full-image="images/lohiya-ke-ram-book-cover.jpg" data-image-alt="Book cover of Lohiya Ke Ram featuring Om Prakash Kumawat miniature painting">
+            <img src="images/lohiya-ke-ram-book-cover.jpg" alt="Book cover publication Lohiya Ke Ram" loading="lazy">
+            <span class="press-zoom-pill" style="font-size: 0.68rem; padding: 0.3rem 0.65rem;">Zoom Cover</span>
+          </div>
         </div>
       </section>
     </div>
