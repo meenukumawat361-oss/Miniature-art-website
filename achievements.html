@@ -102,15 +102,109 @@
       color: var(--ink-soft);
       line-height: 1.6;
     }
-    .timeline-portrait-full {
-      width: 100%;
-      max-height: 520px;
-      object-fit: contain;
-      background: #f7f3eb;
-      padding: 0.45rem;
-      display: block;
+    .timeline-art-frame {
+      position: relative;
+      background: #f6f0e3;
+      border: 1px solid rgba(191, 163, 106, 0.55);
       border-radius: 8px;
-      border: 1px solid var(--gold-border);
+      padding: 0.65rem;
+      aspect-ratio: 4 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+    .timeline-art-frame:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+      box-shadow: var(--shadow-md);
+    }
+    .timeline-art-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      border-radius: 4px;
+    }
+    .timeline-art-frame .press-zoom-pill {
+      opacity: 0.92;
+    }
+    /* Styled Lightbox Dialog */
+    dialog.artwork-lightbox {
+      border: 1px solid rgba(212, 175, 102, 0.55);
+      border-radius: 10px;
+      background: #141a16;
+      padding: 1rem;
+      max-width: min(94vw, 1100px);
+      max-height: 92vh;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65);
+      margin: auto;
+      overflow: visible;
+    }
+    dialog.artwork-lightbox::backdrop {
+      background: rgba(12, 16, 13, 0.86);
+      backdrop-filter: blur(4px);
+    }
+    dialog.artwork-lightbox img {
+      display: block;
+      max-width: 100%;
+      max-height: 82vh;
+      width: auto;
+      height: auto;
+      margin: 0 auto;
+      border-radius: 4px;
+      background: #f6f0e3;
+    }
+    .lightbox-close-btn {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid rgba(212, 175, 102, 0.7);
+      background: #2b1f14;
+      color: #f3dc9e;
+      font-size: 1.5rem;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    }
+    .lightbox-close-btn:hover {
+      background: #8c6d2d;
+      color: #ffffff;
+    }
+    /* Floating WhatsApp Quick-Chat Button */
+    .wa-floating-btn {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      z-index: 950;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #1f8a4c;
+      color: #ffffff;
+      padding: 0.72rem 1.05rem;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 600;
+      box-shadow: 0 10px 26px rgba(20, 70, 40, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .wa-floating-btn:hover {
+      background: #18723d;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(20, 70, 40, 0.36);
+      color: #ffffff;
     }
     .timeline-meta-card {
       background: #fdf8ee;
@@ -178,10 +272,10 @@
       line-height: 1.65;
       margin: 0;
     }
-    /* Awards & Official Honours Grid */
+    /* Awards & Official Honours Grid (Balanced 3x2) */
     .awards-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 1.4rem;
       margin-top: 2rem;
     }
@@ -240,9 +334,10 @@
     }
     .press-img-wrap {
       position: relative;
-      background: #111a15;
+      background: #f6f0e3;
       overflow: hidden;
-      aspect-ratio: 16 / 11;
+      aspect-ratio: 4 / 3;
+      padding: 0.65rem;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -252,9 +347,10 @@
     .press-img-wrap img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      object-position: top center;
+      object-fit: contain;
+      object-position: center center;
       transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+      border-radius: 2px;
     }
     .press-card:hover .press-img-wrap img {
       transform: scale(1.03);
@@ -388,16 +484,30 @@
       margin: 0;
       max-width: 48rem;
     }
+    @media (max-width: 1040px) {
+      .awards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
     @media (max-width: 920px) {
-      .awards-grid,
       .press-editorial-grid {
         grid-template-columns: 1fr;
       }
     }
-    @media (max-width: 860px) {
-      .timeline-portrait-full {
-        max-height: 420px;
+    @media (max-width: 680px) {
+      .awards-grid {
+        grid-template-columns: 1fr;
       }
+      .wa-floating-btn {
+        right: 0.9rem;
+        bottom: 0.9rem;
+        padding: 0.72rem;
+      }
+      .wa-floating-btn span {
+        display: none;
+      }
+    }
+    @media (max-width: 860px) {
       .timeline-wrap::before {
         left: 20px;
       }
@@ -434,7 +544,10 @@
           Worldwide Shipping
         </span>
         <span class="top-bar-separator">|</span>
-        <a href="mailto:priyankakumawat8091@gmail.com" style="color: var(--gold-light);">✉ priyankakumawat8091@gmail.com</a>
+        <a href="mailto:priyankakumawat8091@gmail.com" style="color: var(--gold-light); display: inline-flex; align-items: center; gap: 0.35rem;">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="22,6 12,13 2,6"></polyline></svg>
+          priyankakumawat8091@gmail.com
+        </a>
         <span class="top-bar-separator">|</span>
         <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer" style="color: #25D366; font-weight: 600; display: inline-flex; align-items: center; gap: 0.35rem;">
           <svg class="icon-whatsapp-svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/></svg>
@@ -477,10 +590,6 @@
         <button type="button" class="nav-icon-btn" data-action="open-user-modal" aria-label="Collector profile">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
         </button>
-        <button type="button" class="nav-icon-btn" data-action="toggle-bag" aria-label="View collector bag">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
-          <span class="bag-counter-badge">0</span>
-        </button>
         <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open mobile menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.3rem;height:1.3rem;" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
         </button>
@@ -518,8 +627,8 @@
           <div class="stat-label">Years Master Legacy</div>
         </div>
         <div class="stat-box">
-          <div class="stat-num">₹1 Cr+</div>
-          <div class="stat-label">Landmark Durbar Acquisition</div>
+          <div class="stat-num">6+</div>
+          <div class="stat-label">Major National Installations</div>
         </div>
         <div class="stat-box">
           <div class="stat-num">5</div>
@@ -550,11 +659,14 @@
               <div class="timeline-year">Permanent Sovereign Collection</div>
               <h3>Rashtrapati Bhavan Installation &bull; New Delhi</h3>
               <p>
-                Masterworks honoring Rajasthan’s classical Mewar and Kishangarh court traditions selected for permanent installation in India’s supreme sovereign residence.
+                Masterworks honoring Rajasthan’s classical Mewar and Kishangarh court traditions selected for permanent installation in India’s supreme sovereign residence (Central Hall &amp; Main Gallery, 2019&ndash;20).
               </p>
             </div>
             <div class="timeline-dot"></div>
-            <div><img src="images/image7.jpeg" alt="Royal court durbar masterpiece" style="border-radius: 8px; border: 1px solid var(--gold-border);" loading="lazy"></div>
+            <div class="timeline-art-frame" data-full-image="images/image7.jpeg" data-image-alt="Royal Court Durbar masterpiece installed at Rashtrapati Bhavan">
+              <img src="images/image7.jpeg" alt="Royal court Durbar masterpiece" loading="lazy">
+              <span class="press-zoom-pill">Zoom Artwork</span>
+            </div>
           </div>
 
           <!-- Recognition 2 -->
@@ -563,11 +675,14 @@
               <div class="timeline-year">Diplomatic State Gifts</div>
               <h3>Prime Minister’s Office (PMO) &bull; New Delhi</h3>
               <p>
-                Miniature paintings crafted with pure 22K Hilkari gold chosen as sovereign diplomatic gifts for visiting heads of state and international delegations.
+                Main Gallery Dome work (2019) and miniature paintings crafted with pure 22K Hilkari gold chosen as sovereign diplomatic gifts for visiting heads of state and international delegations.
               </p>
             </div>
             <div class="timeline-dot"></div>
-            <div><img src="images/dropdown_art.jpg" alt="Princess with lotus in gold" style="border-radius: 8px; border: 1px solid var(--gold-border);" loading="lazy"></div>
+            <div class="timeline-art-frame" data-full-image="images/dropdown_art.jpg" data-image-alt="Classical miniature painting with pure 22K gold leaf">
+              <img src="images/dropdown_art.jpg" alt="Princess with lotus in gold" loading="lazy">
+              <span class="press-zoom-pill">Zoom Artwork</span>
+            </div>
           </div>
 
           <!-- Recognition 3 -->
@@ -576,28 +691,58 @@
               <div class="timeline-year">Monumental Heritage Project</div>
               <h3>The Court of Maharaja Ranjit Singh Acquisition</h3>
               <p>
-                Completed after five years of research and single-squirrel-hair illumination, this monumental Lahore Durbar painting was acquired by an international curator for over ₹1 Crore ($120,000+ USD).
+                Completed after five years of research and single-squirrel-hair illumination, this monumental Lahore Durbar painting was acquired for a prestigious international private collection.
               </p>
             </div>
             <div class="timeline-dot"></div>
-            <div><img src="images/image4.jpeg" alt="Palace assembly painting" style="border-radius: 8px; border: 1px solid var(--gold-border);" loading="lazy"></div>
+            <div class="timeline-art-frame" data-full-image="images/image4.jpeg" data-image-alt="Palace assembly miniature painting">
+              <img src="images/image4.jpeg" alt="Palace assembly painting" loading="lazy">
+              <span class="press-zoom-pill">Zoom Artwork</span>
+            </div>
           </div>
         </div>
 
-        <!-- Verified Certificates & Honours -->
+        <!-- Institutional Works, Official Honours & Participations (Balanced 3x2 Grid) -->
         <div class="awards-grid">
           <article class="award-card">
+            <span class="award-card-kicker">Museum Installation &bull; 2013&ndash;14</span>
+            <h3>Anandpur Sahib Museum</h3>
+            <p>Contributed traditional Indian miniature artistry to the museum project by Senior Artist Om Prakash Kumawat.</p>
+          </article>
+          <article class="award-card">
+            <span class="award-card-kicker">Notable Institutional Work</span>
+            <h3>Shri Amit Shah&rsquo;s Residence</h3>
+            <p>Selected traditional artwork created for the residence of Shri Amit Shah (Home Minister).</p>
+          </article>
+          <article class="award-card">
+            <span class="award-card-kicker">Architectural Heritage &bull; 2020</span>
+            <h3>Delhi Vidhan Sabha, Ceiling</h3>
+            <p>Traditional miniature art ceiling work executed for the historic Delhi Vidhan Sabha building.</p>
+          </article>
+          <article class="award-card">
             <span class="award-card-kicker">Official Certificate &bull; Sept&ndash;Oct 2025</span>
-            <h3>ITM University, Gwalior Certificate of Honour</h3>
-            <p>Awarded to Senior Artist Om Prakash Kumawat as a member of the creative group creating traditional miniature painting at ITM University, Gwalior, M.P. — officially signed by Chancellor <strong>Ruchi Singh</strong>.</p>
+            <h3>ITM University, Gwalior Certificate</h3>
+            <p>Awarded to Senior Artist Om Prakash Kumawat as part of the miniature painting creative group — officially signed by Chancellor <strong>Ruchi Singh</strong>.</p>
           </article>
           <article class="award-card">
             <span class="award-card-kicker">National Cultural Forum &bull; 20&ndash;24 June 2026</span>
-            <h3>Guest Honouring Emerging Artists &mdash; Kala Manthan (S4)</h3>
-            <p>Recognised alongside senior artists at <strong>Kala Manthan (Season 4), Dehradun</strong> to honour student painting competition winners on International Yoga Day, organised by Kala Charcha Trust Parivar &amp; Chitra International Art Gallery.</p>
+            <h3>Kala Manthan (S4), Dehradun Honour</h3>
+            <p>Honoured emerging student painting competition winners alongside senior artists on International Yoga Day (Kala Charcha Trust Parivar &amp; Chitra International Art Gallery).</p>
+          </article>
+          <article class="award-card">
+            <span class="award-card-kicker">Artist Priyanka Kumawat &bull; Participations</span>
+            <h3>Lalit Kala Akademi &amp; Rajasthan International Centre</h3>
+            <p>Recognised participation by Artist Priyanka Kumawat at <strong>Lalit Kala Akademi</strong> and <strong>Rajasthan International Centre</strong>, alongside the AIM Gallery Exhibition.</p>
           </article>
         </div>
       </section>
+
+      <!-- Decorative Divider -->
+      <div class="wasli-gold-divider" style="margin: 3.5rem 0 0;" aria-hidden="true">
+        <span class="wasli-divider-line"></span>
+        <span class="wasli-divider-motif">◈</span>
+        <span class="wasli-divider-line right"></span>
+      </div>
 
       <!-- 2. EXHIBITIONS (2025–2026 Chronological) -->
       <section id="exhibitions" class="ach-section-block" aria-labelledby="exh-heading">
@@ -923,7 +1068,8 @@
           </p>
           <div style="margin-top: 1.4rem; display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.84rem;">
             <a href="mailto:priyankakumawat8091@gmail.com" style="color: var(--gold-light); display: inline-flex; align-items: center; gap: 0.45rem;">
-              <span>✉</span> priyankakumawat8091@gmail.com
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="22,6 12,13 2,6"></polyline></svg>
+              priyankakumawat8091@gmail.com
             </a>
             <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; align-items: center;">
               <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer" style="color: #25D366; font-weight: 600; display: inline-flex; align-items: center; gap: 0.35rem;">
@@ -931,7 +1077,8 @@
                 <span>WhatsApp:</span> +91 82399 33613
               </a>
               <a href="tel:+918209399076" style="color: #dfc38a; display: inline-flex; align-items: center; gap: 0.35rem;">
-                <span>📞 Call:</span> +91 82093 99076
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span>Call:</span> +91 82093 99076
               </a>
             </div>
             <div style="display: flex; gap: 0.8rem; align-items: center; margin-top: 0.3rem; font-size: 0.78rem; flex-wrap: wrap;">
@@ -979,27 +1126,7 @@
     </div>
   </footer>
 
-  <!-- Drawer & Modals -->
-  <div class="collector-drawer-backdrop" id="collector-drawer-backdrop" aria-hidden="true">
-    <div class="collector-drawer">
-      <div class="drawer-header">
-        <h3>Collector Bag &bull; Inquiries</h3>
-        <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close collector bag">&times;</button>
-      </div>
-      <div class="drawer-body"><div id="drawer-items-list"></div></div>
-      <div class="drawer-footer">
-        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem; font-weight: 600;">
-          <span>Pricing:</span>
-          <span id="drawer-subtotal-price" style="font-size: 0.95rem; color: #8c6d2d;">Shared on WhatsApp</span>
-        </div>
-        <a href="https://wa.me/918239933613" target="_blank" rel="noopener noreferrer" class="btn-drawer-whatsapp" style="display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;">
-          <svg class="icon-whatsapp-svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/></svg>
-          <span>Inquire via WhatsApp</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
+  <!-- Modals -->
   <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
     <div class="modal-box search-modal-box">
       <button type="button" class="modal-close-btn" aria-label="Close modal">&times;</button>
@@ -1053,7 +1180,17 @@
     </div>
   </div>
 
-  <!-- Lightbox Modal for Press Clippings & Monographs -->
+  <!-- Floating WhatsApp Quick-Chat Button -->
+  <a href="https://wa.me/918239933613?text=Hello%20OP%20%26%20Priyanka%20Kumawat%2C%20I%20viewed%20your%20achievements%20and%20exhibitions%20and%20would%20love%20to%20connect."
+    target="_blank" rel="noopener noreferrer" class="wa-floating-btn"
+    aria-label="Chat with OP and Priyanka Kumawat on WhatsApp">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+      <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.012 2zm5.835 14.195c-.244.688-1.42 1.309-1.956 1.393-.487.076-1.12.108-3.235-.769-2.705-1.12-4.453-3.86-4.588-4.041-.132-.181-1.09-1.455-1.09-2.775 0-1.32.693-1.968.937-2.235.244-.267.533-.334.711-.334.178 0 .356.002.511.01.167.008.389-.063.608.463.223.534.756 1.848.823 1.981.067.133.111.289.022.467-.089.178-.133.289-.267.445-.133.155-.281.347-.401.466-.134.134-.274.28-.118.547.156.267.693 1.144 1.488 1.852 1.023.911 1.884 1.194 2.152 1.327.267.134.422.112.578-.067.156-.178.667-.778.845-1.044.178-.267.356-.223.6-.134.245.089 1.556.734 1.823.867.267.134.445.2.511.312.067.111.067.645-.177 1.333z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Lightbox Modal for Recognition Artworks, Press Clippings & Monographs -->
   <dialog class="artwork-lightbox" id="artwork-lightbox" aria-label="Press clipping zoom view">
     <button type="button" class="lightbox-close-btn" aria-label="Close zoom view" onclick="this.closest('dialog').close();">&times;</button>
     <img src="" alt="">
