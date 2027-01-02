@@ -163,32 +163,28 @@
       box-shadow: 0 6px 22px rgba(43, 31, 20, 0.05);
     }
 
-    .university-highlight-media {
+    .university-highlight-meta {
+      background: #f6f0e3;
+      border: 1px solid rgba(191, 163, 106, 0.4);
+      border-left: 3px solid #8c6d2d;
+      border-radius: 6px;
+      padding: 1.25rem 1.4rem;
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.85rem;
-      align-items: stretch;
+      grid-template-columns: auto 1fr;
+      gap: 0.52rem 0.9rem;
+      font-size: 0.87rem;
+      line-height: 1.48;
+      color: var(--ink-soft);
     }
 
-    .university-highlight-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      background: #f7f0e6;
-      border: 1px solid rgba(191, 163, 106, 0.4);
-      border-radius: 6px;
-      padding: 0.3rem;
-      display: block;
+    .university-highlight-meta strong {
+      color: #2b1f14;
+      font-weight: 600;
+      white-space: nowrap;
     }
 
     @media (max-width: 900px) {
       .university-highlight-card {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (max-width: 520px) {
-      .university-highlight-media {
         grid-template-columns: 1fr;
       }
     }
@@ -524,9 +520,12 @@
             The <em>Ram, Lakshman &amp; Shabari</em> miniature painted during this university workshop was published on the cover of the book <strong>&ldquo;लोहिया के राम&rdquo;</strong> and unveiled at ITM University Gwalior.
           </p>
         </div>
-        <div class="university-highlight-media">
-          <img src="images/itm-gwalior-certificate.jpg" alt="Official Certificate from ITM University Gwalior to Om Prakash Kumawat (September-October 2025)" loading="lazy">
-          <img src="images/itm-gwalior-book-cover.jpg" alt="Book cover publication Lohiya ke Ram featuring Om Prakash Kumawat's Ram, Lakshman and Shabari miniature" loading="lazy">
+        <div class="university-highlight-meta">
+          <strong>Venue:</strong><span>ITM University, Gwalior, Madhya Pradesh</span>
+          <strong>Period:</strong><span>September &ndash; October 2025</span>
+          <strong>Format:</strong><span>Miniature Painting Workshop (Creative Group)</span>
+          <strong>Certificate:</strong><span>Signed by Chancellor Ruchi Singh</span>
+          <strong>Publication:</strong><span>Cover of book &ldquo;लोहिया के राम&rdquo;</span>
         </div>
       </section>
 
