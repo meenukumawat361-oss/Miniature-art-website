@@ -37,85 +37,55 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="navbar.css">
   <style>
-    /* Available Shop Highlight Banner */
-    .home-shop-banner {
+    /* Short Introduction Band (Below Hero) */
+    .home-intro-section {
+      padding: clamp(2.8rem, 5vw, 4.2rem) 0;
       background: #fdf8ee;
-      border: 1px solid rgba(191, 163, 106, 0.45);
-      border-radius: 8px;
-      padding: clamp(1.5rem, 3vw, 2.2rem) clamp(1.3rem, 3vw, 2.4rem);
-      margin-top: 2.2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.2rem 2rem;
-      flex-wrap: wrap;
-      box-shadow: 0 6px 20px rgba(43, 31, 20, 0.05);
-    }
-
-    .home-shop-banner h3 {
-      font-family: var(--font-serif);
-      font-size: clamp(1.45rem, 2.4vw, 1.9rem);
-      font-weight: 500;
-      color: #2b1f14;
-      margin: 0.25rem 0 0.3rem;
-      line-height: 1.2;
-    }
-
-    .home-shop-banner p {
-      font-size: 0.88rem;
-      color: #5c4a38;
-      margin: 0;
-      max-width: 34rem;
-      line-height: 1.55;
-    }
-
-    /* 3-Step Process Strip */
-    .home-process-section {
-      padding: clamp(2.6rem, 4.5vw, 3.8rem) 0;
-      background: #f8f2e7;
-      border-top: 1px solid rgba(191, 163, 106, 0.3);
       border-bottom: 1px solid rgba(191, 163, 106, 0.3);
+      text-align: center;
     }
 
-    .home-process-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.4rem;
-      margin-top: 1.8rem;
+    .home-intro-inner {
+      max-width: 760px;
+      margin: 0 auto;
     }
 
-    .home-process-card {
-      background: #fdf8ee;
-      border: 1px solid rgba(191, 163, 106, 0.38);
-      border-radius: 6px;
-      padding: 1.45rem 1.35rem;
+    .home-intro-inner h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.85rem, 3.2vw, 2.7rem);
+      font-weight: 400;
+      color: #2b1f14;
+      line-height: 1.2;
+      margin: 0.45rem 0 0.9rem;
+    }
+
+    .home-intro-inner p {
+      font-size: clamp(0.94rem, 1.35vw, 1.04rem);
+      color: #5c4a38;
+      line-height: 1.75;
+      margin: 0 auto;
+    }
+
+    /* Centered Explore Collections CTA below Selected Artworks */
+    .home-explore-cta-wrap {
+      margin-top: clamp(2.1rem, 3.8vw, 3rem);
+      text-align: center;
       display: flex;
       flex-direction: column;
-      gap: 0.45rem;
+      align-items: center;
+      gap: 0.85rem;
     }
 
-    .home-process-num {
-      font-family: var(--font-display);
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      color: #8c6d2d;
-    }
-
-    .home-process-card h3 {
-      font-family: var(--font-serif);
-      font-size: 1.32rem;
-      font-weight: 600;
-      color: #2b1f14;
-      margin: 0;
-      line-height: 1.25;
-    }
-
-    .home-process-card p {
-      font-size: 0.84rem;
+    .home-explore-cta-wrap p {
+      font-size: 0.9rem;
       color: #5c4a38;
       margin: 0;
-      line-height: 1.55;
+      line-height: 1.5;
+    }
+
+    .home-explore-cta-wrap .btn-gold-solid {
+      padding: 0.95rem 2.2rem;
+      font-size: 0.9rem;
     }
 
     /* Commission Modal Payment Policy */
@@ -172,203 +142,8 @@
       color: #ffffff;
     }
 
-    /* Artist Experience & Art Preservation Cards (Inside Dark Heritage Section) */
-    .artist-profile-cards {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.5rem;
-      margin-top: clamp(2.4rem, 4.5vw, 3.6rem);
-      align-items: stretch;
-    }
-
-    .artist-detail-card {
-      background: rgba(255, 250, 240, 0.045);
-      border: 1px solid rgba(212, 175, 102, 0.34);
-      border-radius: 8px;
-      padding: clamp(1.4rem, 2.8vw, 2rem);
-      display: flex;
-      flex-direction: column;
-      box-shadow: inset 0 1px 0 rgba(255, 245, 220, 0.06);
-    }
-
-    .artist-detail-kicker {
-      font-family: var(--font-display);
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--gold-light);
-      margin-bottom: 0.35rem;
-    }
-
-    .artist-detail-card h3 {
-      font-family: var(--font-serif);
-      font-size: clamp(1.45rem, 2.2vw, 1.85rem);
-      font-weight: 500;
-      color: #ffffff;
-      margin: 0 0 1rem;
-      padding-bottom: 0.7rem;
-      border-bottom: 1px solid rgba(212, 175, 102, 0.24);
-      line-height: 1.2;
-    }
-
-    .artist-exp-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.68rem;
-      font-size: 0.9rem;
-      line-height: 1.55;
-      color: #ddd6c7;
-    }
-
-    .artist-exp-list li {
-      display: grid;
-      grid-template-columns: 1.9rem 1fr;
-      gap: 0.5rem;
-      align-items: baseline;
-    }
-
-    .artist-exp-num {
-      font-family: var(--font-display);
-      font-size: 0.76rem;
-      font-weight: 600;
-      color: #e4c886;
-      letter-spacing: 0.06em;
-    }
-
-    .artist-preserv-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.68rem;
-      font-size: 0.9rem;
-      line-height: 1.6;
-      color: #ddd6c7;
-    }
-
-    .artist-preserv-list li {
-      position: relative;
-      padding-left: 1.25rem;
-    }
-
-    .artist-preserv-list li::before {
-      content: "✦";
-      position: absolute;
-      left: 0;
-      top: 0.08em;
-      color: #e4c886;
-      font-size: 0.72rem;
-    }
-
-    .artist-preserv-list strong {
-      color: #f6e7c4;
-      font-weight: 600;
-    }
-
-    /* Full-width Chronological Exhibitions & Workshops Strip */
-    .artist-exhibitions-wrap {
-      margin-top: 1.5rem;
-      background: rgba(255, 250, 240, 0.035);
-      border: 1px solid rgba(212, 175, 102, 0.3);
-      border-radius: 8px;
-      padding: clamp(1.3rem, 2.5vw, 1.85rem);
-    }
-
-    .artist-exhibitions-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 0.4rem 1rem;
-      margin-bottom: 1.15rem;
-      padding-bottom: 0.65rem;
-      border-bottom: 1px solid rgba(212, 175, 102, 0.22);
-    }
-
-    .artist-exhibitions-header h3 {
-      font-family: var(--font-serif);
-      font-size: clamp(1.3rem, 2vw, 1.65rem);
-      font-weight: 500;
-      color: #ffffff;
-      margin: 0;
-    }
-
-    .artist-exhibitions-grid {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 0.9rem;
-    }
-
-    .artist-exh-item {
-      background: rgba(255, 250, 240, 0.04);
-      border: 1px solid rgba(212, 175, 102, 0.24);
-      border-top: 2px solid #c5a059;
-      border-radius: 6px;
-      padding: 0.95rem 0.9rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.3rem;
-    }
-
-    .artist-exh-date {
-      font-family: var(--font-display);
-      font-size: 0.68rem;
-      font-weight: 600;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      color: #e4c886;
-      line-height: 1.3;
-    }
-
-    .artist-exh-title {
-      font-family: var(--font-serif);
-      font-size: 1.06rem;
-      font-weight: 600;
-      color: #ffffff;
-      line-height: 1.25;
-      margin: 0;
-    }
-
-    .artist-exh-note {
-      font-size: 0.78rem;
-      color: #d4cdbd;
-      line-height: 1.42;
-      margin: 0;
-    }
-
-    @media (max-width: 1120px) {
-      .artist-exhibitions-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 980px) {
-      .artist-profile-cards {
-        grid-template-columns: 1fr;
-        gap: 1.25rem;
-      }
-
-      .artist-exhibitions-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .home-process-grid {
-        grid-template-columns: 1fr;
-        gap: 1rem;
-      }
-    }
-
     @media (max-width: 600px) {
-      .artist-exhibitions-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .home-shop-banner .btn-gold-solid {
+      .home-explore-cta-wrap .btn-gold-solid {
         width: 100%;
         justify-content: center;
       }
@@ -528,8 +303,8 @@
               Explore the world of traditional Indian miniature art — a celebration of royal heritage, single-hair detail, and stories that live forever.
             </p>
             <div class="hero-cta-row">
-              <a href="#art-forms" class="btn-hero-explore">
-                Explore Showcase
+              <a href="shop.html" class="btn-hero-explore">
+                Explore Collections
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <line x1="5" y1="12" x2="19" y2="12"></line>
                   <polyline points="12 5 19 12 12 19"></polyline>
@@ -576,7 +351,7 @@
             </p>
             <div class="hero-cta-row">
               <a href="shop.html" class="btn-hero-explore">
-                Explore 18 Available Works
+                Explore Collections
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <line x1="5" y1="12" x2="19" y2="12"></line>
                   <polyline points="12 5 19 12 12 19"></polyline>
@@ -626,92 +401,26 @@
     </section>
 
     <!-- =========================================================================
-         AUTHENTICITY & ATELIER GUARANTEES (Gaurav Handicraft Inspired 4-Pillar Strip)
+         2. SHORT INTRODUCTION
          ========================================================================= -->
-    <section class="trust-pillars-bar" aria-label="Atelier Provenance and Guarantees">
+    <section class="home-intro-section" id="introduction" aria-labelledby="home-intro-title">
       <div class="section-container">
-        <div class="trust-pillars-grid">
-          <!-- Pillar 1 -->
-          <div class="trust-pillar-item">
-            <div class="trust-pillar-icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M9.06 11.9l8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"></path>
-                <path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z"></path>
-              </svg>
-            </div>
-            <div class="trust-pillar-content">
-              <h4>100% Hand-Painted</h4>
-              <p>Authentic squirrel-hair brushwork. Strictly zero prints or machine canvas reproductions.</p>
-            </div>
+        <div class="home-intro-inner">
+          <div class="section-kicker" style="justify-content: center;">
+            <span class="kicker-rule"></span>
+            JAIPUR &bull; TRADITIONAL MINIATURE ART
+            <span class="kicker-rule"></span>
           </div>
-
-          <!-- Pillar 2 -->
-          <div class="trust-pillar-item">
-            <div class="trust-pillar-icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="8" y1="13" x2="16" y2="13"></line>
-                <line x1="8" y1="17" x2="13" y2="17"></line>
-              </svg>
-            </div>
-            <div class="trust-pillar-content">
-              <h4>Archival Wasli Paper</h4>
-              <p>Hand-layered antique paper treated with natural starch, engineered to endure for centuries.</p>
-            </div>
-          </div>
-
-          <!-- Pillar 3 -->
-          <div class="trust-pillar-item">
-            <div class="trust-pillar-icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"></path>
-              </svg>
-            </div>
-            <div class="trust-pillar-content">
-              <h4>Pure 22K Gold &amp; Minerals</h4>
-              <p>Hand-ground lapis lazuli, malachite, cinnabar and genuine 22-karat Hilkari gold leaf.</p>
-            </div>
-          </div>
-
-          <!-- Pillar 4 -->
-          <div class="trust-pillar-item">
-            <div class="trust-pillar-icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"></circle>
-                <line x1="2" y1="12" x2="22" y2="12"></line>
-                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-              </svg>
-            </div>
-            <div class="trust-pillar-content">
-              <h4>Insured Global Transit</h4>
-              <p>Museum-grade reinforced packing with signed Certificate of Authenticity &amp; Provenance.</p>
-            </div>
-          </div>
+          <h2 id="home-intro-title">A Living Tradition of Indian Miniature Art</h2>
+          <p>
+            OP &amp; PRIYANKA KUMAWAT Miniature Art brings together over 26 years of classical mastery by Senior Artist Om Prakash Kumawat and the fresh artistic voice of Priyanka Kumawat — hand-painting heirloom works on handmade Wasli paper with natural mineral pigments and fine traditional brushwork.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- Antique Gold Wasli Decorative Section Divider -->
-    <div class="wasli-gold-divider" aria-hidden="true">
-      <span class="wasli-divider-line"></span>
-      <span class="wasli-divider-motif">
-        <svg class="wasli-divider-svg" viewBox="0 0 90 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M45 4 C43 9 40 14 36 17 C42 17 45 13 45 13 C45 13 48 17 54 17 C50 14 47 9 45 4 Z" fill="currentColor" opacity="0.85"/>
-          <path d="M45 10 C42 13 38 16 33 16 C38 18 43 15 44 14" stroke="#8c713b" stroke-width="0.8"/>
-          <path d="M45 10 C48 13 52 16 57 16 C52 18 47 15 46 14" stroke="#8c713b" stroke-width="0.8"/>
-          <circle cx="45" cy="18" r="1.5" fill="#8c713b"/>
-          <path d="M35 15 C26 15 20 9 10 12 C6 13 2 12 0 12" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
-          <path d="M22 13 Q25 9 20 8 Q19 11 22 13 Z" fill="currentColor" opacity="0.6"/>
-          <path d="M55 15 C64 15 70 9 80 12 C84 13 88 12 90 12" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
-          <path d="M68 13 Q65 9 70 8 Q71 11 68 13 Z" fill="currentColor" opacity="0.6"/>
-        </svg>
-      </span>
-      <span class="wasli-divider-line right"></span>
-    </div>
-
     <!-- =========================================================================
-         4. "EXPLORE BY ART FORM" SECTION (Exact Reference Layout: 4 Rounded Cards)
+         3. SELECTED ARTWORKS (Display Only — Zero Prices / Zero Repetition)
          ========================================================================= -->
     <section class="art-forms-section" id="art-forms" aria-labelledby="art-forms-title">
       <div class="section-container">
@@ -719,12 +428,12 @@
           <div>
             <div class="section-kicker">
               <span class="kicker-rule"></span>
-              EXHIBITION &amp; ARCHIVE &bull; DISPLAY ONLY
+              FROM OUR ATELIER &bull; DISPLAY ONLY
             </div>
-            <h2 class="section-main-title" id="art-forms-title">Studio Showcase &amp; Archive</h2>
+            <h2 class="section-main-title" id="art-forms-title">Selected Artworks</h2>
           </div>
-          <a href="shop.html" class="view-all-link">
-            View Shop (18)
+          <a href="story.html" class="view-all-link">
+            Meet the Artists
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <line x1="5" y1="12" x2="19" y2="12"></line>
               <polyline points="12 5 19 12 12 19"></polyline>
@@ -831,343 +540,18 @@
           </article>
         </div>
 
-        <!-- Shop Highlight Banner (Direct Path to 18 Available Works) -->
-        <div class="home-shop-banner">
-          <div>
-            <div class="section-kicker" style="margin-bottom: 0.25rem;">
-              <span class="kicker-rule"></span>
-              AVAILABLE FROM THE ATELIER
-            </div>
-            <h3>18 Hand-Painted Miniature Works Available</h3>
-            <p>Explore Kangra, Bikaner, botanical floral, and 22K gold miniature paintings crafted on handmade paper — enquire directly on WhatsApp for pricing.</p>
-          </div>
+        <!-- Explore Collections Primary CTA -->
+        <div class="home-explore-cta-wrap">
+          <p>Discover 18 hand-painted miniature works currently available from our Jaipur atelier.</p>
           <a href="shop.html" class="btn-gold-solid">
-            Visit Shop &amp; Enquire &rarr;
+            Explore Collections
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              style="width:1rem;height:1rem;" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
           </a>
         </div>
-      </div>
-    </section>
-
-    <!-- Antique Gold Wasli Decorative Section Divider -->
-    <div class="wasli-gold-divider" aria-hidden="true">
-      <span class="wasli-divider-line"></span>
-      <span class="wasli-divider-motif">
-        <svg class="wasli-divider-svg" viewBox="0 0 90 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M45 4 C43 9 40 14 36 17 C42 17 45 13 45 13 C45 13 48 17 54 17 C50 14 47 9 45 4 Z" fill="currentColor" opacity="0.85"/>
-          <path d="M45 10 C42 13 38 16 33 16 C38 18 43 15 44 14" stroke="#8c713b" stroke-width="0.8"/>
-          <path d="M45 10 C48 13 52 16 57 16 C52 18 47 15 46 14" stroke="#8c713b" stroke-width="0.8"/>
-          <circle cx="45" cy="18" r="1.5" fill="#8c713b"/>
-          <path d="M35 15 C26 15 20 9 10 12 C6 13 2 12 0 12" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
-          <path d="M22 13 Q25 9 20 8 Q19 11 22 13 Z" fill="currentColor" opacity="0.6"/>
-          <path d="M55 15 C64 15 70 9 80 12 C84 13 88 12 90 12" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
-          <path d="M68 13 Q65 9 70 8 Q71 11 68 13 Z" fill="currentColor" opacity="0.6"/>
-        </svg>
-      </span>
-      <span class="wasli-divider-line right"></span>
-    </div>
-
-    <!-- =========================================================================
-         6. THE MASTERS' LINEAGE & ROYAL HERITAGE INTERLUDE (image3.jpeg)
-         ========================================================================= -->
-    <section class="heritage-interlude-section" id="story" aria-labelledby="heritage-title">
-      <div class="section-container">
-        <div class="heritage-grid">
-          <div class="heritage-visual">
-            <div class="heritage-frame">
-              <img src="images/home-artist-omprakash.jpg"
-                alt="Senior Artist Om Prakash Kumawat standing beside his framed miniature painting at an exhibition" loading="lazy"
-                style="object-fit: contain; object-position: center center;">
-            </div>
-            <div class="heritage-badge">
-              "Every brushstroke carries 500 years of living history."
-            </div>
-          </div>
-          <div class="heritage-copy">
-            <div class="section-kicker">
-              <span class="kicker-rule"></span>
-              OUR STORY &bull; LIVING TRADITION
-            </div>
-            <h2 id="heritage-title">An Artistic Legacy Across Generations</h2>
-            <p class="heritage-lead">
-              Two artists, two unique creative journeys, and one shared passion — keeping India's traditional miniature
-              art alive.
-            </p>
-            <p>
-              Based in Jaipur, OP &amp; PRIYANKA KUMAWAT MINIATURE ART brings together the experience of Senior Artist <strong
-                class="story-artist-name">Om Prakash Kumawat</strong> and the creativity of <strong
-                class="story-artist-name">Priyanka Kumawat</strong>, his daughter and artistic successor.
-            </p>
-            <p>
-              With over 26 years of experience, <strong class="story-artist-name">Om Prakash Kumawat</strong> has
-              dedicated his life to mastering the traditional Indian miniature painting style. Continuing this artistic
-              journey, <strong class="story-artist-name">Priyanka</strong> brings her own creativity, ideas, and
-              artistic expression to this beautiful tradition.
-            </p>
-            <p>
-              Together, they create artworks that connect India's rich artistic heritage with a new generation, using
-              traditional techniques, handmade Wasli paper, and fine detailing.
-            </p>
-            <div class="heritage-tagline">
-              A tradition passed down. A new vision carried forward.
-            </div>
-            <div class="heritage-actions">
-              <a href="story.html" class="btn-gold-solid">
-                Read Master's Journey
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  style="width:1rem;height:1rem;" aria-hidden="true">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </a>
-              <button type="button" class="btn-gold-outline" data-action="open-commission-modal">
-                Request Custom Commission
-              </button>
-            </div>
-            <div style="margin-top: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start;">
-              <span
-                style="font-size: 0.76rem; color: #a8b8ae; text-transform: uppercase; letter-spacing: 0.08em; font-family: var(--font-sans);">Official
-                Instagram:</span>
-              <a href="https://www.instagram.com/op_kumawat_art" target="_blank" rel="noopener noreferrer"
-                class="social-card-insta-btn">
-                <svg class="icon-instagram-svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor"
-                  aria-hidden="true">
-                  <path
-                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                </svg>
-                <span>@op_kumawat_art</span>
-              </a>
-              <a href="https://www.instagram.com/kumawatpriyanka786" target="_blank" rel="noopener noreferrer"
-                class="social-card-insta-btn">
-                <svg class="icon-instagram-svg" viewBox="0 0 24 24" width="14" height="14" fill="currentColor"
-                  aria-hidden="true">
-                  <path
-                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                </svg>
-                <span>@kumawatpriyanka786</span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Senior Artist Om Prakash Kumawat: Experience & Contribution to Art Preservation -->
-        <div class="artist-profile-cards" aria-label="Om Prakash Kumawat Experience and Art Preservation">
-          <div class="artist-detail-card">
-            <span class="artist-detail-kicker">Om Prakash Kumawat &bull; 26 Years of Experience</span>
-            <h3>Experience</h3>
-            <ol class="artist-exp-list">
-              <li><span class="artist-exp-num">01</span><span>Anandpur Sahib Museum (2013–14)</span></li>
-              <li><span class="artist-exp-num">02</span><span>Rashtrapati Bhavan, Central Hall &amp; Main Gallery (2019–20)</span></li>
-              <li><span class="artist-exp-num">03</span><span>Shri Amit Shah&rsquo;s Residence (Home Minister)</span></li>
-              <li><span class="artist-exp-num">04</span><span>Prime Minister&rsquo;s Office, Main Gallery Dome (2019)</span></li>
-              <li><span class="artist-exp-num">05</span><span>Delhi Vidhan Sabha, Ceiling (2020)</span></li>
-              <li><span class="artist-exp-num">06</span><span>Portraits of several eminent personalities</span></li>
-              <li><span class="artist-exp-num">07</span><span><strong>ITM University, Gwalior, M.P.</strong> &mdash; Sept&ndash;Oct 2025 (Miniature Painting Workshop; artwork published on the cover of <em>&ldquo;लोहिया के राम&rdquo;</em>)</span></li>
-            </ol>
-          </div>
-
-          <div class="artist-detail-card">
-            <span class="artist-detail-kicker">Keeping Heritage Alive</span>
-            <h3>Contribution to Art Preservation</h3>
-            <ul class="artist-preserv-list">
-              <li>Traditional miniature art is facing challenges due to declining artist support.</li>
-              <li>Training young artists in classical miniature painting.</li>
-              <li>Supporting experienced artisans across Rajasthan.</li>
-              <li>Promoting traditional miniature techniques for the next generation.</li>
-              <li>Working across diverse traditional styles &mdash; <strong>Kangra, Kota-Bundi, Bikaner, Mewar, Punjab, Deccan, Jaipur, Alwar, Mughal</strong>, and more &mdash; using natural stone colours and real gold (<strong>Hilkari</strong>).</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Chronological Selected Exhibitions & Workshops (2025–2026) -->
-        <div class="artist-exhibitions-wrap" aria-label="Selected Exhibitions and Workshops 2025 to 2026">
-          <div class="artist-exhibitions-header">
-            <h3>Selected Exhibitions &amp; Workshops (2025&ndash;2026)</h3>
-            <span class="artist-detail-kicker" style="margin: 0;">Chronological Highlights</span>
-          </div>
-          <div class="artist-exhibitions-grid">
-            <div class="artist-exh-item">
-              <span class="artist-exh-date">Sept&ndash;Oct 2025</span>
-              <h4 class="artist-exh-title">ITM University, Gwalior</h4>
-              <p class="artist-exh-note">Miniature Painting Workshop; artwork published on cover of <em>&ldquo;लोहिया के राम&rdquo;</em>.</p>
-            </div>
-            <div class="artist-exh-item">
-              <span class="artist-exh-date">24 Oct&ndash;2 Nov 2025 &bull; 10 Days</span>
-              <h4 class="artist-exh-title">Mandapo, Fort, Mumbai</h4>
-              <p class="artist-exh-note">Solo Show <em>&ldquo;The Breath of Lineage&rdquo;</em>, curated by Padma Shri Vijay Sharma.</p>
-            </div>
-            <div class="artist-exh-item">
-              <span class="artist-exh-date">13&ndash;20 May 2026 &bull; 8 Days</span>
-              <h4 class="artist-exh-title">AIM Gallery, Chandigarh</h4>
-              <p class="artist-exh-note"><em>&ldquo;Indian Miniature School of Art Experiential&rdquo;</em>, Sector-21.</p>
-            </div>
-            <div class="artist-exh-item">
-              <span class="artist-exh-date">20&ndash;24 June 2026 &bull; 5 Days</span>
-              <h4 class="artist-exh-title">Kala Manthan (S4), Dehradun</h4>
-              <p class="artist-exh-note">National exhibition &amp; art camp; honoured young student winners.</p>
-            </div>
-            <div class="artist-exh-item">
-              <span class="artist-exh-date">Dec 2026 &bull; 1 Week</span>
-              <h4 class="artist-exh-title">The Kunj, New Delhi</h4>
-              <p class="artist-exh-note"><em>&ldquo;The Week on Kala Manch&rdquo;</em>, Vasant Kunj &mdash; live showcase &amp; demo.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Antique Gold Wasli Decorative Section Divider -->
-    <div class="wasli-gold-divider" aria-hidden="true">
-      <span class="wasli-divider-line"></span>
-      <span class="wasli-divider-motif">
-        <svg class="wasli-divider-svg" viewBox="0 0 90 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M45 4 C43 9 40 14 36 17 C42 17 45 13 45 13 C45 13 48 17 54 17 C50 14 47 9 45 4 Z" fill="currentColor" opacity="0.85"/>
-          <path d="M45 10 C42 13 38 16 33 16 C38 18 43 15 44 14" stroke="#8c713b" stroke-width="0.8"/>
-          <path d="M45 10 C48 13 52 16 57 16 C52 18 47 15 46 14" stroke="#8c713b" stroke-width="0.8"/>
-          <circle cx="45" cy="18" r="1.5" fill="#8c713b"/>
-          <path d="M35 15 C26 15 20 9 10 12 C6 13 2 12 0 12" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
-          <path d="M22 13 Q25 9 20 8 Q19 11 22 13 Z" fill="currentColor" opacity="0.6"/>
-          <path d="M55 15 C64 15 70 9 80 12 C84 13 88 12 90 12" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
-          <path d="M68 13 Q65 9 70 8 Q71 11 68 13 Z" fill="currentColor" opacity="0.6"/>
-        </svg>
-      </span>
-      <span class="wasli-divider-line right"></span>
-    </div>
-
-    <!-- =========================================================================
-         7. ATELIER & STUDIO SECTION (image1.jpeg)
-         ========================================================================= -->
-    <section class="studio-section" id="studio" aria-labelledby="studio-title">
-      <div class="section-container">
-        <div class="studio-grid">
-          <div class="studio-copy">
-            <div class="section-kicker">
-              <span class="kicker-rule"></span>
-              A PLACE FOR PATIENCE
-            </div>
-            <h2 id="studio-title">Welcome to Our Jaipur Atelier</h2>
-            <p>
-              Stone mortars grinding lapis lazuli and malachite, the fragrant scent of antique handmade Wasli paper, and
-              the rhythmic stroke of a single-hair squirrel brush meeting the page in silence.
-            </p>
-            <p>
-              For art connoisseurs, museums, interior designers, and international buyers, our Jaipur studio offers a
-              direct, personal communion with India's sacred artistic genius. We welcome collectors for private viewings
-              and curated commissions.
-            </p>
-            <div style="margin-top: 1.8rem; display: flex; gap: 1rem; flex-wrap: wrap;">
-              <a href="workshops.html" class="btn-hero-explore">
-                Explore Atelier Classes
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </a>
-              <a href="contact.html" class="btn-acquire" style="padding: 0.88rem 1.6rem; border-color: var(--ink);">
-                Book Atelier Visit
-              </a>
-            </div>
-          </div>
-          <div class="studio-photo-frame">
-            <img src="images/home-studio-jaipur.jpg" alt="Inside the sunlit OP &amp; PRIYANKA KUMAWAT miniature art atelier in Jaipur"
-              loading="lazy">
-            <div class="studio-caption">
-              Where hundreds of tiny thoughtful details come alive.
-            </div>
-          </div>
-        </div>
-
-        <!-- Four Key Milestones Strip -->
-        <div class="stats-strip">
-          <div class="stat-box">
-            <div class="stat-num">26+</div>
-            <div class="stat-label">Years Master Artistry</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num">500+</div>
-            <div class="stat-label">Heirloom Works in Collections</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num">18+</div>
-            <div class="stat-label">Countries with Collectors</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num">100%</div>
-            <div class="stat-label">Hand-Ground Natural Minerals</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Antique Gold Wasli Decorative Section Divider -->
-    <div class="wasli-gold-divider" aria-hidden="true">
-      <span class="wasli-divider-line"></span>
-      <span class="wasli-divider-motif">
-        <svg class="wasli-divider-svg" viewBox="0 0 90 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M45 4 C43 9 40 14 36 17 C42 17 45 13 45 13 C45 13 48 17 54 17 C50 14 47 9 45 4 Z" fill="currentColor" opacity="0.85"/>
-          <path d="M45 10 C42 13 38 16 33 16 C38 18 43 15 44 14" stroke="#8c713b" stroke-width="0.8"/>
-          <path d="M45 10 C48 13 52 16 57 16 C52 18 47 15 46 14" stroke="#8c713b" stroke-width="0.8"/>
-          <circle cx="45" cy="18" r="1.5" fill="#8c713b"/>
-          <path d="M35 15 C26 15 20 9 10 12 C6 13 2 12 0 12" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
-          <path d="M22 13 Q25 9 20 8 Q19 11 22 13 Z" fill="currentColor" opacity="0.6"/>
-          <path d="M55 15 C64 15 70 9 80 12 C84 13 88 12 90 12" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
-          <path d="M68 13 Q65 9 70 8 Q71 11 68 13 Z" fill="currentColor" opacity="0.6"/>
-        </svg>
-      </span>
-      <span class="wasli-divider-line right"></span>
-    </div>
-
-    <!-- 3-Step Order & Custom Commission Process -->
-    <section class="home-process-section" aria-labelledby="process-title">
-      <div class="section-container">
-        <div class="section-kicker" style="justify-content: center;">
-          <span class="kicker-rule"></span>
-          SIMPLE &amp; TRANSPARENT
-          <span class="kicker-rule"></span>
-        </div>
-        <h2 class="section-main-title" id="process-title" style="text-align: center; margin-bottom: 0;">How to Acquire or Commission</h2>
-        <div class="home-process-grid">
-          <div class="home-process-card">
-            <span class="home-process-num">STEP 01</span>
-            <h3>Choose or Share Your Idea</h3>
-            <p>Browse our 18 available miniature works or share your custom subject, size, and style directly on WhatsApp.</p>
-          </div>
-          <div class="home-process-card">
-            <span class="home-process-num">STEP 02</span>
-            <h3>Confirm &amp; Track Progress</h3>
-            <p>Custom commissions begin after a 50% advance payment, with regular progress photos shared from our Jaipur studio.</p>
-          </div>
-          <div class="home-process-card">
-            <span class="home-process-num">STEP 03</span>
-            <h3>Balance &amp; Insured Dispatch</h3>
-            <p>Pay the remaining 50% upon completion and receive your signed painting safely packed and dispatched worldwide.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================================
-         8. MADE TO ORDER COMMISSIONS BANNER (Warm Heritage Contrast Above Dark Footer)
-         ========================================================================= -->
-    <section class="bespoke-cta-band">
-      <div class="section-container" style="text-align: center; max-width: 820px;">
-        <div style="font-size: 1.8rem; color: #8c6d2d; margin-bottom: 0.9rem;">◈</div>
-        <div class="section-kicker" style="color: #8c6d2d; justify-content: center;">
-          <span class="kicker-rule" style="background: currentColor;"></span>
-          MADE TO ORDER
-          <span class="kicker-rule" style="background: currentColor;"></span>
-        </div>
-        <h2
-          style="font-family: var(--font-serif); font-size: clamp(2.2rem, 4.2vw, 3.5rem); font-weight: 400; color: #2b1f14; margin-bottom: 1.1rem; line-height: 1.15;">
-          Have a Legacy Masterpiece Painted for Your Home or Gallery
-        </h2>
-        <p style="color: #5c4a38; font-size: 1.02rem; line-height: 1.8; margin-bottom: 2.1rem;">
-          From ancestral royal Durbar portraits to personalized sacred Pichwai paintings, Senior Artist Om Prakash
-          Kumawat crafts one-of-a-kind custom commissions tailored to your family&rsquo;s heritage and architectural space.
-        </p>
-        <button type="button" class="btn-gold-solid gold-pulse-target" data-action="open-commission-modal"
-          style="padding: 1rem 2.2rem; font-size: 0.9rem;">
-          Begin Custom Commission Inquiry &rarr;
-        </button>
       </div>
     </section>
   </main>

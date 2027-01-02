@@ -1898,6 +1898,123 @@
       box-shadow: 0 4px 20px rgba(78, 64, 45, 0.08);
     }
 
+    /* Training, Experience & Preservation Section */
+    .journey-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.8rem;
+      align-items: stretch;
+    }
+
+    .journey-card {
+      background: #fdf8ee;
+      border: 1px solid rgba(191, 163, 106, 0.42);
+      border-top: 3px solid #9d7d3d;
+      border-radius: 8px;
+      padding: clamp(1.6rem, 3vw, 2.3rem);
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 28px rgba(43, 31, 20, 0.05);
+    }
+
+    .journey-card-kicker {
+      font-family: var(--font-display);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #8c6d2d;
+      margin-bottom: 0.35rem;
+    }
+
+    .journey-card h3 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.55rem, 2.3vw, 1.95rem);
+      font-weight: 600;
+      color: #2b1f14;
+      margin: 0 0 1.1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid rgba(191, 163, 106, 0.32);
+      line-height: 1.2;
+    }
+
+    .journey-exp-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.72rem;
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: #4a3a2a;
+    }
+
+    .journey-exp-list li {
+      display: grid;
+      grid-template-columns: 2rem 1fr;
+      gap: 0.5rem;
+      align-items: baseline;
+    }
+
+    .journey-exp-num {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #8c6d2d;
+      letter-spacing: 0.06em;
+    }
+
+    .journey-preserv-panel {
+      margin-top: 1.8rem;
+      background: #f8f2e7;
+      border: 1px solid rgba(191, 163, 106, 0.42);
+      border-radius: 8px;
+      padding: clamp(1.6rem, 3vw, 2.2rem);
+    }
+
+    .journey-preserv-panel h3 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+      font-weight: 600;
+      color: #2b1f14;
+      margin: 0.25rem 0 1rem;
+      line-height: 1.2;
+    }
+
+    .journey-preserv-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem 2rem;
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: #4a3a2a;
+    }
+
+    .journey-preserv-list li {
+      position: relative;
+      padding-left: 1.25rem;
+    }
+
+    .journey-preserv-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      top: 0.1em;
+      color: #8c6d2d;
+      font-size: 0.72rem;
+    }
+
+    @media (max-width: 980px) {
+      .journey-grid-2,
+      .journey-preserv-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 768px) {
       .exhibition-grid-3 {
         grid-template-columns: 1fr;
@@ -2133,8 +2250,8 @@
                 <div class="hero-metric-label">Years of Mastery</div>
               </div>
               <div class="hero-metric-item">
-                <div class="hero-metric-num">9+</div>
-                <div class="hero-metric-label">Artistic Traditions</div>
+                <div class="hero-metric-num">18+</div>
+                <div class="hero-metric-label">Countries Collected</div>
               </div>
               <div class="hero-metric-item">
                 <div class="hero-metric-num">100%</div>
@@ -2150,12 +2267,12 @@
               <a href="#meet-the-artists" class="btn-story-primary">
                 Meet the Artists &darr;
               </a>
-              <a href="#press-recognition" class="btn-story-secondary">
-                Press Coverage &darr;
+              <a href="#training-experience" class="btn-story-secondary">
+                Training &amp; Experience &darr;
               </a>
-              <a href="#exhibition-chronicles" class="btn-story-secondary"
+              <a href="#artistic-philosophy" class="btn-story-secondary"
                 style="border-color: var(--gold-border); color: var(--gold-light);">
-                Exhibitions &darr;
+                Artistic Philosophy &darr;
               </a>
             </div>
           </div>
@@ -2187,133 +2304,6 @@
               </p>
               <span>Om Prakash Kumawat &bull; Senior Artist</span>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================================
-         2. SECTION: OUR HERITAGE (Journey, Traditional Techniques, Atelier)
-         ======================================================================== -->
-    <section class="story-section bg-paper" id="heritage">
-
-      <div class="section-container">
-        <div class="story-section-header">
-          <div class="story-kicker">
-            <span class="story-kicker-rule"></span>
-            THE SACRED CRAFT &bull; JAIPUR
-            <span class="story-kicker-rule"></span>
-          </div>
-          <h2 class="story-title">Our Heritage &amp; The Sacred Atelier</h2>
-          <p class="story-lead">
-            Centuries of knowledge, mineral alchemy, and Guru-Shishya devotion preserved untouched by modern
-            mechanization.
-          </p>
-        </div>
-
-        <div class="heritage-intro-grid">
-          <div class="heritage-text-block">
-            <p>
-              The artistic journey of <strong>OP &amp; PRIYANKA KUMAWAT MINIATURE ART</strong> is grounded in the
-              historic
-              Guru-Shishya parampara of Rajasthan. In an era dominated by synthetic pigments and fleeting digital
-              reproductions, our atelier continues to practice miniature painting exactly as it was conceived in royal
-              karkhanas over six centuries ago.
-            </p>
-            <p>
-              Every artwork represents weeks and often months of solitary discipline. The process begins not on paper,
-              but in the patient gathering of earth’s rarest elements: unearthing semi-precious lapis lazuli and
-              malachite, harvesting wild gum arabic from acacia trees, and preparing archival Wasli surfaces capable of
-              surviving for centuries without yellowing or decay.
-            </p>
-            <div class="heritage-quote-banner">
-              <blockquote>
-                "To create a traditional miniature is to surrender completely to patience. You do not paint through
-                haste; you hold your breath and steady your gaze until the universe appears without a single flaw."
-              </blockquote>
-              <cite>Atelier Philosophy &bull; OP &amp; PRIYANKA KUMAWAT</cite>
-            </div>
-          </div>
-
-          <div class="heritage-media-stack">
-            <div class="heritage-media-card" data-full-image="images/pigment-seashells-mandala.jpg"
-              data-image-alt="Handmade natural gemstone pigments in authentic ocean seashells arranged in floral mandala">
-              <img src="images/pigment-seashells-mandala.jpg"
-                alt="Mandala of natural mineral pigments inside authentic ocean seashells" loading="lazy">
-              <div class="heritage-media-caption">
-                <strong>Natural Mineral Pigments:</strong> Raw lapis lazuli, malachite, yellow ochre, and cinnabar
-                ground in real ocean seashells with natural gum arabic.
-              </div>
-            </div>
-            <div class="heritage-media-card" data-full-image="images/hilkari-22k-gold-cups.jpg"
-              data-image-alt="22K pure Hilkari liquid gold in ceramic cups for miniature illumination">
-              <img src="images/hilkari-22k-gold-cups.jpg"
-                alt="22K Hilkari gold leaf ground into liquid gold in ceramic cups" loading="lazy">
-              <div class="heritage-media-caption">
-                <strong>22K Hilkari Gold:</strong> Genuine twenty-two-karat gold leaf levigated with wild acacia gum for
-                royal court illumination.
-              </div>
-            </div>
-            <div class="heritage-media-card" data-full-image="images/jaipur-studio-interior.jpg"
-              data-image-alt="Inside the sunlit OP &amp; PRIYANKA KUMAWAT atelier in Jaipur">
-              <img src="images/jaipur-studio-interior.jpg"
-                alt="The sunlit OP &amp; PRIYANKA KUMAWAT miniature art atelier studio in Jaipur" loading="lazy">
-              <div class="heritage-media-caption">
-                <strong>The Jaipur Atelier Sanctuary:</strong> Low chowki desks, masnads, and jars of mineral ores where
-                generations create in meditative stillness.
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- The 4 Pillars of Classical Miniature Alchemy -->
-        <div class="techniques-grid-4">
-          <div class="technique-card">
-            <div class="technique-num">Pillar 01</div>
-            <div class="technique-icon">◈</div>
-            <h3>Handmade Wasli Paper</h3>
-            <p>
-              Multiple layers of unbleached sunn-hemp and pure cotton rag paper bound with natural wheat starch, dried
-              under the Jaipur sun, and burnished for days with a smooth agate stone (<em>gholta</em>) to produce a
-              porcelain-like, non-porous surface.
-            </p>
-            <span class="technique-tag">Archival Lifespan 500+ Yrs</span>
-          </div>
-
-          <div class="technique-card">
-            <div class="technique-num">Pillar 02</div>
-            <div class="technique-icon">✦</div>
-            <h3>100% Mineral Pigments</h3>
-            <p>
-              Authentic semi-precious mineral stones ground by hand with pestle and mortar: lapis lazuli for ultramarine
-              blues, malachite for deep jade greens, cinnabar (<em>hinglu</em>) for vermilion, and conch shell white
-              cured in seashells with babool gum.
-            </p>
-            <span class="technique-tag">Pure Gemstone Ores</span>
-          </div>
-
-          <div class="technique-card">
-            <div class="technique-num">Pillar 03</div>
-            <div class="technique-icon">✒</div>
-            <h3>Single-Hair Squirrel Brush</h3>
-            <p>
-              Hand-crafted brushes (<em>kalam</em>) fashioned from winter hairs of mountain squirrels, bound delicately
-              inside bird quills with silk thread. The brush tapers to a single micro-point capable of executing the
-              famed <em>pardaz</em> stippling.
-            </p>
-            <span class="technique-tag">Microscopic Precision</span>
-          </div>
-
-          <div class="technique-card">
-            <div class="technique-num">Pillar 04</div>
-            <div class="technique-icon">★</div>
-            <h3>22K Hilkari Gold</h3>
-            <p>
-              Pure twenty-two-karat gold leaf rubbed patiently between the hands with honey and gum arabic into liquid
-              gold pigment. Once painted on royal robes and jewelry, it is burnished with an agate needle for an
-              enduring celestial luster.
-            </p>
-            <span class="technique-tag">Pure 22K Leaf Levigation</span>
           </div>
         </div>
       </div>
@@ -2557,840 +2547,75 @@
     </section>
 
     <!-- ========================================================================
-         4. SECTION: PRESS & NATIONAL RECOGNITION (Newspaper Features & Media Archives)
+         3. SECTION: TRAINING, EXPERIENCE & PRESERVATION
          ======================================================================== -->
-    <section class="story-section bg-paper" id="press-recognition">
-      <div class="section-container">
-        <div class="story-section-header press-section-intro">
-          <div class="story-kicker">
-            <span class="story-kicker-rule"></span>
-            NATIONAL CRITICAL ACCLAIM &bull; PRESS ARCHIVE
-            <span class="story-kicker-rule"></span>
-          </div>
-          <h2 class="story-title">Press Coverage &amp; Royal Provenance</h2>
-          <p class="story-lead">
-            Documented by India's leading national publications, premier art critics, and institutional collectors for
-            museum-grade authenticity and monumental commissions.
-          </p>
-        </div>
-
-        <div class="press-editorial-grid">
-          <!-- Press Card 1: Dainik Bhaskar -->
-          <article class="press-card">
-            <div class="press-img-wrap" data-full-image="images/press-dainik-bhaskar.jpg"
-              data-image-alt="Dainik Bhaskar City Life feature on Om Prakash and Priyanka Kumawat miniature art">
-              <img src="images/press-dainik-bhaskar.jpg"
-                alt="Dainik Bhaskar newspaper article on miniature painting dedication" loading="lazy">
-              <span class="press-badge-tag">Dainik Bhaskar &bull; City Life</span>
-              <div class="press-zoom-pill">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
-                  <circle cx="11" cy="11" r="8"></circle>
-                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
-                Read Press Clipping
-              </div>
-            </div>
-            <div class="press-card-body">
-              <div class="press-publication-row">
-                <span>Dainik Bhaskar &bull; Chandigarh</span>
-                <span>14 May 2026</span>
-              </div>
-              <h3 class="press-headline-hindi">
-                "आंख और ध्यान पूरी तरह समर्पित करना पड़ता है तब बनती है मिनिएचर पेंटिंग"
-              </h3>
-              <p class="press-headline-en">
-                "Complete dedication of eye and mind: the solitary meditation of creating Indian miniature paintings."
-              </p>
-              <p class="press-narrative-summary">
-                Extensive coverage of Senior Artist Om Prakash Kumawat and Artist Priyanka Kumawat’s solo exhibition
-                at AIM Gallery, Sector-21, Chandigarh. Highlights their historic masterpiece depicting the monumental
-                <strong>Maharaja Ranjit Singh Court Durbar</strong>, created over five dedicated years of rigorous
-                single-hair squirrel brushwork, along with prestigious state exhibitions and cultural gatherings.
-              </p>
-              <div class="press-highlights-pills">
-                <span class="press-pill">Historic Durbar Chronicle</span>
-                <span class="press-pill">Solo Gallery Exhibition</span>
-                <span class="press-pill">Traditional Miniature Mastery</span>
-                <span class="press-pill">5 Years Disciplined Creation</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Press Card 2: Dainik Jagran City Spice -->
-          <article class="press-card">
-            <div class="press-img-wrap" data-full-image="images/press-jagran-cityspice.jpg"
-              data-image-alt="Dainik Jagran City Spice feature on Om Prakash and Priyanka Kumawat live workshop">
-              <img src="images/press-jagran-cityspice.jpg"
-                alt="Dainik Jagran feature on miniature art heritage and live painting" loading="lazy">
-              <span class="press-badge-tag">Dainik Jagran &bull; City Spice</span>
-              <div class="press-zoom-pill">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
-                  <circle cx="11" cy="11" r="8"></circle>
-                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
-                Read Press Clipping
-              </div>
-            </div>
-            <div class="press-card-body">
-              <div class="press-publication-row">
-                <span>Dainik Jagran &bull; Punjab &amp; Chandigarh</span>
-                <span>14 May 2026</span>
-              </div>
-              <h3 class="press-headline-hindi">
-                "मिनिएचर पेंटिंग का महत्व बताने के साथ विरासत से करवाया जा रहा रूबरू"
-              </h3>
-              <p class="press-headline-en">
-                "Connecting modern audiences to royal heritage while demonstrating the sacred importance of
-                classical miniature art."
-              </p>
-              <p class="press-narrative-summary">
-                Special editorial profile on Priyanka Kumawat painting live at the atelier workshop curated by Art,
-                Ink &amp; Musings Gallery. Details the authentic preparation of natural stone colors ground in
-                authentic ocean seashells (lapis lazuli, malachite, turquoise, indigo), the application of pure 22K
-                gold foil, and Priyanka’s generational philosophy of preserving timeless techniques while bringing
-                fresh narrative poetics.
-              </p>
-              <div class="press-highlights-pills">
-                <span class="press-pill">Live Atelier Demonstration</span>
-                <span class="press-pill">Natural Gemstone Colors</span>
-                <span class="press-pill">23K Gold Illumination</span>
-                <span class="press-pill">Father-Daughter Heritage</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Press Card 3: Kala Manthan -->
-          <article class="press-card">
-            <div class="press-img-wrap" data-full-image="images/press-kala-manthan.jpg"
-              data-image-alt="Kala Manthan national cultural feature by art critic Pankaj Tiwari">
-              <img src="images/press-kala-manthan.jpg" alt="Kala Manthan art critique highlighting Om Prakash Kumawat"
-                loading="lazy">
-              <span class="press-badge-tag">Kala Manthan &bull; National Review</span>
-              <div class="press-zoom-pill">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
-                  <circle cx="11" cy="11" r="8"></circle>
-                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
-                Read Critique
-              </div>
-            </div>
-            <div class="press-card-body">
-              <div class="press-publication-row">
-                <span>Kala Manthan &bull; Critic Pankaj Tiwari</span>
-                <span>National Cultural Forum</span>
-              </div>
-              <h3 class="press-headline-hindi">
-                "कला मंथन - सृजनशील कलाकारों का सजग मंच"
-              </h3>
-              <p class="press-headline-en">
-                "Kala Manthan: The conscientious forum honoring master artists upholding India's living heritage."
-              </p>
-              <p class="press-narrative-summary">
-                Critical retrospective celebrating Senior Artist Om Prakash Kumawat’s 26+ years devoted
-                exclusively to traditional Rajasthani miniature painting, royal procession folios, and folk
-                deities like Pabuji and Devnarayan Ji. Highlights his uncompromising refusal of modern shortcuts
-                or synthetic media, celebrating his masterworks shown at premier state and national art conclaves
-                across India.
-              </p>
-              <div class="press-highlights-pills">
-                <span class="press-pill">26+ Years Classical Devotion</span>
-                <span class="press-pill">Rajasthani Court Traditions</span>
-                <span class="press-pill">Pabuji &amp; Royal Processions</span>
-                <span class="press-pill">Art Critic Acclaim</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Press Card 4: AIM Gallery Monograph -->
-          <article class="press-card">
-            <div class="press-img-wrap" data-full-image="images/priyanka-artist-brochure.jpg"
-              data-image-alt="AIM Gallery official monograph on Miniature Art Specialist Priyanka Kumawat">
-              <img src="images/priyanka-artist-brochure.jpg"
-                alt="AIM Gallery brochure documenting Priyanka Kumawat's artistic practice" loading="lazy">
-              <span class="press-badge-tag">AIM Gallery &bull; Official Monograph</span>
-              <div class="press-zoom-pill">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
-                  <circle cx="11" cy="11" r="8"></circle>
-                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
-                View Monograph
-              </div>
-            </div>
-            <div class="press-card-body">
-              <div class="press-publication-row">
-                <span>AIM Gallery &bull; Art &bull; Ink &bull; Musings</span>
-                <span>Exhibition Publication</span>
-              </div>
-              <h3 class="press-headline-hindi">
-                "Indian Miniature School of Art Experiential &bull; Know The Artist"
-              </h3>
-              <p class="press-headline-en">
-                "Priyanka Kumawat &bull; Dedicated miniature art specialist carrying forward a rich artistic
-                legacy."
-              </p>
-              <p class="press-narrative-summary">
-                Official curatorial monograph highlighting Priyanka Kumawat’s specialized practice across Kangra
-                and Rajasthani miniature traditions. Documents her use of handmade Wasli paper, natural stone
-                and plant-based pigments, and delicate gold leaf detailing, focusing on classical spiritual
-                narratives from Krishna Leela and the Ramayana with refined emotional subtlety.
-              </p>
-              <div class="press-highlights-pills">
-                <span class="press-pill">Kangra &amp; Rajasthani Mastery</span>
-                <span class="press-pill">Krishna Leela &amp; Ramayana</span>
-                <span class="press-pill">Handmade Wasli &amp; Stone Pigments</span>
-                <span class="press-pill">Institutional Documentation</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================================
-         4. SECTION: THE ARTISTIC SCHOOLS (Horizontal Editorial Layout)
-         ======================================================================== -->
-    <section class="story-section schools-editorial-section" id="artistic-schools">
-
+    <section class="story-section bg-paper" id="training-experience">
       <div class="section-container">
         <div class="story-section-header">
           <div class="story-kicker">
             <span class="story-kicker-rule"></span>
-            MASTERING THE DIVERSE ARTISTIC TRADITIONS OF INDIAN MINIATURE PAINTING
+            ARTISTIC JOURNEY &bull; TRAINING &amp; EXPERIENCE
             <span class="story-kicker-rule"></span>
           </div>
-          <h2 class="story-title">Mastering the Diverse Artistic Traditions of Indian Miniature Painting</h2>
+          <h2 class="story-title">Training, Experience &amp; Preservation</h2>
           <p class="story-lead">
-            Explore the diverse Indian miniature painting traditions mastered by Senior Artist Om Prakash Kumawat and
-            nurtured within our atelier.
+            Over two and a half decades of disciplined practice, institutional commissions, and direct Guru-Shishya mentorship passed down across generations.
           </p>
         </div>
 
-        <!-- Schools Navigation Controls -->
-        <div class="schools-nav-controls">
-          <div class="schools-counter-box">
-            Showing <strong id="school-current-num">01</strong> of <strong>09</strong> Artistic Traditions
-          </div>
-          <div class="schools-arrow-btns">
-            <button type="button" class="btn-school-nav" id="btn-schools-prev" aria-label="Previous school">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                style="width:1.2rem;height:1.2rem;" aria-hidden="true">
-                <polyline points="15 18 9 12 15 6"></polyline>
-              </svg>
-            </button>
-            <button type="button" class="btn-school-nav" id="btn-schools-next" aria-label="Next school">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                style="width:1.2rem;height:1.2rem;" aria-hidden="true">
-                <polyline points="9 18 15 12 9 6"></polyline>
-              </svg>
-            </button>
-          </div>
-        </div>
-
-        <!-- Quick Filter Pills -->
-        <div class="schools-filter-track" role="tablist" aria-label="Filter school folios">
-          <button type="button" class="school-pill-btn active" data-school-index="0">01. Mewar</button>
-          <button type="button" class="school-pill-btn" data-school-index="1">02. Mughal</button>
-          <button type="button" class="school-pill-btn" data-school-index="2">03. Kangra</button>
-          <button type="button" class="school-pill-btn" data-school-index="3">04. Kota-Bundi</button>
-          <button type="button" class="school-pill-btn" data-school-index="4">05. Bikaner</button>
-          <button type="button" class="school-pill-btn" data-school-index="5">06. Punjab</button>
-          <button type="button" class="school-pill-btn" data-school-index="6">07. Deccan</button>
-          <button type="button" class="school-pill-btn" data-school-index="7">08. Jaipur</button>
-          <button type="button" class="school-pill-btn" data-school-index="8">09. Alwar</button>
-        </div>
-
-        <!-- Horizontal Scrollable Viewport -->
-        <div class="schools-horizontal-viewport" id="schools-viewport">
-          <div class="schools-cards-track" id="schools-track">
-            <!-- 1. MEWAR SCHOOL -->
-            <article class="school-folio-card" data-index="1">
-              <div class="school-folio-img-wrap" data-full-image="images/school_rajasthani.jpg"
-                data-image-alt="Mewar School Classical Indian Miniature Painting">
-                <img src="images/school_rajasthani.jpg" alt="Mewar School Miniature Art" loading="lazy">
-                <span class="school-folio-badge">Rajasthan &bull; 16th–18th C.</span>
-                <div class="school-folio-zoom" title="Inspect artwork">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    style="width:1rem;height:1rem;" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                </div>
-              </div>
-              <div class="school-folio-body">
-                <div class="school-num-index">Tradition 01</div>
-                <h3>Mewar School</h3>
-                <div class="school-region-sub">Udaipur, Rajasthan</div>
-                <p>
-                  Celebrated for bold emotional intensity, deep cinnabar reds, bright saffron yellows, and vigorous line
-                  rhythms depicting devotional Krishna Leela and Ramayana narratives.
-                </p>
-                <div class="school-hallmarks-list">
-                  <strong>Mastery Focus:</strong> Saturated mineral grounds, expressive fish-shaped eyes, and rhythmic
-                  multi-register court compositions.
-                </div>
-              </div>
-            </article>
-
-            <!-- 2. MUGHAL SCHOOL -->
-            <article class="school-folio-card" data-index="2">
-              <div class="school-folio-img-wrap" data-full-image="images/school_mughal.jpg"
-                data-image-alt="Mughal Imperial Court Indian Miniature Painting">
-                <img src="images/school_mughal.jpg" alt="Mughal School Miniature Art" loading="lazy">
-                <span class="school-folio-badge">Imperial Court &bull; 16th–18th C.</span>
-                <div class="school-folio-zoom" title="Inspect artwork">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    style="width:1rem;height:1rem;" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                </div>
-              </div>
-              <div class="school-folio-body">
-                <div class="school-num-index">Tradition 02</div>
-                <h3>Mughal School</h3>
-                <div class="school-region-sub">Delhi &amp; Agra Imperial Durbars</div>
-                <p>
-                  Unrivaled naturalism, subtle facial modelling, jewel-like floral arabesque margins (<em>hashiya</em>),
-                  and grand court gatherings illuminated with pure 22K Hilkari gold.
-                </p>
-                <div class="school-hallmarks-list">
-                  <strong>Mastery Focus:</strong> Single-hair squirrel portrait realism, architectural perspective, and
-                  gold embroidery rendering.
-                </div>
-              </div>
-            </article>
-
-            <!-- 3. KANGRA SCHOOL -->
-            <article class="school-folio-card" data-index="3">
-              <div class="school-folio-img-wrap" data-full-image="images/school_pahari.jpg"
-                data-image-alt="Kangra Pahari School Indian Miniature Painting">
-                <img src="images/school_pahari.jpg" alt="Kangra School Miniature Art" loading="lazy">
-                <span class="school-folio-badge">Pahari Hills &bull; 18th C.</span>
-                <div class="school-folio-zoom" title="Inspect artwork">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    style="width:1rem;height:1rem;" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                </div>
-              </div>
-              <div class="school-folio-body">
-                <div class="school-num-index">Tradition 03</div>
-                <h3>Kangra School</h3>
-                <div class="school-region-sub">Himachal Pradesh (Pahari)</div>
-                <p>
-                  Lyrical poetic grace, tender emotional depth, and serene Himalayan landscapes depicting Radha and
-                  Krishna's divine love amidst blossoming groves and gentle monsoons.
-                </p>
-                <div class="school-hallmarks-list">
-                  <strong>Mastery Focus:</strong> Graceful feminine contours, delicate facial features, and soft,
-                  luminous pastel color harmonies.
-                </div>
-              </div>
-            </article>
-
-            <!-- 4. KOTA-BUNDI SCHOOL -->
-            <article class="school-folio-card" data-index="4">
-              <div class="school-folio-img-wrap" data-full-image="images/image4.jpeg"
-                data-image-alt="Kota-Bundi School Dynamic Indian Miniature Painting">
-                <img src="images/image4.jpeg" alt="Kota-Bundi School Miniature Art" loading="lazy">
-                <span class="school-folio-badge">Hadoti Region &bull; 17th–18th C.</span>
-                <div class="school-folio-zoom" title="Inspect artwork">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    style="width:1rem;height:1rem;" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                </div>
-              </div>
-              <div class="school-folio-body">
-                <div class="school-num-index">Tradition 04</div>
-                <h3>Kota-Bundi School</h3>
-                <div class="school-region-sub">Hadoti, Rajasthan</div>
-                <p>
-                  Renowned for dramatic hunting expeditions, stormy monsoon skies with golden lightning, dense tropical
-                  foliage, and extraordinary dynamism in portraying wildlife and elephants.
-                </p>
-                <div class="school-hallmarks-list">
-                  <strong>Mastery Focus:</strong> Malachite emerald greens, swirling monsoon clouds, and kinetic animal
-                  anatomy.
-                </div>
-              </div>
-            </article>
-
-            <!-- 5. BIKANER SCHOOL -->
-            <article class="school-folio-card" data-index="5">
-              <div class="school-folio-img-wrap" data-full-image="images/dropdown_art.jpg"
-                data-image-alt="Bikaner School Refined Indian Miniature Painting">
-                <img src="images/dropdown_art.jpg" alt="Bikaner School Miniature Art" loading="lazy">
-                <span class="school-folio-badge">Thar Desert Court &bull; 17th C.</span>
-                <div class="school-folio-zoom" title="Inspect artwork">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    style="width:1rem;height:1rem;" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                </div>
-              </div>
-              <div class="school-folio-body">
-                <div class="school-num-index">Tradition 05</div>
-                <h3>Bikaner School</h3>
-                <div class="school-region-sub">Bikaner, Rajasthan</div>
-                <p>
-                  Distinguished by an exquisite blend of Rajput chivalry and Deccan-Persian finesse, subdued refined
-                  palettes, fine calligraphic line work, and serene courtly portraits.
-                </p>
-                <div class="school-hallmarks-list">
-                  <strong>Mastery Focus:</strong> Gossamer odhna veils, intricate jewelry stippling, and soft
-                  atmospheric desert skies.
-                </div>
-              </div>
-            </article>
-
-            <!-- 6. PUNJAB SCHOOL (SIKH) -->
-            <article class="school-folio-card" data-index="6">
-              <div class="school-folio-img-wrap" data-full-image="images/image7.jpeg"
-                data-image-alt="Punjab School Sikh Durbar Gathering Indian Miniature Painting">
-                <img src="images/image7.jpeg" alt="Punjab Sikh Durbar School Miniature Art" loading="lazy">
-                <span class="school-folio-badge">Lahore Durbar &bull; 19th C.</span>
-                <div class="school-folio-zoom" title="Inspect artwork">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    style="width:1rem;height:1rem;" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                </div>
-              </div>
-              <div class="school-folio-body">
-                <div class="school-num-index">Tradition 06</div>
-                <h3>Punjab School (Sikh)</h3>
-                <div class="school-region-sub">Lahore &amp; Amritsar Durbars</div>
-                <p>
-                  Monumental court gatherings of Maharaja Ranjit Singh, celebrating martial dignity, historical
-                  chronicles, rich velvet carpets, and regal golden canopies.
-                </p>
-                <div class="school-hallmarks-list">
-                  <strong>Mastery Focus:</strong> Vast multi-figure compositions, authentic Sikh armor and textiles, and
-                  22K gold illumination.
-                </div>
-              </div>
-            </article>
-
-            <!-- 7. DECCAN SCHOOL -->
-            <article class="school-folio-card" data-index="7">
-              <div class="school-folio-img-wrap" data-full-image="images/school_deccani.jpg"
-                data-image-alt="Deccan School Golconda Splendor Indian Miniature Painting">
-                <img src="images/school_deccani.jpg" alt="Deccan School Miniature Art" loading="lazy">
-                <span class="school-folio-badge">Sultanate Courts &bull; 16th–17th C.</span>
-                <div class="school-folio-zoom" title="Inspect artwork">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    style="width:1rem;height:1rem;" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                </div>
-              </div>
-              <div class="school-folio-body">
-                <div class="school-num-index">Tradition 07</div>
-                <h3>Deccan School</h3>
-                <div class="school-region-sub">Bijapur, Golconda &amp; Ahmednagar</div>
-                <p>
-                  Sensuous, poetic atmospheres, mystical intensity, deep lapis lazuli grounds, elongated noble figures,
-                  and lavish ornamental gilding synthesizing Indian and Persian soul.
-                </p>
-                <div class="school-hallmarks-list">
-                  <strong>Mastery Focus:</strong> Pure lapis lazuli levigation, exotic plant flora, and luminous
-                  embossed gold ornaments.
-                </div>
-              </div>
-            </article>
-
-            <!-- 8. JAIPUR SCHOOL -->
-            <article class="school-folio-card" data-index="8">
-              <div class="school-folio-img-wrap" data-full-image="images/image6.jpeg"
-                data-image-alt="Jaipur School Royal Court Miniature Painting">
-                <img src="images/image6.jpeg" alt="Jaipur School Dhundhar Miniature Art" loading="lazy">
-                <span class="school-folio-badge">Kachhwaha Court &bull; 18th–19th C.</span>
-                <div class="school-folio-zoom" title="Inspect artwork">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    style="width:1rem;height:1rem;" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                </div>
-              </div>
-              <div class="school-folio-body">
-                <div class="school-num-index">Tradition 08</div>
-                <h3>Jaipur School (Dhundhar)</h3>
-                <div class="school-region-sub">Jaipur (Pink City), Rajasthan</div>
-                <p>
-                  Royal Kachhwaha court portraiture, large festive durbar assemblies, Radha-Govind devotional themes,
-                  and opulent ruby, emerald, and gold ornamentation.
-                </p>
-                <div class="school-hallmarks-list">
-                  <strong>Mastery Focus:</strong> Traditional Pink City architectural symmetry, festive court regalia,
-                  and Pichwai-inspired borders.
-                </div>
-              </div>
-            </article>
-
-            <!-- 9. ALWAR SCHOOL -->
-            <article class="school-folio-card" data-index="9">
-              <div class="school-folio-img-wrap" data-full-image="images/hero_art.jpg"
-                data-image-alt="Alwar School Refined Manuscript Folio Indian Miniature Painting">
-                <img src="images/hero_art.jpg" alt="Alwar School Miniature Art" loading="lazy">
-                <span class="school-folio-badge">Alwar Court &bull; 18th–19th C.</span>
-                <div class="school-folio-zoom" title="Inspect artwork">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    style="width:1rem;height:1rem;" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                </div>
-              </div>
-              <div class="school-folio-body">
-                <div class="school-num-index">Tradition 09</div>
-                <h3>Alwar School</h3>
-                <div class="school-region-sub">Alwar, Rajasthan</div>
-                <p>
-                  Distinguished by fine manuscript illuminations, delicate floral arabesque borders, and a harmonious
-                  fusion of Rajput rhythm and later Mughal precision.
-                </p>
-                <div class="school-hallmarks-list">
-                  <strong>Mastery Focus:</strong> Intricate manuscript margin gilding, subtle mineral washes, and
-                  refined courtly portraits.
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================================
-         6. SECTION: EXHIBITION CHRONICLES & LIVE ATELIER (Gallery Moments)
-         ======================================================================== -->
-    <section class="story-section" id="exhibition-chronicles">
-
-      <div class="section-container">
-        <div class="story-section-header">
-          <div class="story-kicker">
-            <span class="story-kicker-rule"></span>
-            THE ATELIER IN ACTION &bull; PUBLIC CHRONICLES
-            <span class="story-kicker-rule"></span>
-          </div>
-          <h2 class="story-title">Exhibition Chronicles &amp; Masterclasses</h2>
-          <p class="story-lead">
-            Moments from national galleries, prestigious inaugurations, live painting guilds, and intimate studio
-            masterclasses.
-          </p>
-        </div>
-
-        <div class="exhibition-grid-3">
-          <!-- Card 1: Jehangir Gallery -->
-          <article class="exhibition-card">
-            <div class="exhibition-img-frame" data-full-image="images/artists-inauguration-jehangir.jpg"
-              data-image-alt="Senior Artist Om Prakash Kumawat lighting ceremonial lamp at Sir Hirji Jehangir Gallery Mumbai">
-              <img src="images/artists-inauguration-jehangir.jpg"
-                alt="Om Prakash Kumawat lighting inaugural lamp at Jehangir Art Gallery" loading="lazy">
-            </div>
-            <div class="exhibition-card-body">
-              <div class="exhibition-card-meta">Mumbai &bull; Sir Hirji Jehangir Gallery</div>
-              <h3 class="exhibition-card-title">Ceremonial Lamp Lighting</h3>
-              <p class="exhibition-card-desc">
-                Senior Artist Om Prakash Kumawat inaugurating the national miniature art exhibition with the auspicious
-                lighting of the brass lamp before eminent art dignitaries, curators, and collectors.
-              </p>
-              <div class="exhibition-card-footer">
-                <span>✦ Official Gallery Inauguration</span>
-                <span>Mumbai, India</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 2: Live Atelier Demonstration -->
-          <article class="exhibition-card">
-            <div class="exhibition-img-frame" data-full-image="images/artists-live-painting-gallery.jpg"
-              data-image-alt="Om Prakash Kumawat and Priyanka Kumawat painting live together on floor carpets at AIM Gallery">
-              <img src="images/artists-live-painting-gallery.jpg"
-                alt="Father and daughter painting live on floor in gallery atelier" loading="lazy">
-            </div>
-            <div class="exhibition-card-body">
-              <div class="exhibition-card-meta">Live Masterclass &bull; AIM Gallery</div>
-              <h3 class="exhibition-card-title">Live Atelier on Floor Carpets</h3>
-              <p class="exhibition-card-desc">
-                Demonstrating the traditional posture and stillness required for Indian miniature painting. Seated on
-                handmade rugs, Om Prakash and Priyanka paint intricate folios live for exhibition patrons.
-              </p>
-              <div class="exhibition-card-footer">
-                <span>✦ Live Traditional Technique</span>
-                <span>Chandigarh Atelier</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 3: Priyanka Miniature Painting Action -->
-          <article class="exhibition-card">
-            <div class="exhibition-img-frame" data-full-image="images/priyanka-painting-action.jpg"
-              data-image-alt="Artist Priyanka Kumawat painting Rama and Sita garden miniature with single-hair squirrel brush">
-              <img src="images/priyanka-painting-action.jpg"
-                alt="Priyanka Kumawat executing microscopic details with squirrel hair kalam" loading="lazy">
-            </div>
-            <div class="exhibition-card-body">
-              <div class="exhibition-card-meta">Jaipur Atelier &bull; Fine Line Precision</div>
-              <h3 class="exhibition-card-title">Microscopic Garden Detailing</h3>
-              <p class="exhibition-card-desc">
-                Artist Priyanka Kumawat working with single-hair squirrel brush and test paper, painstakingly rendering
-                peacock feathers, miniature trees, and royal figures on handmade Wasli.
-              </p>
-              <div class="exhibition-card-footer">
-                <span>✦ Single-Hair Kalam Technique</span>
-                <span>Jaipur Studio</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 4: Connoisseur Presentation -->
-          <article class="exhibition-card">
-            <div class="exhibition-img-frame" data-full-image="images/artists-together-patrons.jpg"
-              data-image-alt="Om Prakash Kumawat and Priyanka Kumawat presenting botanical folios with distinguished patrons">
-              <img src="images/artists-together-patrons.jpg"
-                alt="Artists presenting floral miniature folios to art collectors" loading="lazy">
-            </div>
-            <div class="exhibition-card-body">
-              <div class="exhibition-card-meta">Curator Guild &bull; Private Viewings</div>
-              <h3 class="exhibition-card-title">Patron Connoisseur Sessions</h3>
-              <p class="exhibition-card-desc">
-                Presenting newly completed Mughal &amp; Rajasthani botanical folios to distinguished connoisseurs and
-                patrons, explaining the natural mineral pigment recipes and Wasli burnishing methods.
-              </p>
-              <div class="exhibition-card-footer">
-                <span>✦ Private Collector Preview</span>
-                <span>Jaipur &amp; New Delhi</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 5: Successor with Radha-Krishna Masterpiece -->
-          <article class="exhibition-card">
-            <div class="exhibition-img-frame" data-full-image="images/priyanka-with-painting.jpg"
-              data-image-alt="Priyanka Kumawat presenting her hand-painted Radha Krishna miniature painting in exhibition gallery">
-              <img src="images/priyanka-with-painting.jpg"
-                alt="Priyanka Kumawat holding finished classical miniature painting" loading="lazy">
-            </div>
-            <div class="exhibition-card-body">
-              <div class="exhibition-card-meta">Exhibition Gallery &bull; Solo Presentation</div>
-              <h3 class="exhibition-card-title">Radha-Krishna Lyrical Folio</h3>
-              <p class="exhibition-card-desc">
-                Artist Priyanka Kumawat displaying her completed classical miniature work depicting Radha and Krishna
-                under monsoon skies, illuminated with Hilkari gold and natural cinnabar borders.
-              </p>
-              <div class="exhibition-card-footer">
-                <span>✦ Original Classical Folio</span>
-                <span>Exhibition Showcase</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 6: Curatorial Discourse -->
-          <article class="exhibition-card">
-            <div class="exhibition-img-frame" data-full-image="images/artists-exhibition-discussion.jpg"
-              data-image-alt="Om Prakash and Priyanka Kumawat discussing miniature painting technique at exhibition stall">
-              <img src="images/artists-exhibition-discussion.jpg"
-                alt="Father and daughter discussing art techniques in front of framed paintings" loading="lazy">
-            </div>
-            <div class="exhibition-card-body">
-              <div class="exhibition-card-meta">Curatorial Discourse &bull; Framed Works</div>
-              <h3 class="exhibition-card-title">Technique &amp; Lineage Dialogue</h3>
-              <p class="exhibition-card-desc">
-                Discussing fine line discipline, Wasli aging, and historical court aesthetics in front of framed
-                miniature paintings from their personal collection during an international art symposium.
-              </p>
-              <div class="exhibition-card-footer">
-                <span>✦ Technical Discourse</span>
-                <span>Symposium Gallery</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 7: 22K Hilkari Gold Levigation -->
-          <article class="exhibition-card">
-            <div class="exhibition-img-frame" data-full-image="images/hilkari-22k-gold-cups.jpg"
-              data-image-alt="22K pure Hilkari liquid gold in ceramic cups for miniature illumination">
-              <img src="images/hilkari-22k-gold-cups.jpg"
-                alt="22K Hilkari pure gold leaf ground into liquid gold in ceramic cups" loading="lazy">
-            </div>
-            <div class="exhibition-card-body">
-              <div class="exhibition-card-meta">Sacred Alchemy &bull; Royal Illumination</div>
-              <h3 class="exhibition-card-title">22K Hilkari Liquid Gold</h3>
-              <p class="exhibition-card-desc">
-                Pure twenty-two-karat gold leaf patiently rubbed with wild acacia gum in ceramic cups to form liquid
-                gold pigment for royal durbar crowns, jewelry, and celestial halos.
-              </p>
-              <div class="exhibition-card-footer">
-                <span>✦ Pure 22K Leaf Levigation</span>
-                <span>Atelier Sanctuary</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 8: Seashell Palettes -->
-          <article class="exhibition-card">
-            <div class="exhibition-img-frame" data-full-image="images/mineral-pigments-seashells.jpg"
-              data-image-alt="Authentic ocean seashells filled with hand-ground gemstone mineral pigments">
-              <img src="images/mineral-pigments-seashells.jpg"
-                alt="Seashell palettes with natural mineral and stone colors" loading="lazy">
-            </div>
-            <div class="exhibition-card-body">
-              <div class="exhibition-card-meta">Earth &amp; Ore &bull; Natural Chemistry</div>
-              <h3 class="exhibition-card-title">Seashell Mineral Palettes</h3>
-              <p class="exhibition-card-desc">
-                Natural lapis lazuli, yellow ochre, malachite green, and cinnabar kept in authentic sea shells,
-                preserving color purity and preventing oxidation across decades.
-              </p>
-              <div class="exhibition-card-footer">
-                <span>✦ Authentic Ocean Shells</span>
-                <span>Jaipur Palette</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 9: Microscopic Studio Precision -->
-          <article class="exhibition-card">
-            <div class="exhibition-img-frame" data-full-image="images/image2.jpeg"
-              data-image-alt="Master Om Prakash Kumawat using magnifying glass to paint single-hair lines in studio">
-              <img src="images/image2.jpeg" alt="Senior Artist painting with single squirrel hair and magnifying glass"
-                loading="lazy">
-            </div>
-            <div class="exhibition-card-body">
-              <div class="exhibition-card-meta">Jaipur Atelier &bull; Solitary Meditation</div>
-              <h3 class="exhibition-card-title">The Single Squirrel-Hair Stroke</h3>
-              <p class="exhibition-card-desc">
-                A view into the meditative stillness of the Jaipur studio desk: executing microscopic eyes, jewelry, and
-                gold brocades using a single hair plucked from the throat of a squirrel.
-              </p>
-              <div class="exhibition-card-footer">
-                <span>✦ Microscopic Mastery</span>
-                <span>Jaipur Atelier</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================================
-         5. SECTION: TWO GENERATIONS, ONE LEGACY
-         ======================================================================== -->
-    <section class="story-section bg-cream" id="two-generations">
-      <div class="section-container">
-        <div class="story-section-header">
-          <div class="story-kicker">
-            <span class="story-kicker-rule"></span>
-            CONTINUITY &bull; CREATIVE IDENTITY
-            <span class="story-kicker-rule"></span>
-          </div>
-          <h2 class="story-title">Two Generations, One Legacy</h2>
-          <p class="story-lead">
-            The connection between Om Prakash and Priyanka: honoring classical mastery while celebrating the vital
-            creative expression of a new generation.
-          </p>
-        </div>
-
-        <div class="generations-dialogue-wrap">
-          <!-- The Senior Master's Bedrock -->
-          <div class="generation-column-card">
-            <span class="gen-pillar-tag">The Grounding Anchor</span>
+        <div class="journey-grid-2">
+          <!-- Om Prakash Kumawat — Experience -->
+          <div class="journey-card">
+            <span class="journey-card-kicker">Senior Artist &bull; 26+ Years of Experience</span>
             <h3>Om Prakash Kumawat</h3>
-            <div class="gen-artist-role">Senior Artist &bull; 26+ Years of Traditional Mastery</div>
-
-            <div class="gen-points-list">
-              <div class="gen-point-item">
-                <span class="gen-bullet">◈</span>
-                <div>
-                  <strong>Encyclopedic Heritage Knowledge:</strong> Specialist mastering the diverse artistic
-                  traditions of Indian miniature painting, preserving the exact iconography and techniques of
-                  historical royal courts.
-                </div>
-              </div>
-              <div class="gen-point-item">
-                <span class="gen-bullet">◈</span>
-                <div>
-                  <strong>Orthodox Guru-Shishya Discipline:</strong> Unwavering adherence to centuries-old methods:
-                  levigating pure lapis lazuli and malachite, making Wasli, and single-hair brushwork.
-                </div>
-              </div>
-              <div class="gen-point-item">
-                <span class="gen-bullet">◈</span>
-                <div>
-                  <strong>Preservation of Intricate Details:</strong> Dedicated to safeguarding the sacred alchemy of
-                  Hilkari 22K gold and microscopic <em>pardaz</em> shading for future generations.
-                </div>
-              </div>
-            </div>
+            <ol class="journey-exp-list">
+              <li><span class="journey-exp-num">01</span><span>Anandpur Sahib Museum (2013&ndash;14)</span></li>
+              <li><span class="journey-exp-num">02</span><span>Rashtrapati Bhavan, Central Hall &amp; Main Gallery (2019&ndash;20)</span></li>
+              <li><span class="journey-exp-num">03</span><span>Shri Amit Shah&rsquo;s Residence (Home Minister)</span></li>
+              <li><span class="journey-exp-num">04</span><span>Prime Minister&rsquo;s Office, Main Gallery Dome (2019)</span></li>
+              <li><span class="journey-exp-num">05</span><span>Delhi Vidhan Sabha, Ceiling (2020)</span></li>
+              <li><span class="journey-exp-num">06</span><span>Portraits of several eminent personalities</span></li>
+              <li><span class="journey-exp-num">07</span><span><strong>ITM University, Gwalior, M.P.</strong> &mdash; Sept&ndash;Oct 2025 (Miniature Painting Workshop; artwork published on the cover of <em>&ldquo;लोहिया के राम&rdquo;</em>)</span></li>
+            </ol>
           </div>
 
-          <!-- The Next Generation's Vitality -->
-          <div class="generation-column-card">
-            <span class="gen-pillar-tag">The Living Horizon</span>
+          <!-- Priyanka Kumawat — Training & Journey -->
+          <div class="journey-card">
+            <span class="journey-card-kicker">Artist &bull; Training &amp; Mentorship</span>
             <h3>Priyanka Kumawat</h3>
-            <div class="gen-artist-role">Artist &bull; Daughter &amp; Artistic Successor</div>
-
-            <div class="gen-points-list">
-              <div class="gen-point-item">
-                <span class="gen-bullet">✦</span>
-                <div>
-                  <strong>Rigorous Classical Training:</strong> Formed under the direct mentorship of her father,
-                  mastering the discipline of stone pigments, Wasli burnishing, and traditional brush techniques.
-                </div>
-              </div>
-              <div class="gen-point-item">
-                <span class="gen-bullet">✦</span>
-                <div>
-                  <strong>Distinct Creative Identity:</strong> Expresses her own artistic vision with refined
-                  lyrical grace, emotional nuance, and contemporary compositional balance.
-                </div>
-              </div>
-              <div class="gen-point-item">
-                <span class="gen-bullet">✦</span>
-                <div>
-                  <strong>New Generational Continuation:</strong> Bringing traditional Indian miniature art into
-                  dialogue with modern collectors, ensuring the craft remains vibrant and inspiring worldwide.
-                </div>
-              </div>
-            </div>
+            <ol class="journey-exp-list">
+              <li><span class="journey-exp-num">01</span><span><strong>Guru-Shishya Training:</strong> Trained directly under the guidance of her father, Senior Artist Om Prakash Kumawat, within the Jaipur family atelier.</span></li>
+              <li><span class="journey-exp-num">02</span><span><strong>Traditional Paper &amp; Pigments:</strong> Hands-on mastery in preparing layered handmade Wasli paper, burnishing, and grinding natural mineral stone colours.</span></li>
+              <li><span class="journey-exp-num">03</span><span><strong>Fine Brush Discipline:</strong> Practising delicate line control, traditional shading, and intricate detailing using fine squirrel-hair brushes.</span></li>
+              <li><span class="journey-exp-num">04</span><span><strong>Individual Artistic Voice:</strong> Combining ancestral technique with personal grace, emotional depth, and poetic storytelling for a new generation.</span></li>
+              <li><span class="journey-exp-num">05</span><span><strong>Continuing the Legacy:</strong> Carrying the family&rsquo;s studio traditions forward while connecting classical Indian miniature art with modern audiences.</span></li>
+            </ol>
           </div>
         </div>
 
-        <!-- Generational Harmony Core Bar -->
-        <div class="generational-harmony-bar">
-          <div class="harmony-bar-title">
-            <span>The Shared Core</span>
-            One Atelier.<br>One Uncompromising Standard.
-          </div>
-          <div class="harmony-bar-text">
-            While each artist possesses a distinct creative voice and designation, both Om Prakash Kumawat and
-            Priyanka Kumawat share an unshakeable bond: absolute reverence for India's artistic heritage. In their
-            studio, no synthetic colors are ever used, no machines touch the paper, and every single stroke is
-            executed with the patient devotion of human hands.
-          </div>
+        <!-- Contribution to Art Preservation -->
+        <div class="journey-preserv-panel">
+          <span class="journey-card-kicker">Keeping Heritage Alive</span>
+          <h3>Contribution to Art Preservation</h3>
+          <ul class="journey-preserv-list">
+            <li>Traditional miniature art is facing challenges due to declining artist support.</li>
+            <li>Training young artists in classical miniature painting techniques.</li>
+            <li>Supporting experienced artisans across Rajasthan.</li>
+            <li>Promoting traditional handmade Wasli, natural stone colours, and real gold (<strong>Hilkari</strong>) work.</li>
+            <li>Preserving centuries-old Indian miniature painting disciplines for future generations.</li>
+          </ul>
         </div>
       </div>
     </section>
-
     <!-- ========================================================================
-         6. SECTION: OUR VISION ("Preserving India's Artistic Heritage. Inspiring the World.")
+         4. SECTION: ARTISTIC PHILOSOPHY
          ======================================================================== -->
-    <section class="story-vision-section" id="our-vision">
+    <section class="story-vision-section" id="artistic-philosophy">
 
       <div class="section-container">
         <div class="vision-inner-container">
           <div class="vision-kicker-bar">
-            <span>✦</span> ATELIER MANIFESTO <span>✦</span>
+            <span>✦</span> ARTISTIC PHILOSOPHY <span>✦</span>
           </div>
 
           <h2 class="vision-monumental-quote">
@@ -3433,11 +2658,11 @@
 
           <div class="vision-cta-suite">
             <a href="shop.html" class="btn-vision-gold">
-              Explore Hand-Painted Works &rarr;
+              Explore Collections &rarr;
             </a>
-            <button type="button" class="btn-vision-outline" data-action="open-commission-modal">
-              Commission an Heirloom Artwork
-            </button>
+            <a href="achievements.html" class="btn-vision-outline">
+              Exhibitions &amp; Achievements
+            </a>
             <a href="contact.html" class="btn-vision-outline">
               Plan a Studio Visit in Jaipur
             </a>
@@ -3717,101 +2942,29 @@
   <!-- Core Scripts -->
   <script src="navbar.js"></script>
 
-  <!-- Dedicated Horizontal Schools Interactive Slider Controller -->
+  <!-- Lightbox Trigger Script -->
   <script>
     document.addEventListener('DOMContentLoaded', function () {
-      // Horizontal Scroll Controls for The Artistic Schools
-      const viewport = document.getElementById('schools-viewport');
-      const prevBtn = document.getElementById('btn-schools-prev');
-      const nextBtn = document.getElementById('btn-schools-next');
-      const counterEl = document.getElementById('school-current-num');
-      const pillBtns = document.querySelectorAll('.school-pill-btn');
-      const cards = document.querySelectorAll('.school-folio-card');
-
-      if (viewport && cards.length) {
-        const cardWidth = 360 + 29; // card width + gap
-
-        // Scroll to specific index
-        function scrollToSchoolIndex(idx) {
-          const targetScroll = idx * cardWidth;
-          viewport.scrollTo({
-            left: targetScroll,
-            behavior: 'smooth'
-          });
-          updateActiveState(idx);
-        }
-
-        function updateActiveState(idx) {
-          const clampedIdx = Math.max(0, Math.min(cards.length - 1, idx));
-          if (counterEl) {
-            counterEl.textContent = String(clampedIdx + 1).padStart(2, '0');
-          }
-          pillBtns.forEach((btn, bIdx) => {
-            if (bIdx === clampedIdx) {
-              btn.classList.add('active');
-            } else {
-              btn.classList.remove('active');
-            }
-          });
-        }
-
-        // Button clicks
-        if (nextBtn) {
-          nextBtn.addEventListener('click', function () {
-            const currentIdx = Math.round(viewport.scrollLeft / cardWidth);
-            scrollToSchoolIndex(currentIdx + 1);
-          });
-        }
-
-        if (prevBtn) {
-          prevBtn.addEventListener('click', function () {
-            const currentIdx = Math.round(viewport.scrollLeft / cardWidth);
-            scrollToSchoolIndex(currentIdx - 1);
-          });
-        }
-
-        // Pill clicks
-        pillBtns.forEach((btn) => {
-          btn.addEventListener('click', function () {
-            const idx = parseInt(this.getAttribute('data-school-index'), 10) || 0;
-            scrollToSchoolIndex(idx);
-          });
-        });
-
-        // Track scroll position on user drag/touch
-        let scrollTimeout;
-        viewport.addEventListener('scroll', function () {
-          clearTimeout(scrollTimeout);
-          scrollTimeout = setTimeout(function () {
-            const currentIdx = Math.round(viewport.scrollLeft / cardWidth);
-            updateActiveState(currentIdx);
-          }, 80);
-        }, { passive: true });
-      }
-
-      // Ensure all data-full-image triggers activate the master lightbox from navbar.js
       const lightbox = document.getElementById('artwork-lightbox');
-      if (lightbox) {
-        const lightboxImg = lightbox.querySelector('img');
-        document.querySelectorAll('[data-full-image]').forEach(function (trigger) {
-          trigger.style.cursor = 'pointer';
-          trigger.addEventListener('click', function (e) {
-            // Prevent if child button was clicked
-            if (e.target.tagName.toLowerCase() === 'button') return;
-            const src = this.getAttribute('data-full-image');
-            const alt = this.getAttribute('data-image-alt') || 'Miniature Artwork';
-            if (src && lightboxImg) {
-              lightboxImg.src = src;
-              lightboxImg.alt = alt;
-              if (typeof lightbox.showModal === 'function') {
-                lightbox.showModal();
-              } else {
-                lightbox.setAttribute('open', '');
-              }
+      if (!lightbox) return;
+      const lightboxImg = lightbox.querySelector('img');
+      document.querySelectorAll('[data-full-image]').forEach(function (trigger) {
+        trigger.style.cursor = 'pointer';
+        trigger.addEventListener('click', function (e) {
+          if (e.target.tagName.toLowerCase() === 'button') return;
+          const src = this.getAttribute('data-full-image');
+          const alt = this.getAttribute('data-image-alt') || 'Miniature Artwork';
+          if (src && lightboxImg) {
+            lightboxImg.src = src;
+            lightboxImg.alt = alt;
+            if (typeof lightbox.showModal === 'function') {
+              lightbox.showModal();
+            } else {
+              lightbox.setAttribute('open', '');
             }
-          });
+          }
         });
-      }
+      });
     });
   </script>
 </body>

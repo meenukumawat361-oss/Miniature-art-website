@@ -131,6 +131,269 @@
       font-weight: 600;
       white-space: nowrap;
     }
+    /* Section Sub-Headers & Jump Nav */
+    .ach-jump-nav {
+      display: flex;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 1.5rem;
+    }
+    .ach-jump-link {
+      padding: 0.48rem 1rem;
+      border-radius: 999px;
+      border: 1px solid rgba(212, 175, 102, 0.55);
+      background: rgba(255, 250, 240, 0.08);
+      color: var(--gold-light);
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .ach-jump-link:hover {
+      background: var(--gold);
+      color: #1f1710;
+    }
+    .ach-section-block {
+      margin-top: 4.5rem;
+    }
+    .ach-section-header {
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto 2.5rem;
+    }
+    .ach-section-header h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+      font-weight: 500;
+      color: var(--ink-rich);
+      margin: 0.35rem 0 0.6rem;
+      line-height: 1.2;
+    }
+    .ach-section-header p {
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      line-height: 1.65;
+      margin: 0;
+    }
+    /* Awards & Official Honours Grid */
+    .awards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.4rem;
+      margin-top: 2rem;
+    }
+    .award-card {
+      background: #fdf8ee;
+      border: 1px solid rgba(191, 163, 106, 0.45);
+      border-top: 3px solid #8c6d2d;
+      border-radius: var(--radius-md);
+      padding: 1.5rem 1.6rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .award-card-kicker {
+      font-family: var(--font-display);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--rust);
+      margin-bottom: 0.35rem;
+      display: block;
+    }
+    .award-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      color: var(--ink-rich);
+      margin: 0 0 0.45rem;
+      line-height: 1.25;
+    }
+    .award-card p {
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+      line-height: 1.6;
+      margin: 0;
+    }
+    /* Press & Media Coverage Grid */
+    .press-editorial-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+      align-items: stretch;
+    }
+    .press-card {
+      background: rgba(255, 253, 248, 0.96);
+      border: 1px solid rgba(197, 160, 89, 0.38);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 8px 28px rgba(78, 64, 45, 0.06);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .press-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 42px rgba(197, 160, 89, 0.18);
+      border-color: var(--gold);
+    }
+    .press-img-wrap {
+      position: relative;
+      background: #111a15;
+      overflow: hidden;
+      aspect-ratio: 16 / 11;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border-bottom: 1px solid var(--gold-border);
+    }
+    .press-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .press-card:hover .press-img-wrap img {
+      transform: scale(1.03);
+    }
+    .press-badge-tag {
+      position: absolute;
+      top: 0.9rem;
+      left: 0.9rem;
+      background: rgba(17, 26, 21, 0.88);
+      color: var(--gold-light);
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      backdrop-filter: blur(6px);
+      padding: 0.32rem 0.78rem;
+      font-family: var(--font-display);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      border-radius: 2px;
+      z-index: 2;
+    }
+    .press-zoom-pill {
+      position: absolute;
+      bottom: 0.9rem;
+      right: 0.9rem;
+      background: rgba(17, 26, 21, 0.85);
+      color: #ffffff;
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      backdrop-filter: blur(6px);
+      padding: 0.38rem 0.85rem;
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      transition: background 0.25s ease, color 0.25s ease;
+      z-index: 2;
+    }
+    .press-card:hover .press-zoom-pill {
+      background: var(--gold);
+      color: var(--ink-rich);
+    }
+    .press-card-body {
+      padding: 1.65rem 1.8rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      background: #fdfbf7;
+    }
+    .press-publication-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.3rem 0.75rem;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.55rem;
+      border-bottom: 1px dashed rgba(197, 160, 89, 0.32);
+      font-family: var(--font-display);
+      font-size: 0.73rem;
+      color: var(--gold-dark);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .press-headline-hindi {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      line-height: 1.35;
+      color: var(--ink-rich);
+      margin: 0 0 0.65rem;
+      font-weight: 600;
+    }
+    .press-headline-en {
+      font-family: var(--font-serif);
+      font-size: 1.02rem;
+      font-style: italic;
+      color: var(--gold-dark);
+      line-height: 1.45;
+      margin: 0 0 0.85rem;
+    }
+    .press-narrative-summary {
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      line-height: 1.68;
+      color: var(--ink-soft);
+      margin: 0 0 1.25rem;
+      flex-grow: 1;
+    }
+    .press-highlights-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: auto;
+    }
+    .press-pill {
+      background: rgba(197, 160, 89, 0.1);
+      border: 1px solid rgba(197, 160, 89, 0.28);
+      color: var(--ink-rich);
+      padding: 0.24rem 0.65rem;
+      font-size: 0.71rem;
+      font-weight: 500;
+      border-radius: 2px;
+    }
+    /* Book Cover Publication Highlight */
+    .pub-feature-banner {
+      margin-top: 2rem;
+      background: #fdf8ee;
+      border: 1px solid rgba(191, 163, 106, 0.48);
+      border-left: 4px solid #8c6d2d;
+      border-radius: var(--radius-md);
+      padding: 1.65rem 1.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .pub-feature-banner h3 {
+      font-family: var(--font-serif);
+      font-size: 1.48rem;
+      color: var(--ink-rich);
+      margin: 0.25rem 0 0.35rem;
+    }
+    .pub-feature-banner p {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      line-height: 1.6;
+      margin: 0;
+      max-width: 48rem;
+    }
+    @media (max-width: 920px) {
+      .awards-grid,
+      .press-editorial-grid {
+        grid-template-columns: 1fr;
+      }
+    }
     @media (max-width: 860px) {
       .timeline-portrait-full {
         max-height: 420px;
@@ -233,17 +496,23 @@
         <span>&bull;</span>
         <span>Achievements</span>
       </nav>
-      <h1 class="page-hero-title">National Honours &amp; Global Acclaim</h1>
+      <h1 class="page-hero-title">Awards, Exhibitions &amp; Recognition</h1>
       <p class="page-hero-subtitle">
-        Celebrated across India’s highest corridors of statecraft, Rashtrapati Bhavan, Prime Minister’s Office, and prestigious international art museums.
+        Verified national recognitions, exhibitions, newspaper features, publications, and important institutional honours earned by Senior Artist Om Prakash Kumawat and Artist Priyanka Kumawat.
       </p>
+      <div class="ach-jump-nav" aria-label="Jump to recognition section">
+        <a href="#important-recognitions" class="ach-jump-link">Awards &amp; Recognitions</a>
+        <a href="#exhibitions" class="ach-jump-link">Exhibitions</a>
+        <a href="#press-coverage" class="ach-jump-link">Newspaper &amp; Media</a>
+        <a href="#publications" class="ach-jump-link">Publications</a>
+      </div>
     </div>
   </header>
 
-  <main style="padding: 4.5rem 0;">
+  <main style="padding: 4.2rem 0 4.8rem;">
     <div class="section-container">
-      <!-- 4 Key Milestones -->
-      <div class="stats-strip" style="margin-top: 0; margin-bottom: 4rem;">
+      <!-- 4 Key Recognition Stats -->
+      <div class="stats-strip" style="margin-top: 0; margin-bottom: 3.5rem;">
         <div class="stat-box">
           <div class="stat-num">26+</div>
           <div class="stat-label">Years Master Legacy</div>
@@ -253,149 +522,369 @@
           <div class="stat-label">Landmark Durbar Acquisition</div>
         </div>
         <div class="stat-box">
-          <div class="stat-num">50+</div>
-          <div class="stat-label">Global Masterclasses Led</div>
+          <div class="stat-num">5</div>
+          <div class="stat-label">Exhibitions &amp; Showcases (2025&ndash;26)</div>
         </div>
         <div class="stat-box">
-          <div class="stat-num">Top</div>
-          <div class="stat-label">Rashtrapati Bhavan &amp; PMO</div>
+          <div class="stat-num">4+</div>
+          <div class="stat-label">Press &amp; Publication Features</div>
         </div>
       </div>
 
-      <!-- Chronological Milestones Timeline -->
-      <div class="timeline-wrap">
-        <!-- Milestone 1 -->
-        <div class="timeline-node">
-          <div class="timeline-card">
-            <div class="timeline-year">Permanent Sovereign Collection</div>
-            <h3>Rashtrapati Bhavan Installation &bull; New Delhi</h3>
-            <p>
-              Masterworks honoring Rajasthan’s classical Mewar and Kishangarh court traditions selected for permanent installation in India’s supreme sovereign residence.
-            </p>
+      <!-- 1. IMPORTANT RECOGNITIONS & AWARDS -->
+      <section id="important-recognitions" aria-labelledby="rec-heading">
+        <div class="ach-section-header">
+          <div class="section-kicker" style="justify-content: center;">
+            <span class="kicker-rule"></span>
+            AWARDS &amp; IMPORTANT RECOGNITIONS
+            <span class="kicker-rule"></span>
           </div>
-          <div class="timeline-dot"></div>
-          <div><img src="images/image7.jpeg" alt="Royal court durbar masterpiece" style="border-radius: 8px; border: 1px solid var(--gold-border);" loading="lazy"></div>
+          <h2 id="rec-heading">Important Recognitions &amp; Honours</h2>
+          <p>Landmark sovereign installations, diplomatic state works, museum-scale acquisitions, and official certificates.</p>
         </div>
 
-        <!-- Milestone 2 -->
-        <div class="timeline-node">
-          <div class="timeline-card">
-            <div class="timeline-year">Diplomatic State Gifts</div>
-            <h3>Prime Minister’s Office (PMO) &bull; New Delhi</h3>
-            <p>
-              Miniature paintings crafted with pure 22K Hilkari gold chosen as sovereign diplomatic gifts for visiting heads of state and international delegations.
-            </p>
+        <div class="timeline-wrap" style="padding: 1.5rem 0 1rem;">
+          <!-- Recognition 1 -->
+          <div class="timeline-node">
+            <div class="timeline-card">
+              <div class="timeline-year">Permanent Sovereign Collection</div>
+              <h3>Rashtrapati Bhavan Installation &bull; New Delhi</h3>
+              <p>
+                Masterworks honoring Rajasthan’s classical Mewar and Kishangarh court traditions selected for permanent installation in India’s supreme sovereign residence.
+              </p>
+            </div>
+            <div class="timeline-dot"></div>
+            <div><img src="images/image7.jpeg" alt="Royal court durbar masterpiece" style="border-radius: 8px; border: 1px solid var(--gold-border);" loading="lazy"></div>
           </div>
-          <div class="timeline-dot"></div>
-          <div><img src="images/dropdown_art.jpg" alt="Princess with lotus in gold" style="border-radius: 8px; border: 1px solid var(--gold-border);" loading="lazy"></div>
-        </div>
 
-        <!-- Milestone 3 -->
-        <div class="timeline-node">
-          <div class="timeline-card">
-            <div class="timeline-year">Monumental Heritage Project</div>
-            <h3>The Court of Maharaja Ranjit Singh Acquisition</h3>
-            <p>
-              Completed after five years of research and single-squirrel-hair illumination, this monumental Lahore Durbar painting was acquired by an international curator for over ₹1 Crore ($120,000+ USD).
-            </p>
+          <!-- Recognition 2 -->
+          <div class="timeline-node">
+            <div class="timeline-card">
+              <div class="timeline-year">Diplomatic State Gifts</div>
+              <h3>Prime Minister’s Office (PMO) &bull; New Delhi</h3>
+              <p>
+                Miniature paintings crafted with pure 22K Hilkari gold chosen as sovereign diplomatic gifts for visiting heads of state and international delegations.
+              </p>
+            </div>
+            <div class="timeline-dot"></div>
+            <div><img src="images/dropdown_art.jpg" alt="Princess with lotus in gold" style="border-radius: 8px; border: 1px solid var(--gold-border);" loading="lazy"></div>
           </div>
-          <div class="timeline-dot"></div>
-          <div><img src="images/image4.jpeg" alt="Palace assembly painting" style="border-radius: 8px; border: 1px solid var(--gold-border);" loading="lazy"></div>
-        </div>
 
-        <!-- Milestone 4: ITM University Gwalior Workshop & Book Cover (Sept–Oct 2025) -->
-        <div class="timeline-node">
-          <div class="timeline-card">
-            <div class="timeline-year">September&ndash;October 2025 &bull; University Workshop</div>
-            <h3>ITM University, Gwalior &amp; Book Cover &ldquo;लोहिया के राम&rdquo;</h3>
-            <p>
-              Participated as a creative group member in creating traditional miniature painting at <strong>ITM University, Gwalior, M.P.</strong> and received an official Certificate signed by Chancellor <strong>Ruchi Singh</strong>. The <em>Ram, Lakshman &amp; Shabari</em> miniature painted here was published on the cover of <strong>&ldquo;लोहिया के राम&rdquo;</strong>.
-            </p>
-          </div>
-          <div class="timeline-dot"></div>
-          <div class="timeline-meta-card">
-            <strong>Venue:</strong><span>ITM University, Gwalior, Madhya Pradesh</span>
-            <strong>Period:</strong><span>September &ndash; October 2025</span>
-            <strong>Activity:</strong><span>Miniature Painting Workshop (Creative Group)</span>
-            <strong>Recognition:</strong><span>Certificate signed by Chancellor Ruchi Singh</span>
-            <strong>Publication:</strong><span>Cover of book &ldquo;लोहिया के राम&rdquo;</span>
+          <!-- Recognition 3 -->
+          <div class="timeline-node">
+            <div class="timeline-card">
+              <div class="timeline-year">Monumental Heritage Project</div>
+              <h3>The Court of Maharaja Ranjit Singh Acquisition</h3>
+              <p>
+                Completed after five years of research and single-squirrel-hair illumination, this monumental Lahore Durbar painting was acquired by an international curator for over ₹1 Crore ($120,000+ USD).
+              </p>
+            </div>
+            <div class="timeline-dot"></div>
+            <div><img src="images/image4.jpeg" alt="Palace assembly painting" style="border-radius: 8px; border: 1px solid var(--gold-border);" loading="lazy"></div>
           </div>
         </div>
 
-        <!-- Milestone 5: Solo Show — Mandapo, Fort, Mumbai (24 Oct–2 Nov 2025, BEFORE Dehradun) -->
-        <div class="timeline-node">
-          <div class="timeline-card">
-            <div class="timeline-year">24 October&ndash;2 November 2025 &bull; 10 Days</div>
-            <h3>&ldquo;The Breath of Lineage&rdquo; &mdash; Solo Exhibition, Mumbai</h3>
-            <p>
-              A solo exhibition of traditional miniature works by <strong>Om Prakash Kumawat</strong> curated by eminent artist and art critic <strong>Padma Shri Vijay Sharma</strong>, celebrating India&rsquo;s artistic ancestry.
-            </p>
+        <!-- Verified Certificates & Honours -->
+        <div class="awards-grid">
+          <article class="award-card">
+            <span class="award-card-kicker">Official Certificate &bull; Sept&ndash;Oct 2025</span>
+            <h3>ITM University, Gwalior Certificate of Honour</h3>
+            <p>Awarded to Senior Artist Om Prakash Kumawat as a member of the creative group creating traditional miniature painting at ITM University, Gwalior, M.P. — officially signed by Chancellor <strong>Ruchi Singh</strong>.</p>
+          </article>
+          <article class="award-card">
+            <span class="award-card-kicker">National Cultural Forum &bull; 20&ndash;24 June 2026</span>
+            <h3>Guest Honouring Emerging Artists &mdash; Kala Manthan (S4)</h3>
+            <p>Recognised alongside senior artists at <strong>Kala Manthan (Season 4), Dehradun</strong> to honour student painting competition winners on International Yoga Day, organised by Kala Charcha Trust Parivar &amp; Chitra International Art Gallery.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2. EXHIBITIONS (2025–2026 Chronological) -->
+      <section id="exhibitions" class="ach-section-block" aria-labelledby="exh-heading">
+        <div class="ach-section-header">
+          <div class="section-kicker" style="justify-content: center;">
+            <span class="kicker-rule"></span>
+            CHRONOLOGICAL SHOWCASES (2025&ndash;2026)
+            <span class="kicker-rule"></span>
           </div>
-          <div class="timeline-dot"></div>
-          <div class="timeline-meta-card">
-            <strong>Venue:</strong><span>Mandapo, Fort, Mumbai</span>
-            <strong>Dates:</strong><span>24 October &ndash; 2 November 2025</span>
-            <strong>Duration:</strong><span>10 Days</span>
-            <strong>Curated By:</strong><span>Padma Shri Vijay Sharma (Artist &amp; Art Critic)</span>
-            <strong>Format:</strong><span>Solo Miniature Art Exhibition</span>
-          </div>
+          <h2 id="exh-heading">Exhibitions &amp; Live Showcases</h2>
+          <p>Recent solo shows, institutional workshops, national art camps, and live demonstrations across India.</p>
         </div>
 
-        <!-- Milestone 6: AIM Gallery, Chandigarh (13–20 May 2026) -->
-        <div class="timeline-node">
-          <div class="timeline-card">
-            <div class="timeline-year">13&ndash;20 May 2026 &bull; 8 Days</div>
-            <h3>AIM Gallery, Sector-21, Chandigarh</h3>
-            <p>
-              Featured exhibition <strong>&ldquo;Indian Miniature School of Art Experiential&rdquo;</strong> at <strong>AIM Gallery (Art &bull; Ink &bull; Musings), Sector-21, Chandigarh</strong>, inviting visitors and collectors to experience traditional Indian miniature artistry firsthand.
-            </p>
+        <div class="timeline-wrap" style="padding: 1.5rem 0 0;">
+          <!-- Exhibition 1: ITM University Gwalior (Sept–Oct 2025) -->
+          <div class="timeline-node">
+            <div class="timeline-card">
+              <div class="timeline-year">September&ndash;October 2025 &bull; University Workshop</div>
+              <h3>ITM University, Gwalior &amp; Book Cover &ldquo;लोहिया के राम&rdquo;</h3>
+              <p>
+                Participated as a creative group member in creating traditional miniature painting at <strong>ITM University, Gwalior, M.P.</strong> and received an official Certificate signed by Chancellor <strong>Ruchi Singh</strong>. The <em>Ram, Lakshman &amp; Shabari</em> miniature painted here was published on the cover of <strong>&ldquo;लोहिया के राम&rdquo;</strong>.
+              </p>
+            </div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta-card">
+              <strong>Venue:</strong><span>ITM University, Gwalior, Madhya Pradesh</span>
+              <strong>Period:</strong><span>September &ndash; October 2025</span>
+              <strong>Activity:</strong><span>Miniature Painting Workshop (Creative Group)</span>
+              <strong>Recognition:</strong><span>Certificate signed by Chancellor Ruchi Singh</span>
+              <strong>Publication:</strong><span>Cover of book &ldquo;लोहिया के राम&rdquo;</span>
+            </div>
           </div>
-          <div class="timeline-dot"></div>
-          <div class="timeline-meta-card">
-            <strong>Venue:</strong><span>AIM Gallery (Art &bull; Ink &bull; Musings), Sector-21, Chandigarh</span>
-            <strong>Dates:</strong><span>13 &ndash; 20 May 2026</span>
-            <strong>Duration:</strong><span>8 Days</span>
-            <strong>Title:</strong><span>Indian Miniature School of Art Experiential</span>
+
+          <!-- Exhibition 2: Solo Show — Mandapo, Fort, Mumbai (24 Oct–2 Nov 2025) -->
+          <div class="timeline-node">
+            <div class="timeline-card">
+              <div class="timeline-year">24 October&ndash;2 November 2025 &bull; 10 Days</div>
+              <h3>&ldquo;The Breath of Lineage&rdquo; &mdash; Solo Exhibition, Mumbai</h3>
+              <p>
+                A solo exhibition of traditional miniature works by <strong>Om Prakash Kumawat</strong> curated by eminent artist and art critic <strong>Padma Shri Vijay Sharma</strong>, celebrating India&rsquo;s artistic ancestry.
+              </p>
+            </div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta-card">
+              <strong>Venue:</strong><span>Mandapo, Fort, Mumbai</span>
+              <strong>Dates:</strong><span>24 October &ndash; 2 November 2025</span>
+              <strong>Duration:</strong><span>10 Days</span>
+              <strong>Curated By:</strong><span>Padma Shri Vijay Sharma (Artist &amp; Art Critic)</span>
+              <strong>Format:</strong><span>Solo Miniature Art Exhibition</span>
+            </div>
           </div>
+
+          <!-- Exhibition 3: AIM Gallery, Chandigarh (13–20 May 2026) -->
+          <div class="timeline-node">
+            <div class="timeline-card">
+              <div class="timeline-year">13&ndash;20 May 2026 &bull; 8 Days</div>
+              <h3>AIM Gallery, Sector-21, Chandigarh</h3>
+              <p>
+                Featured exhibition <strong>&ldquo;Indian Miniature School of Art Experiential&rdquo;</strong> at <strong>AIM Gallery (Art &bull; Ink &bull; Musings), Sector-21, Chandigarh</strong>, inviting visitors and collectors to experience traditional Indian miniature artistry firsthand.
+              </p>
+            </div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta-card">
+              <strong>Venue:</strong><span>AIM Gallery (Art &bull; Ink &bull; Musings), Sector-21, Chandigarh</span>
+              <strong>Dates:</strong><span>13 &ndash; 20 May 2026</span>
+              <strong>Duration:</strong><span>8 Days</span>
+              <strong>Title:</strong><span>Indian Miniature School of Art Experiential</span>
+            </div>
+          </div>
+
+          <!-- Exhibition 4: Kala Manthan (Season 4), Dehradun (20–24 June 2026) -->
+          <div class="timeline-node">
+            <div class="timeline-card">
+              <div class="timeline-year">20&ndash;24 June 2026 &bull; 5 Days</div>
+              <h3>Kala Manthan (Season 4), Dehradun</h3>
+              <p>
+                Represented Jaipur at the national visual art exhibition and art camp organized by <strong>Kala Charcha Trust Parivar</strong> and <strong>Chitra International Art Gallery, Dehradun</strong>. Honoured young student painting competition winners on International Yoga Day to encourage emerging talent.
+              </p>
+            </div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta-card">
+              <strong>Venue:</strong><span>Dehradun, Uttarakhand</span>
+              <strong>Dates:</strong><span>20 &ndash; 24 June 2026</span>
+              <strong>Duration:</strong><span>5 Days</span>
+              <strong>Organizers:</strong><span>Kala Charcha Trust Parivar &amp; Chitra International Art Gallery</span>
+              <strong>Contribution:</strong><span>Exhibition &amp; awarding young student artists</span>
+            </div>
+          </div>
+
+          <!-- Exhibition 5: The Kunj, Vasant Kunj, New Delhi (December 2026) -->
+          <div class="timeline-node">
+            <div class="timeline-card">
+              <div class="timeline-year">December 2026 &bull; 1 Week</div>
+              <h3>&ldquo;The Week on Kala Manch&rdquo; &mdash; The Kunj, New Delhi</h3>
+              <p>
+                Featured live exhibition and miniature painting demonstration by <strong>Om Prakash Kumawat</strong> at <strong>The Kunj, Vasant Kunj, New Delhi</strong>, introducing traditional Jaipur brushwork directly to visitors and collectors.
+              </p>
+            </div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta-card">
+              <strong>Venue:</strong><span>The Kunj, 8 Nelson Mandela Marg, Pocket 4, Sector C, Vasant Kunj, New Delhi &ndash; 110070</span>
+              <strong>Month:</strong><span>December 2026</span>
+              <strong>Duration:</strong><span>1 Week (&ldquo;The Week on Kala Manch&rdquo;)</span>
+              <strong>Activity:</strong><span>Miniature Art Showcase &amp; Live Demonstration</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. NEWSPAPER FEATURES, PUBLICATIONS & MEDIA COVERAGE -->
+      <section id="press-coverage" class="ach-section-block" aria-labelledby="press-heading">
+        <div class="ach-section-header">
+          <div class="section-kicker" style="justify-content: center;">
+            <span class="kicker-rule"></span>
+            NEWSPAPER FEATURES &amp; MEDIA COVERAGE
+            <span class="kicker-rule"></span>
+          </div>
+          <h2 id="press-heading">Newspaper Features &amp; Media Coverage</h2>
+          <p>Click any clipping or monograph below to zoom in and read full press coverage.</p>
         </div>
 
-        <!-- Milestone 7: Kala Manthan (Season 4), Dehradun (20–24 June 2026) -->
-        <div class="timeline-node">
-          <div class="timeline-card">
-            <div class="timeline-year">20&ndash;24 June 2026 &bull; 5 Days</div>
-            <h3>Kala Manthan (Season 4), Dehradun</h3>
-            <p>
-              Represented Jaipur at the national visual art exhibition and art camp organized by <strong>Kala Charcha Trust Parivar</strong> and <strong>Chitra International Art Gallery, Dehradun</strong>. Honoured young student painting competition winners on International Yoga Day to encourage emerging talent.
-            </p>
-          </div>
-          <div class="timeline-dot"></div>
-          <div class="timeline-meta-card">
-            <strong>Venue:</strong><span>Dehradun, Uttarakhand</span>
-            <strong>Dates:</strong><span>20 &ndash; 24 June 2026</span>
-            <strong>Duration:</strong><span>5 Days</span>
-            <strong>Organizers:</strong><span>Kala Charcha Trust Parivar &amp; Chitra International Art Gallery</span>
-            <strong>Contribution:</strong><span>Exhibition &amp; awarding young student artists</span>
-          </div>
+        <div class="press-editorial-grid">
+          <!-- Press Card 1: Dainik Bhaskar -->
+          <article class="press-card">
+            <div class="press-img-wrap" data-full-image="images/press-dainik-bhaskar.jpg"
+              data-image-alt="Dainik Bhaskar City Life feature on Om Prakash and Priyanka Kumawat miniature art">
+              <img src="images/press-dainik-bhaskar.jpg"
+                alt="Dainik Bhaskar newspaper article on miniature painting dedication" loading="lazy">
+              <span class="press-badge-tag">Dainik Bhaskar &bull; City Life</span>
+              <div class="press-zoom-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                Read Press Clipping
+              </div>
+            </div>
+            <div class="press-card-body">
+              <div class="press-publication-row">
+                <span>Dainik Bhaskar &bull; Chandigarh</span>
+                <span>14 May 2026</span>
+              </div>
+              <h3 class="press-headline-hindi">
+                "आंख और ध्यान पूरी तरह समर्पित करना पड़ता है तब बनती है मिनिएचर पेंटिंग"
+              </h3>
+              <p class="press-headline-en">
+                "Complete dedication of eye and mind: the solitary meditation of creating Indian miniature paintings."
+              </p>
+              <p class="press-narrative-summary">
+                Extensive coverage of Senior Artist Om Prakash Kumawat and Artist Priyanka Kumawat’s exhibition at AIM Gallery, Sector-21, Chandigarh. Highlights their monumental <strong>Maharaja Ranjit Singh Court Durbar</strong> artwork created over five dedicated years of rigorous single-hair squirrel brushwork.
+              </p>
+              <div class="press-highlights-pills">
+                <span class="press-pill">Historic Durbar Chronicle</span>
+                <span class="press-pill">Gallery Exhibition</span>
+                <span class="press-pill">5 Years Disciplined Creation</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Press Card 2: Dainik Jagran City Spice -->
+          <article class="press-card">
+            <div class="press-img-wrap" data-full-image="images/press-jagran-cityspice.jpg"
+              data-image-alt="Dainik Jagran City Spice feature on Om Prakash and Priyanka Kumawat live workshop">
+              <img src="images/press-jagran-cityspice.jpg"
+                alt="Dainik Jagran feature on miniature art heritage and live painting" loading="lazy">
+              <span class="press-badge-tag">Dainik Jagran &bull; City Spice</span>
+              <div class="press-zoom-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                Read Press Clipping
+              </div>
+            </div>
+            <div class="press-card-body">
+              <div class="press-publication-row">
+                <span>Dainik Jagran &bull; Punjab &amp; Chandigarh</span>
+                <span>14 May 2026</span>
+              </div>
+              <h3 class="press-headline-hindi">
+                "मिनिएचर पेंटिंग का महत्व बताने के साथ विरासत से करवाया जा रहा रूबरू"
+              </h3>
+              <p class="press-headline-en">
+                "Connecting modern audiences to royal heritage while demonstrating the sacred importance of classical miniature art."
+              </p>
+              <p class="press-narrative-summary">
+                Special editorial profile on Priyanka Kumawat painting live at the atelier workshop curated by Art, Ink &amp; Musings Gallery. Details the preparation of natural stone colors ground in seashells, pure 22K gold foil application, and carrying forward timeless father-daughter miniature heritage.
+              </p>
+              <div class="press-highlights-pills">
+                <span class="press-pill">Live Atelier Demonstration</span>
+                <span class="press-pill">Natural Gemstone Colors</span>
+                <span class="press-pill">22K Gold Illumination</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Press Card 3: Kala Manthan -->
+          <article class="press-card">
+            <div class="press-img-wrap" data-full-image="images/press-kala-manthan.jpg"
+              data-image-alt="Kala Manthan national cultural feature by art critic Pankaj Tiwari">
+              <img src="images/press-kala-manthan.jpg" alt="Kala Manthan art critique highlighting Om Prakash Kumawat"
+                loading="lazy">
+              <span class="press-badge-tag">Kala Manthan &bull; National Review</span>
+              <div class="press-zoom-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                Read Critique
+              </div>
+            </div>
+            <div class="press-card-body">
+              <div class="press-publication-row">
+                <span>Kala Manthan &bull; Critic Pankaj Tiwari</span>
+                <span>National Cultural Forum</span>
+              </div>
+              <h3 class="press-headline-hindi">
+                "कला मंथन - सृजनशील कलाकारों का सजग मंच"
+              </h3>
+              <p class="press-headline-en">
+                "Kala Manthan: The conscientious forum honoring master artists upholding India's living heritage."
+              </p>
+              <p class="press-narrative-summary">
+                Critical retrospective celebrating Senior Artist Om Prakash Kumawat’s 26+ years devoted to traditional Rajasthani miniature painting, royal procession folios, and folk deities like Pabuji and Devnarayan Ji, highlighting his commitment to authentic natural media.
+              </p>
+              <div class="press-highlights-pills">
+                <span class="press-pill">26+ Years Classical Devotion</span>
+                <span class="press-pill">Art Critic Acclaim</span>
+                <span class="press-pill">National Cultural Forum</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Press Card 4: AIM Gallery Monograph -->
+          <article class="press-card">
+            <div class="press-img-wrap" data-full-image="images/priyanka-artist-brochure.jpg"
+              data-image-alt="AIM Gallery official monograph on Miniature Art Specialist Priyanka Kumawat">
+              <img src="images/priyanka-artist-brochure.jpg"
+                alt="AIM Gallery brochure documenting Priyanka Kumawat's artistic practice" loading="lazy">
+              <span class="press-badge-tag">AIM Gallery &bull; Official Monograph</span>
+              <div class="press-zoom-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  style="width:0.8rem;height:0.8rem;" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                View Monograph
+              </div>
+            </div>
+            <div class="press-card-body">
+              <div class="press-publication-row">
+                <span>AIM Gallery &bull; Art &bull; Ink &bull; Musings</span>
+                <span>Exhibition Publication</span>
+              </div>
+              <h3 class="press-headline-hindi">
+                "Indian Miniature School of Art Experiential &bull; Know The Artist"
+              </h3>
+              <p class="press-headline-en">
+                "Priyanka Kumawat &bull; Dedicated miniature art specialist carrying forward a rich artistic legacy."
+              </p>
+              <p class="press-narrative-summary">
+                Official curatorial monograph documenting Priyanka Kumawat’s specialized practice with handmade Wasli paper, natural stone and plant-based pigments, and delicate gold leaf detailing across Krishna Leela and Ramayana themes.
+              </p>
+              <div class="press-highlights-pills">
+                <span class="press-pill">Krishna Leela &amp; Ramayana</span>
+                <span class="press-pill">Handmade Wasli &amp; Stone Pigments</span>
+                <span class="press-pill">Institutional Documentation</span>
+              </div>
+            </div>
+          </article>
         </div>
 
-        <!-- Milestone 8: The Kunj, Vasant Kunj, New Delhi (December 2026) -->
-        <div class="timeline-node">
-          <div class="timeline-card">
-            <div class="timeline-year">December 2026 &bull; 1 Week</div>
-            <h3>&ldquo;The Week on Kala Manch&rdquo; &mdash; The Kunj, New Delhi</h3>
+        <!-- 4. PUBLICATIONS HIGHLIGHT -->
+        <div id="publications" class="pub-feature-banner">
+          <div>
+            <span class="award-card-kicker" style="margin-bottom: 0.15rem;">Published Book Cover Artwork &bull; 2025</span>
+            <h3>Book Cover Publication: &ldquo;लोहिया के राम&rdquo;</h3>
             <p>
-              Featured live exhibition and miniature painting demonstration by <strong>Om Prakash Kumawat</strong> at <strong>The Kunj, Vasant Kunj, New Delhi</strong>, introducing traditional Jaipur brushwork directly to visitors and collectors.
+              The devotional <em>Ram, Lakshman &amp; Shabari</em> miniature painting created by Senior Artist Om Prakash Kumawat during the September&ndash;October 2025 workshop at ITM University, Gwalior was officially published on the cover of <strong>&ldquo;लोहिया के राम&rdquo;</strong>.
             </p>
           </div>
-          <div class="timeline-dot"></div>
-          <div class="timeline-meta-card">
-            <strong>Venue:</strong><span>The Kunj, 8 Nelson Mandela Marg, Pocket 4, Sector C, Vasant Kunj, New Delhi &ndash; 110070</span>
-            <strong>Month:</strong><span>December 2026</span>
-            <strong>Duration:</strong><span>1 Week (&ldquo;The Week on Kala Manch&rdquo;)</span>
-            <strong>Activity:</strong><span>Miniature Art Showcase &amp; Live Demonstration</span>
-          </div>
+          <span class="press-pill" style="font-size: 0.76rem; padding: 0.45rem 0.9rem; font-weight: 600;">ITM University, Gwalior &bull; 2025</span>
         </div>
-      </div>
+      </section>
     </div>
   </main>
 
@@ -564,7 +1053,35 @@
     </div>
   </div>
 
+  <!-- Lightbox Modal for Press Clippings & Monographs -->
+  <dialog class="artwork-lightbox" id="artwork-lightbox" aria-label="Press clipping zoom view">
+    <button type="button" class="lightbox-close-btn" aria-label="Close zoom view" onclick="this.closest('dialog').close();">&times;</button>
+    <img src="" alt="">
+  </dialog>
+
   <script src="navbar.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const lightbox = document.getElementById('artwork-lightbox');
+      if (!lightbox) return;
+      const lightboxImg = lightbox.querySelector('img');
+      document.querySelectorAll('[data-full-image]').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const src = this.getAttribute('data-full-image');
+          const alt = this.getAttribute('data-image-alt') || 'Press Feature';
+          if (src && lightboxImg) {
+            lightboxImg.src = src;
+            lightboxImg.alt = alt;
+            if (typeof lightbox.showModal === 'function') lightbox.showModal();
+            else lightbox.setAttribute('open', '');
+          }
+        });
+      });
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) lightbox.close();
+      });
+    });
+  </script>
 </body>
 </html>
 
